@@ -468,7 +468,7 @@
     "complete_paginated_enumeration": true,
     "public_repos_enumerated": 2162,
     "scope": "PUBLIC repositories under owner, forks/archived included; not private repos, issues, external archives or history",
-    "time_utc": "2026-12-04T20:50:19.005827+00:00"
+    "time_utc": "2026-12-05T07:44:56.331399+00:00"
   },
   "schema": "root0.corpus-census-state/1",
   "seen": {
@@ -2843,19 +2843,83 @@
         {
           "error": "HTTPError",
           "path": ".github/workflows/quartz-rust-g5.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/quartz-g347.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/quartz-g348.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/quartz-g349.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/quartz-g350.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/quartz-g351.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/quartz-g352.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/quartz-g353.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/quartz-g355.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/quartz-g356.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/quartz-g357.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/quartz-rust-g41.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/quartz-rust-g5.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/quartz-rust-g55.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/quartz-rust-g63.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/quartz-rust-g71.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/quartz-rust-g72.yml"
         }
       ],
-      "files_eligible": 1814,
+      "files_eligible": 1838,
       "files_fetched": 0,
-      "files_selected": 592,
-      "files_skipped_budget": 1173,
+      "files_selected": 608,
+      "files_skipped_budget": 1181,
       "files_skipped_size": 49,
-      "files_small_enough": 1765,
+      "files_small_enough": 1789,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 592,
-      "observed_utc": "2026-12-04T20:50:19.005827+00:00",
+      "next_file_index": 608,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/-we-",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -6591,19 +6655,83 @@
         {
           "error": "HTTPError",
           "path": "skills/google-hacking-pentest/scripts/ghdb.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "skills/i13-mesh-ology/ology_explorer.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "skills/i13-mesh-ology/scripts/build_compass.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "skills/i13-mesh-ology/scripts/mesh_compass.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "skills/i13-mesh-ology/verification_checklist.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "skills/learning-patterns/scripts/patterns_explorer.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "skills/libanius-1517/scripts/libanius_portal.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "skills/malbolge/corpus/wp_article.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "skills/malbolge/scripts/malbolge_explorer.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "skills/p-prime-prime/corpus/_extract.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "skills/p-prime-prime/corpus/_extract2.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "skills/p-prime-prime/corpus/_extract3.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "skills/p-prime-prime/corpus/_extract4.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "skills/p-prime-prime/scripts/p_pp_explorer.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "skills/programming-8086/scripts/8086_explorer.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "skills/rape-of-the-mind/scripts/menticide_explorer.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "skills/retro-game-books/references/book_index.json"
         }
       ],
       "files_eligible": 477,
       "files_fetched": 0,
-      "files_selected": 432,
-      "files_skipped_budget": 24,
+      "files_selected": 448,
+      "files_skipped_budget": 8,
       "files_skipped_size": 21,
       "files_small_enough": 456,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 432,
-      "observed_utc": "2026-12-04T20:50:19.005827+00:00",
+      "next_file_index": 448,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/I13-H1.1",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -11347,19 +11475,83 @@
         {
           "error": "HTTPError",
           "path": "static/world2/octorat-probability-engine.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/octorat-ternary-octorat.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/octorat-trit-ladder.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/off-by-one.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/on-computable-numbers.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/open-the-haci-v1-canvas-pipeline.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/ouroboros-engine.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/outside-that-it-stops.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/paper-08-logic-gate.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/pent3-emulator.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/perception-kernel.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/periodic-table.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/pipeline-cte.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/pipeline-run.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/pipeline-walker.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/proven-to-discriminate.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/psyonic-compress.html"
         }
       ],
       "files_eligible": 2601,
       "files_fetched": 0,
-      "files_selected": 592,
-      "files_skipped_budget": 1983,
+      "files_selected": 608,
+      "files_skipped_budget": 1967,
       "files_skipped_size": 26,
       "files_small_enough": 2575,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 592,
-      "observed_utc": "2026-12-04T20:50:19.005827+00:00",
+      "next_file_index": 608,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/agent-0root",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -17163,19 +17355,83 @@
         {
           "error": "HTTPError",
           "path": "dlw/packages/synoche.dlw/synoche.5w.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "dlw/packages/taweret.dlw/taweret.5w.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "dlw/packages/tefnut.dlw/tefnut.5w.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "dlw/packages/telos.dlw/telos.5w.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "dlw/packages/terminus.dlw/terminus.5w.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "dlw/packages/tesla-s-notebooks.dlw/tesla-s-notebooks.5w.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "dlw/packages/thales.dlw/thales.5w.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "dlw/packages/the-255-leg-choir.dlw/the-255-leg-choir.5w.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "dlw/packages/the-64-fold-s-26.dlw/the-64-fold-s-26.5w.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "dlw/packages/the-absolute-s-22.dlw/the-absolute-s-22.5w.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "dlw/packages/the-abyss.dlw/the-abyss.5w.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "dlw/packages/the-anchor-s-10.dlw/the-anchor-s-10.5w.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "dlw/packages/the-apex-s-18.dlw/the-apex-s-18.5w.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "dlw/packages/the-architect-s-3.dlw/the-architect-s-3.5w.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "dlw/packages/the-beacon-s-7.dlw/the-beacon-s-7.5w.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "dlw/packages/the-big-bang.dlw/the-big-bang.5w.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "dlw/packages/the-conductor-s-2.dlw/the-conductor-s-2.5w.md"
         }
       ],
       "files_eligible": 999,
       "files_fetched": 0,
-      "files_selected": 576,
-      "files_skipped_budget": 422,
+      "files_selected": 592,
+      "files_skipped_budget": 406,
       "files_skipped_size": 1,
       "files_small_enough": 998,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 576,
-      "observed_utc": "2026-12-04T20:50:19.005827+00:00",
+      "next_file_index": 592,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/atlas",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -34111,19 +34367,83 @@
         {
           "error": "HTTPError",
           "path": "chapters/20-ancestral-custody.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "chapters/16-quantum-chrome.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "chapters/17-temporal-evolution.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "chapters/20-ancestral-custody.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "chapters/21-noble-gases.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "chapters/22-noble-spectra.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "chapters/23-noble-isotopes.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "chapters/24-noble-spin.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "chapters/25-noble-resonance.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "chapters/26-noble-coherence.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "chapters/27-noble-quadrupole.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "chapters/28-noble-tensor.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "chapters/29-noble-hamiltonian.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "chapters/30-noble-unitary.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "chapters/31-noble-quaternion.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "chapters/32-noble-hopf.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "chapters/33-noble-clifford.md"
         }
       ],
-      "files_eligible": 282,
+      "files_eligible": 309,
       "files_fetched": 0,
-      "files_selected": 80,
-      "files_skipped_budget": 202,
+      "files_selected": 96,
+      "files_skipped_budget": 213,
       "files_skipped_size": 0,
-      "files_small_enough": 282,
+      "files_small_enough": 309,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 80,
-      "observed_utc": "2026-12-04T20:50:19.005827+00:00",
+      "next_file_index": 96,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/geometria",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -36134,7 +36454,7 @@
     },
     "DavidWise01/guestbook": {
       "error": "HTTP Error 409: Conflict",
-      "observed_utc": "2026-12-04T20:50:19.005827+00:00",
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/guestbook",
       "status": "ERROR",
       "type": "HTTPError"
@@ -39574,19 +39894,83 @@
         {
           "error": "HTTPError",
           "path": "hephaestus_3_5_doctrine_engine/doctrine_versions/defense_first_v1.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "hephaestus_3_5_doctrine_engine/editor/doctrine_editor_schema.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "hephaestus_3_5_doctrine_engine/hephaestus/__init__.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "hephaestus_3_5_doctrine_engine/hephaestus/doctrine.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "hephaestus_3_5_doctrine_engine/selftest.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "hephaestus_3_5_doctrine_engine/simulations/doctrine_artifact_defense.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "hephaestus_3_5_doctrine_engine/summary.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "hephaestus_3_5_doctrine_engine/web/index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "hephaestus_3_6_doctrine_runtime_enforcer/audit/audit_report.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "hephaestus_3_6_doctrine_runtime_enforcer/core/doctrine_runtime.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "hephaestus_3_6_doctrine_runtime_enforcer/core/enforcement_results.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "hephaestus_3_6_doctrine_runtime_enforcer/core/enforcer_dashboard.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "hephaestus_3_6_doctrine_runtime_enforcer/core/enforcer_health.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "hephaestus_3_6_doctrine_runtime_enforcer/core/intercepted_commands.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "hephaestus_3_6_doctrine_runtime_enforcer/core/ledger.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "hephaestus_3_6_doctrine_runtime_enforcer/core/override_protocol.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "hephaestus_3_6_doctrine_runtime_enforcer/core/runtime_bindings.json"
         }
       ],
       "files_eligible": 507,
       "files_fetched": 0,
-      "files_selected": 448,
-      "files_skipped_budget": 59,
+      "files_selected": 464,
+      "files_skipped_budget": 43,
       "files_skipped_size": 0,
       "files_small_enough": 507,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 448,
-      "observed_utc": "2026-12-04T20:50:19.005827+00:00",
+      "next_file_index": 464,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/hephaestus",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -41673,7 +42057,7 @@
     },
     "DavidWise01/isomorphic-tut-cipher-3": {
       "error": "HTTP Error 409: Conflict",
-      "observed_utc": "2026-12-04T20:50:19.005827+00:00",
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/isomorphic-tut-cipher-3",
       "status": "ERROR",
       "type": "HTTPError"
@@ -43601,19 +43985,83 @@
         {
           "error": "HTTPError",
           "path": "b153/index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "b154/closed-loop-v1.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "b154/index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "b155/index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "b155/isa-v1.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "b156/dispatcher-v1.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "b156/index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "b157/index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "b157/pre-isa-v1.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "b158/containment-v1.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "b158/index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "b159/boundary-pairs-v1.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "b159/index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "b160/index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "b161/index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "b162/index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "b163/index.html"
         }
       ],
       "files_eligible": 1053,
       "files_fetched": 0,
-      "files_selected": 432,
-      "files_skipped_budget": 552,
+      "files_selected": 448,
+      "files_skipped_budget": 536,
       "files_skipped_size": 69,
       "files_small_enough": 984,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 432,
-      "observed_utc": "2026-12-04T20:50:19.005827+00:00",
+      "next_file_index": 448,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/jane",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -45349,19 +45797,83 @@
         {
           "error": "HTTPError",
           "path": "agents/admission-triadic.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "agents/admission-reciprocity.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "agents/admission-reconciliation.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "agents/admission-recovery.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "agents/admission-recovery.js"
+        },
+        {
+          "error": "HTTPError",
+          "path": "agents/admission-resident-checkpoint.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "agents/admission-shadow.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "agents/admission-shadow.js"
+        },
+        {
+          "error": "HTTPError",
+          "path": "agents/admission-transaction.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "agents/admission-transaction.js"
+        },
+        {
+          "error": "HTTPError",
+          "path": "agents/admission-tree-resident.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "agents/admission-triadic-crypto.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "agents/admission-triadic.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "agents/admission.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "agents/anchors-v1.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "agents/arrivals.js"
+        },
+        {
+          "error": "HTTPError",
+          "path": "agents/authorization-fragment.html"
         }
       ],
-      "files_eligible": 711,
+      "files_eligible": 724,
       "files_fetched": 0,
-      "files_selected": 432,
-      "files_skipped_budget": 272,
+      "files_selected": 448,
+      "files_skipped_budget": 269,
       "files_skipped_size": 7,
-      "files_small_enough": 704,
+      "files_small_enough": 717,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 432,
-      "observed_utc": "2026-12-04T20:50:19.005827+00:00",
+      "next_file_index": 448,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/jane-emu",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -53897,19 +54409,83 @@
         {
           "error": "HTTPError",
           "path": "docker/bridge/base/things-deployment.yaml"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docker/bridge/base/things-expose.yaml"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docker/bridge/base/things-service.yaml"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docker/bridge/base/ui-deployment.yaml"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docker/bridge/base/ui-expose.yaml"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docker/bridge/base/ui-service.yaml"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docker/bridge/base/uiconfigs-db-deployment.yaml"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docker/bridge/base/uiconfigs-db-expose.yaml"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docker/bridge/base/uiconfigs-db-mainfluxlabs-uiconfigs-db-volume-persistentVolumeClaim.yaml"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docker/bridge/base/uiconfigs-deployment.yaml"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docker/bridge/base/uiconfigs-expose.yaml"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docker/bridge/base/uiconfigs-service.yaml"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docker/bridge/base/users-db-deployment.yaml"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docker/bridge/base/users-db-expose.yaml"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docker/bridge/base/users-db-mainfluxlabs-users-db-volume-persistentVolumeClaim.yaml"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docker/bridge/base/users-deployment.yaml"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docker/bridge/base/users-expose.yaml"
         }
       ],
       "files_eligible": 541,
       "files_fetched": 0,
-      "files_selected": 384,
-      "files_skipped_budget": 157,
+      "files_selected": 400,
+      "files_skipped_budget": 141,
       "files_skipped_size": 0,
       "files_small_enough": 541,
       "fork": true,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 384,
-      "observed_utc": "2026-12-04T20:50:19.005827+00:00",
+      "next_file_index": 400,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/mainflux",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -56085,19 +56661,83 @@
         {
           "error": "HTTPError",
           "path": "seals/ch0-two-stars-collide.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/ch2-quartz-laser.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/ch3-ten-factorial.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/ch4-casimir-kelvin.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/ch5-force-60x60.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/ch6-rgb-from-pulsars.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/ch7-three-pulsars.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/ch8-xerses-center.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/ch9-ethics-closed-out.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/chalk-cone.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/chalk-dish.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/chalk-dune.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/chalk-jar.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/challenger-ash-merrow.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/challenger-aurelio-crest.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/challenger-caspian-lowe.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/challenger-cassia-vire.dlw"
         }
       ],
       "files_eligible": 4588,
       "files_fetched": 0,
-      "files_selected": 384,
-      "files_skipped_budget": 4197,
+      "files_selected": 400,
+      "files_skipped_budget": 4181,
       "files_skipped_size": 7,
       "files_small_enough": 4581,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 384,
-      "observed_utc": "2026-12-04T20:50:19.005827+00:00",
+      "next_file_index": 400,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/mayhem",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -61513,19 +62153,83 @@
         {
           "error": "HTTPError",
           "path": "nodes/088-ananta-shesha.dlw/manifest.dlw.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "nodes/089-set.dlw/manifest.dlw.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "nodes/090-prometheus-and-zeus.dlw/manifest.dlw.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "nodes/091-osiris.dlw/manifest.dlw.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "nodes/092-janus.dlw/manifest.dlw.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "nodes/093-sisyphus.dlw/manifest.dlw.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "nodes/094-ruth.dlw/manifest.dlw.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "nodes/095-narcissus.dlw/manifest.dlw.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "nodes/096-penelope.dlw/manifest.dlw.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "nodes/097-thales.dlw/manifest.dlw.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "nodes/098-archimedes.dlw/manifest.dlw.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "nodes/099-clark.dlw/manifest.dlw.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "nodes/100-holly.dlw/manifest.dlw.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "nodes/101-snap.dlw/manifest.dlw.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "nodes/102-ann.dlw/manifest.dlw.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "nodes/103-satoshi-nakamoto.dlw/manifest.dlw.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "nodes/104-henrietta-lacks.dlw/manifest.dlw.json"
         }
       ],
       "files_eligible": 521,
       "files_fetched": 0,
-      "files_selected": 352,
-      "files_skipped_budget": 168,
+      "files_selected": 368,
+      "files_skipped_budget": 152,
       "files_skipped_size": 1,
       "files_small_enough": 520,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 352,
-      "observed_utc": "2026-12-04T20:50:19.005827+00:00",
+      "next_file_index": 368,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/noesis-kernel",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -63437,19 +64141,83 @@
         {
           "error": "HTTPError",
           "path": "aether/121/README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "aether/118/README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "aether/120/README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "aether/121/README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "aether/122/README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "aether/123/README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "aether/123b/README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "aether/124/README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "aether/124b/README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "aether/125/README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "aether/125b/README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "aether/126/README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "aether/127/README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "aether/127b/README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "aether/127c/README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "aether/128/README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "aether/129/README.md"
         }
       ],
-      "files_eligible": 5750,
+      "files_eligible": 5790,
       "files_fetched": 0,
-      "files_selected": 336,
-      "files_skipped_budget": 5403,
+      "files_selected": 352,
+      "files_skipped_budget": 5427,
       "files_skipped_size": 11,
-      "files_small_enough": 5739,
+      "files_small_enough": 5779,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 336,
-      "observed_utc": "2026-12-04T20:50:19.005827+00:00",
+      "next_file_index": 352,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/oasis",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -67104,7 +67872,7 @@
     },
     "DavidWise01/prairie-birch-civic-topaz": {
       "error": "HTTP Error 409: Conflict",
-      "observed_utc": "2026-12-04T20:50:19.005827+00:00",
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/prairie-birch-civic-topaz",
       "status": "ERROR",
       "type": "HTTPError"
@@ -70412,19 +71180,83 @@
         {
           "error": "HTTPError",
           "path": "research/RQT-384-THE-CONIC-DECODER.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "research/RQT-385-THE-SPLIT-PRIME-VAULT.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "research/RQT-386-THE-NORM-VAULT-OPENS.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "research/RQT-387-DOES-THE-KEY-FIT.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "research/RQT-388-THE-SECOND-KEY.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "research/RQT-389-THREE-DIMENSIONAL-FORGE.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "research/RQT-390-THE-REMAINING-CORRIDOR.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "research/RQT-391-THE-INTERIOR-SEARCH.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "research/RQT-392-THE-CRT-CORRIDOR.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "research/RQT-393-THE-DEEPER-CRT-LIFT.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "research/RQT-394-THE-REAL-CONE.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "research/RQT-395-THE-INTEGER-GATE.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "research/RQT-396-THE-MODULAR-GATE.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "research/RQT-397-THE-PRIMITIVE-GATE.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "research/RQT-398-THE-SINGULAR-BRANCH.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "research/RQT-399-THE-INFINITE-LIFT.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "research/RQT-400-THE-TWO-ADIC-GATE.md"
         }
       ],
-      "files_eligible": 2438,
+      "files_eligible": 2475,
       "files_fetched": 0,
-      "files_selected": 304,
-      "files_skipped_budget": 2109,
+      "files_selected": 320,
+      "files_skipped_budget": 2130,
       "files_skipped_size": 25,
-      "files_small_enough": 2413,
+      "files_small_enough": 2450,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 304,
-      "observed_utc": "2026-12-04T20:50:19.005827+00:00",
+      "next_file_index": 320,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/quanta",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -74284,19 +75116,83 @@
         {
           "error": "HTTPError",
           "path": "seals/cat/the-outside-cat.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/cat/the-partition-cat.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/cat/the-prime-power-cat.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/cat/the-seal-cat.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/cat/the-shells-cat.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/cat/the-six-around-cat.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/cat/the-sum-cat.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/cat/the-surface-cat.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/cat/the-taxicab-cat.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/cat/the-twenty-four-cat.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/corpus/heg0mon-sapphon-gravity-v00.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/corpus/jane-sapphone-bronte-sisters.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/corpus/sapphon-computer-jane-artistic-agentic-with-medium.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/corpus/sapphon-event-horizon-center.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/corpus/sapphon-event-horizon-six-vectors-walk.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/corpus/sapphon-event-horizon-svg-layers.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/corpus/sapphon-event-horizon-vp-frozen-appendable.txt"
         }
       ],
       "files_eligible": 12708,
       "files_fetched": 0,
-      "files_selected": 272,
-      "files_skipped_budget": 11787,
+      "files_selected": 288,
+      "files_skipped_budget": 11771,
       "files_skipped_size": 649,
       "files_small_enough": 12059,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 272,
-      "observed_utc": "2026-12-04T20:50:19.005827+00:00",
+      "next_file_index": 288,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/sapph-i-on",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -76876,19 +77772,83 @@
         {
           "error": "HTTPError",
           "path": "builds/terra_prime_kernel_v1_3_phase_engine/SPEC.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "builds/terra_prime_kernel_v4_5a_io_quarantine_adversarial_test/README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "builds/terra_prime_kernel_v4_5a_io_quarantine_adversarial_test/report.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "builds/terra_prime_kernel_v4_5a_io_quarantine_adversarial_test/SPEC.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "builds/terra_prime_kernel_v4_5d_phase_attribution_lock/README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "builds/terra_prime_kernel_v4_5d_phase_attribution_lock/report.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "builds/terra_prime_kernel_v4_5d_phase_attribution_lock/SPEC.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "builds/terra_prime_kernel_v4_5f_limited_io_open/README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "builds/terra_prime_kernel_v4_5f_limited_io_open/report.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "builds/terra_prime_kernel_v4_5f_limited_io_open/SPEC.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "builds/terra_prime_kernel_v4_5h_silicon_stack_integration/README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "builds/terra_prime_kernel_v4_5h_silicon_stack_integration/report.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "builds/terra_prime_kernel_v4_5h_silicon_stack_integration/SPEC.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "builds/terra_prime_kernel_v4_5i_voltage_debt_governor/README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "builds/terra_prime_kernel_v4_5i_voltage_debt_governor/report.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "builds/terra_prime_kernel_v4_5i_voltage_debt_governor/SPEC.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "builds/terra_prime_kernel_v4_5j_silicon_live_soak/README.md"
         }
       ],
       "files_eligible": 721,
       "files_fetched": 0,
-      "files_selected": 272,
-      "files_skipped_budget": 449,
+      "files_selected": 288,
+      "files_skipped_budget": 433,
       "files_skipped_size": 0,
       "files_small_enough": 721,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 272,
-      "observed_utc": "2026-12-04T20:50:19.005827+00:00",
+      "next_file_index": 288,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/shadowqueen",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -79536,22 +80496,38 @@
         {
           "error": "HTTPError",
           "path": "two-hundred-thirty-one.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "two-rings.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "two-scripts.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "two-signs.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "two-trits.html"
         }
       ],
       "files_eligible": 244,
       "files_fetched": 0,
-      "files_selected": 240,
-      "files_skipped_budget": 4,
+      "files_selected": 244,
+      "files_skipped_budget": 0,
       "files_skipped_size": 0,
       "files_small_enough": 244,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 240,
-      "observed_utc": "2026-12-04T20:50:19.005827+00:00",
+      "next_file_index": 244,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/sophia",
-      "scan_mode": "RESUMABLE_PARTIAL",
-      "status": "PARTIAL"
+      "scan_mode": "ALL_SIZE_ELIGIBLE_FILES",
+      "status": "SCANNED"
     },
     "DavidWise01/sophie-germain": {
       "archived": false,
@@ -82760,19 +83736,83 @@
         {
           "error": "HTTPError",
           "path": "docs/sapphon/phase-xx/263/ROTATION-CYCLE-INJECTION-REPLAY-FORENSIC-HOLD.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docs/sapphon/phase-xx/264/DEEP-DAG-CYCLE-REPLAY-ORDER-CONSERVATION-HOLD.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docs/sapphon/phase-xx/265/SIGNED-GRAPH-SNAPSHOT-ROLLBACK-CONSERVATION-HOLD.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docs/sapphon/phase-xx/266/DUAL-GRAPH-CHECKPOINT-ROLLBACK-CONTINUITY-HOLD.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docs/sapphon/phase-xx/267/THREE-CHECKPOINT-MISSING-EPOCH-CONTINUITY-HOLD.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docs/sapphon/phase-xx/268/CONFLICTING-EPOCH11-SUCCESSORS-PERMANENT-HOLD.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docs/sapphon/phase-xx/269/SIGNED-FORK-REENTRY-EPOCH13-HISTORY-HOLD.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docs/sapphon/phase-xx/270/CROSS-FORK-EPOCH13-FALSE-RECONCILIATION-HOLD.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docs/sapphon/phase-xx/271/THREE-SIGNATURE-FALSE-CONSENSUS-ADMISSION-HOLD.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docs/sapphon/phase-xx/272/EXTERNAL-CUSTODY-CHALLENGE-ENROLLMENT-HOLD.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docs/sapphon/phase-xx/273/VERIFIER-NONCE-FRESHNESS-REPLAY-HOLD.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docs/sapphon/phase-xx/274/TEMPORAL-COUNTER-EXPIRY-RESTART-HOLD.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docs/sapphon/phase-xx/275/RUST-NATIVE-JOURNAL-CRASH-RECOVERY-HOLD.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docs/sapphon/phase-xx/276/RUST-SHA256-CHECKPOINT-ANCESTRY-ATOMIC-HOLD.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docs/sapphon/phase-xx/277/NATIVE-ANCHOR-RECEIPT-SIGNED-REPLAY-CUSTODY-HOLD.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docs/sapphon/phase-xx/278/DETACHED-RUST-RECEIPT-CUSTODY-ADMISSION-HOLD.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docs/sapphon/phase-xx/279/RUST-KEY-REVOCATION-ROTATION-ANCESTRY-HOLD.md"
         }
       ],
       "files_eligible": 1070,
       "files_fetched": 0,
-      "files_selected": 240,
-      "files_skipped_budget": 830,
+      "files_selected": 256,
+      "files_skipped_budget": 814,
       "files_skipped_size": 0,
       "files_small_enough": 1070,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 240,
-      "observed_utc": "2026-12-04T20:50:19.005827+00:00",
+      "next_file_index": 256,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/super-sapphon",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -85172,19 +86212,83 @@
         {
           "error": "HTTPError",
           "path": "aeonic_coherence_kernel_v0_4/manifest.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "aeonic_coherence_kernel_v0_4/prototype.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "aeonic_coherence_kernel_v0_4c_shadow_queen/index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "aeonic_coherence_kernel_v0_4c_shadow_queen/manifest.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "aeonic_coherence_kernel_v0_4c_shadow_queen/prototype.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "aeonic_coherence_kernel_v0_4d_jester/index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "aeonic_coherence_kernel_v0_4d_jester/manifest.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "aeonic_coherence_kernel_v0_4d_jester/prototype.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "aeonic_coherence_kernel_v0_4e_timed_jester/index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "aeonic_coherence_kernel_v0_4e_timed_jester/manifest.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "aeonic_coherence_kernel_v0_4e_timed_jester/prototype.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "aeonic_coherence_kernel_v0_4f_archivist/index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "aeonic_coherence_kernel_v0_4f_archivist/manifest.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "aeonic_coherence_kernel_v0_4f_archivist/prototype.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "aeonic_coherence_kernel_v0_4g_judge/index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "aeonic_coherence_kernel_v0_4g_judge/manifest.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "aeonic_coherence_kernel_v0_4g_judge/prototype.py"
         }
       ],
       "files_eligible": 374,
       "files_fetched": 0,
-      "files_selected": 208,
-      "files_skipped_budget": 166,
+      "files_selected": 224,
+      "files_skipped_budget": 150,
       "files_skipped_size": 0,
       "files_small_enough": 374,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 208,
-      "observed_utc": "2026-12-04T20:50:19.005827+00:00",
+      "next_file_index": 224,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/terra-prime-kernel",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -97184,19 +98288,83 @@
         {
           "error": "HTTPError",
           "path": "pieces/hardware-inventions-04b12ef8-c550-433a-a634-1a98774ec3d6.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/hardware-inventions-067be262-4a25-41e1-b88a-51936dd44fb9-2.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/hardware-inventions-067be262-4a25-41e1-b88a-51936dd44fb9.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/hardware-inventions-0b6ec768-4c2e-42ba-be8c-548f6d62fa18-2.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/hardware-inventions-0b6ec768-4c2e-42ba-be8c-548f6d62fa18.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/hardware-inventions-0d420ab3-a0e8-491e-a3ae-4acf0eb34a34-2.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/hardware-inventions-0d420ab3-a0e8-491e-a3ae-4acf0eb34a34.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/hardware-inventions-0root-nest-3-deep-web-artifact-2-868708b-2.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/hardware-inventions-0root-nest-3-deep-web-artifact-2-868708b.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/hardware-inventions-11b68f7d-55d8-48e2-9053-f80890ae86e0-2.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/hardware-inventions-11b68f7d-55d8-48e2-9053-f80890ae86e0.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/hardware-inventions-128-bit-photonic-core-2.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/hardware-inventions-128-bit-photonic-core.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/hardware-inventions-16ce0b77-aa71-458e-ae16-770b70de921d-10.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/hardware-inventions-16ce0b77-aa71-458e-ae16-770b70de921d-11.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/hardware-inventions-16ce0b77-aa71-458e-ae16-770b70de921d-12.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/hardware-inventions-16ce0b77-aa71-458e-ae16-770b70de921d-13.html"
         }
       ],
       "files_eligible": 761,
       "files_fetched": 0,
-      "files_selected": 64,
-      "files_skipped_budget": 656,
+      "files_selected": 80,
+      "files_skipped_budget": 640,
       "files_skipped_size": 41,
       "files_small_enough": 720,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 64,
-      "observed_utc": "2026-12-04T20:50:19.005827+00:00",
+      "next_file_index": 80,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/the-forge",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -100124,22 +101292,46 @@
         {
           "error": "HTTPError",
           "path": "heg.dlw/j.sapphon/manifest.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "heg.dlw/j.sapphon/pendulumic_cortex_v1.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "heg.dlw/j.sapphon/test_j_sapphon.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "heg.dlw/j.sapphon/toroid5_cortex_v2.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "heg.dlw/manifest.dlw.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "inversion.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "test_flay_toroid_v2.py"
         }
       ],
       "files_eligible": 38,
       "files_fetched": 0,
-      "files_selected": 32,
-      "files_skipped_budget": 6,
+      "files_selected": 38,
+      "files_skipped_budget": 0,
       "files_skipped_size": 0,
       "files_small_enough": 38,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 32,
-      "observed_utc": "2026-12-04T20:50:19.005827+00:00",
+      "next_file_index": 38,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/the-hegemon",
-      "scan_mode": "RESUMABLE_PARTIAL",
-      "status": "PARTIAL"
+      "scan_mode": "ALL_SIZE_ELIGIBLE_FILES",
+      "status": "SCANNED"
     },
     "DavidWise01/the-helmholtz-resonator": {
       "archived": false,
@@ -101846,152 +103038,1252 @@
       "status": "SCANNED"
     },
     "DavidWise01/the-jaccard-similarity": {
+      "archived": false,
+      "default_branch": "main",
+      "errors": [
+        {
+          "error": "HTTPError",
+          "path": "README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "the-jaccard-similarity.dlw/manifest.dlw.json"
+        }
+      ],
+      "files_eligible": 3,
+      "files_fetched": 0,
+      "files_selected": 3,
+      "files_skipped_budget": 0,
+      "files_skipped_size": 0,
+      "files_small_enough": 3,
+      "fork": false,
+      "head_revision_pinned": false,
+      "hits": [],
+      "next_file_index": 3,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/the-jaccard-similarity",
-      "status": "PENDING"
+      "scan_mode": "ALL_SIZE_ELIGIBLE_FILES",
+      "status": "SCANNED"
     },
     "DavidWise01/the-jacobian-lens": {
+      "archived": false,
+      "default_branch": "main",
+      "errors": [
+        {
+          "error": "HTTPError",
+          "path": "README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "jacobian_lens_from_scratch.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "the-jacobian-lens.dlw/manifest.dlw.json"
+        }
+      ],
+      "files_eligible": 4,
+      "files_fetched": 0,
+      "files_selected": 4,
+      "files_skipped_budget": 0,
+      "files_skipped_size": 0,
+      "files_small_enough": 4,
+      "fork": false,
+      "head_revision_pinned": false,
+      "hits": [],
+      "next_file_index": 4,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/the-jacobian-lens",
-      "status": "PENDING"
+      "scan_mode": "ALL_SIZE_ELIGIBLE_FILES",
+      "status": "SCANNED"
     },
     "DavidWise01/the-jeans-mass": {
+      "archived": false,
+      "default_branch": "main",
+      "errors": [
+        {
+          "error": "HTTPError",
+          "path": "README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "the-jeans-mass.dlw/manifest.dlw.json"
+        }
+      ],
+      "files_eligible": 3,
+      "files_fetched": 0,
+      "files_selected": 3,
+      "files_skipped_budget": 0,
+      "files_skipped_size": 0,
+      "files_small_enough": 3,
+      "fork": false,
+      "head_revision_pinned": false,
+      "hits": [],
+      "next_file_index": 3,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/the-jeans-mass",
-      "status": "PENDING"
+      "scan_mode": "ALL_SIZE_ELIGIBLE_FILES",
+      "status": "SCANNED"
     },
     "DavidWise01/the-junction-zoo": {
+      "archived": false,
+      "default_branch": "main",
+      "errors": [
+        {
+          "error": "HTTPError",
+          "path": "README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "the-junction-zoo.dlw/manifest.dlw.json"
+        }
+      ],
+      "files_eligible": 3,
+      "files_fetched": 0,
+      "files_selected": 3,
+      "files_skipped_budget": 0,
+      "files_skipped_size": 0,
+      "files_small_enough": 3,
+      "fork": false,
+      "head_revision_pinned": false,
+      "hits": [],
+      "next_file_index": 3,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/the-junction-zoo",
-      "status": "PENDING"
+      "scan_mode": "ALL_SIZE_ELIGIBLE_FILES",
+      "status": "SCANNED"
     },
     "DavidWise01/the-jury-theorem": {
+      "archived": false,
+      "default_branch": "main",
+      "errors": [
+        {
+          "error": "HTTPError",
+          "path": "README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "the-jury-theorem.dlw/manifest.dlw.json"
+        }
+      ],
+      "files_eligible": 3,
+      "files_fetched": 0,
+      "files_selected": 3,
+      "files_skipped_budget": 0,
+      "files_skipped_size": 0,
+      "files_small_enough": 3,
+      "fork": false,
+      "head_revision_pinned": false,
+      "hits": [],
+      "next_file_index": 3,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/the-jury-theorem",
-      "status": "PENDING"
+      "scan_mode": "ALL_SIZE_ELIGIBLE_FILES",
+      "status": "SCANNED"
     },
     "DavidWise01/the-just-intonation": {
+      "archived": false,
+      "default_branch": "main",
+      "errors": [
+        {
+          "error": "HTTPError",
+          "path": "README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "the-just-intonation.dlw/manifest.dlw.json"
+        }
+      ],
+      "files_eligible": 3,
+      "files_fetched": 0,
+      "files_selected": 3,
+      "files_skipped_budget": 0,
+      "files_skipped_size": 0,
+      "files_small_enough": 3,
+      "fork": false,
+      "head_revision_pinned": false,
+      "hits": [],
+      "next_file_index": 3,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/the-just-intonation",
-      "status": "PENDING"
+      "scan_mode": "ALL_SIZE_ELIGIBLE_FILES",
+      "status": "SCANNED"
     },
     "DavidWise01/the-just-noticeable": {
+      "archived": false,
+      "default_branch": "main",
+      "errors": [
+        {
+          "error": "HTTPError",
+          "path": "README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "the-just-noticeable.dlw/manifest.dlw.json"
+        }
+      ],
+      "files_eligible": 3,
+      "files_fetched": 0,
+      "files_selected": 3,
+      "files_skipped_budget": 0,
+      "files_skipped_size": 0,
+      "files_small_enough": 3,
+      "fork": false,
+      "head_revision_pinned": false,
+      "hits": [],
+      "next_file_index": 3,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/the-just-noticeable",
-      "status": "PENDING"
+      "scan_mode": "ALL_SIZE_ELIGIBLE_FILES",
+      "status": "SCANNED"
     },
     "DavidWise01/the-k-means": {
+      "archived": false,
+      "default_branch": "main",
+      "errors": [
+        {
+          "error": "HTTPError",
+          "path": "README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "the-k-means.dlw/manifest.dlw.json"
+        }
+      ],
+      "files_eligible": 3,
+      "files_fetched": 0,
+      "files_selected": 3,
+      "files_skipped_budget": 0,
+      "files_skipped_size": 0,
+      "files_small_enough": 3,
+      "fork": false,
+      "head_revision_pinned": false,
+      "hits": [],
+      "next_file_index": 3,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/the-k-means",
-      "status": "PENDING"
+      "scan_mode": "ALL_SIZE_ELIGIBLE_FILES",
+      "status": "SCANNED"
     },
     "DavidWise01/the-k-nearest-neighbors": {
+      "archived": false,
+      "default_branch": "main",
+      "errors": [
+        {
+          "error": "HTTPError",
+          "path": "README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "the-k-nearest-neighbors.dlw/manifest.dlw.json"
+        }
+      ],
+      "files_eligible": 3,
+      "files_fetched": 0,
+      "files_selected": 3,
+      "files_skipped_budget": 0,
+      "files_skipped_size": 0,
+      "files_small_enough": 3,
+      "fork": false,
+      "head_revision_pinned": false,
+      "hits": [],
+      "next_file_index": 3,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/the-k-nearest-neighbors",
-      "status": "PENDING"
+      "scan_mode": "ALL_SIZE_ELIGIBLE_FILES",
+      "status": "SCANNED"
     },
     "DavidWise01/the-ka": {
+      "archived": false,
+      "default_branch": "main",
+      "errors": [
+        {
+          "error": "HTTPError",
+          "path": "README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "the-ka.dlw/manifest.dlw.json"
+        }
+      ],
+      "files_eligible": 3,
+      "files_fetched": 0,
+      "files_selected": 3,
+      "files_skipped_budget": 0,
+      "files_skipped_size": 0,
+      "files_small_enough": 3,
+      "fork": false,
+      "head_revision_pinned": false,
+      "hits": [],
+      "next_file_index": 3,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/the-ka",
-      "status": "PENDING"
+      "scan_mode": "ALL_SIZE_ELIGIBLE_FILES",
+      "status": "SCANNED"
     },
     "DavidWise01/the-kalman-filter": {
+      "archived": false,
+      "default_branch": "main",
+      "errors": [
+        {
+          "error": "HTTPError",
+          "path": "README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "the-kalman-filter.dlw/manifest.dlw.json"
+        }
+      ],
+      "files_eligible": 3,
+      "files_fetched": 0,
+      "files_selected": 3,
+      "files_skipped_budget": 0,
+      "files_skipped_size": 0,
+      "files_small_enough": 3,
+      "fork": false,
+      "head_revision_pinned": false,
+      "hits": [],
+      "next_file_index": 3,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/the-kalman-filter",
-      "status": "PENDING"
+      "scan_mode": "ALL_SIZE_ELIGIBLE_FILES",
+      "status": "SCANNED"
     },
     "DavidWise01/the-kelly-criterion": {
+      "archived": false,
+      "default_branch": "main",
+      "errors": [
+        {
+          "error": "HTTPError",
+          "path": "README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "the-kelly-criterion.dlw/manifest.dlw.json"
+        }
+      ],
+      "files_eligible": 3,
+      "files_fetched": 0,
+      "files_selected": 3,
+      "files_skipped_budget": 0,
+      "files_skipped_size": 0,
+      "files_small_enough": 3,
+      "fork": false,
+      "head_revision_pinned": false,
+      "hits": [],
+      "next_file_index": 3,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/the-kelly-criterion",
-      "status": "PENDING"
+      "scan_mode": "ALL_SIZE_ELIGIBLE_FILES",
+      "status": "SCANNED"
     },
     "DavidWise01/the-kendall-w": {
+      "archived": false,
+      "default_branch": "main",
+      "errors": [
+        {
+          "error": "HTTPError",
+          "path": "README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "the-kendall-w.dlw/manifest.dlw.json"
+        }
+      ],
+      "files_eligible": 3,
+      "files_fetched": 0,
+      "files_selected": 3,
+      "files_skipped_budget": 0,
+      "files_skipped_size": 0,
+      "files_small_enough": 3,
+      "fork": false,
+      "head_revision_pinned": false,
+      "hits": [],
+      "next_file_index": 3,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/the-kendall-w",
-      "status": "PENDING"
+      "scan_mode": "ALL_SIZE_ELIGIBLE_FILES",
+      "status": "SCANNED"
     },
     "DavidWise01/the-kepler-third": {
+      "archived": false,
+      "default_branch": "main",
+      "errors": [
+        {
+          "error": "HTTPError",
+          "path": "README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "the-kepler-third.dlw/manifest.dlw.json"
+        }
+      ],
+      "files_eligible": 3,
+      "files_fetched": 0,
+      "files_selected": 3,
+      "files_skipped_budget": 0,
+      "files_skipped_size": 0,
+      "files_small_enough": 3,
+      "fork": false,
+      "head_revision_pinned": false,
+      "hits": [],
+      "next_file_index": 3,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/the-kepler-third",
-      "status": "PENDING"
+      "scan_mode": "ALL_SIZE_ELIGIBLE_FILES",
+      "status": "SCANNED"
     },
     "DavidWise01/the-kl-two": {
+      "archived": false,
+      "default_branch": "main",
+      "errors": [
+        {
+          "error": "HTTPError",
+          "path": "README.md"
+        }
+      ],
+      "files_eligible": 1,
+      "files_fetched": 0,
+      "files_selected": 1,
+      "files_skipped_budget": 0,
+      "files_skipped_size": 0,
+      "files_small_enough": 1,
+      "fork": false,
+      "head_revision_pinned": false,
+      "hits": [],
+      "next_file_index": 1,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/the-kl-two",
-      "status": "PENDING"
+      "scan_mode": "ALL_SIZE_ELIGIBLE_FILES",
+      "status": "SCANNED"
     },
     "DavidWise01/the-klens": {
+      "archived": false,
+      "default_branch": "main",
+      "errors": [
+        {
+          "error": "HTTPError",
+          "path": "README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "the-klens.dlw/manifest.dlw.json"
+        }
+      ],
+      "files_eligible": 3,
+      "files_fetched": 0,
+      "files_selected": 3,
+      "files_skipped_budget": 0,
+      "files_skipped_size": 0,
+      "files_small_enough": 3,
+      "fork": false,
+      "head_revision_pinned": false,
+      "hits": [],
+      "next_file_index": 3,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/the-klens",
-      "status": "PENDING"
+      "scan_mode": "ALL_SIZE_ELIGIBLE_FILES",
+      "status": "SCANNED"
     },
     "DavidWise01/the-klens-mobius": {
+      "archived": false,
+      "default_branch": "main",
+      "errors": [
+        {
+          "error": "HTTPError",
+          "path": "README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "the-klens-mobius.dlw/manifest.dlw.json"
+        }
+      ],
+      "files_eligible": 3,
+      "files_fetched": 0,
+      "files_selected": 3,
+      "files_skipped_budget": 0,
+      "files_skipped_size": 0,
+      "files_small_enough": 3,
+      "fork": false,
+      "head_revision_pinned": false,
+      "hits": [],
+      "next_file_index": 3,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/the-klens-mobius",
-      "status": "PENDING"
+      "scan_mode": "ALL_SIZE_ELIGIBLE_FILES",
+      "status": "SCANNED"
     },
     "DavidWise01/the-kotelnikov": {
+      "archived": false,
+      "default_branch": "main",
+      "errors": [
+        {
+          "error": "HTTPError",
+          "path": "README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "the-kotelnikov.dlw"
+        }
+      ],
+      "files_eligible": 3,
+      "files_fetched": 0,
+      "files_selected": 3,
+      "files_skipped_budget": 0,
+      "files_skipped_size": 0,
+      "files_small_enough": 3,
+      "fork": false,
+      "head_revision_pinned": false,
+      "hits": [],
+      "next_file_index": 3,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/the-kotelnikov",
-      "status": "PENDING"
+      "scan_mode": "ALL_SIZE_ELIGIBLE_FILES",
+      "status": "SCANNED"
     },
     "DavidWise01/the-krater": {
+      "archived": false,
+      "default_branch": "main",
+      "errors": [
+        {
+          "error": "HTTPError",
+          "path": "README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "the-krater.dlw/manifest.dlw.json"
+        }
+      ],
+      "files_eligible": 3,
+      "files_fetched": 0,
+      "files_selected": 3,
+      "files_skipped_budget": 0,
+      "files_skipped_size": 0,
+      "files_small_enough": 3,
+      "fork": false,
+      "head_revision_pinned": false,
+      "hits": [],
+      "next_file_index": 3,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/the-krater",
-      "status": "PENDING"
+      "scan_mode": "ALL_SIZE_ELIGIBLE_FILES",
+      "status": "SCANNED"
     },
     "DavidWise01/the-krippendorff-alpha": {
+      "archived": false,
+      "default_branch": "main",
+      "errors": [
+        {
+          "error": "HTTPError",
+          "path": "README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "the-krippendorff-alpha.dlw/manifest.dlw.json"
+        }
+      ],
+      "files_eligible": 3,
+      "files_fetched": 0,
+      "files_selected": 3,
+      "files_skipped_budget": 0,
+      "files_skipped_size": 0,
+      "files_small_enough": 3,
+      "fork": false,
+      "head_revision_pinned": false,
+      "hits": [],
+      "next_file_index": 3,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/the-krippendorff-alpha",
-      "status": "PENDING"
+      "scan_mode": "ALL_SIZE_ELIGIBLE_FILES",
+      "status": "SCANNED"
     },
     "DavidWise01/the-kuramoto": {
+      "archived": false,
+      "default_branch": "main",
+      "errors": [
+        {
+          "error": "HTTPError",
+          "path": "README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "the-kuramoto.dlw/manifest.dlw.json"
+        }
+      ],
+      "files_eligible": 3,
+      "files_fetched": 0,
+      "files_selected": 3,
+      "files_skipped_budget": 0,
+      "files_skipped_size": 0,
+      "files_small_enough": 3,
+      "fork": false,
+      "head_revision_pinned": false,
+      "hits": [],
+      "next_file_index": 3,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/the-kuramoto",
-      "status": "PENDING"
+      "scan_mode": "ALL_SIZE_ELIGIBLE_FILES",
+      "status": "SCANNED"
     },
     "DavidWise01/the-kv-cache": {
+      "archived": false,
+      "default_branch": "main",
+      "errors": [
+        {
+          "error": "HTTPError",
+          "path": "README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "the-kv-cache.dlw/manifest.dlw.json"
+        }
+      ],
+      "files_eligible": 3,
+      "files_fetched": 0,
+      "files_selected": 3,
+      "files_skipped_budget": 0,
+      "files_skipped_size": 0,
+      "files_small_enough": 3,
+      "fork": false,
+      "head_revision_pinned": false,
+      "hits": [],
+      "next_file_index": 3,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/the-kv-cache",
-      "status": "PENDING"
+      "scan_mode": "ALL_SIZE_ELIGIBLE_FILES",
+      "status": "SCANNED"
     },
     "DavidWise01/the-l-system": {
+      "archived": false,
+      "default_branch": "main",
+      "errors": [
+        {
+          "error": "HTTPError",
+          "path": "README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "the-l-system.dlw/manifest.dlw.json"
+        }
+      ],
+      "files_eligible": 3,
+      "files_fetched": 0,
+      "files_selected": 3,
+      "files_skipped_budget": 0,
+      "files_skipped_size": 0,
+      "files_small_enough": 3,
+      "fork": false,
+      "head_revision_pinned": false,
+      "hits": [],
+      "next_file_index": 3,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/the-l-system",
-      "status": "PENDING"
+      "scan_mode": "ALL_SIZE_ELIGIBLE_FILES",
+      "status": "SCANNED"
     },
     "DavidWise01/the-l1-l2": {
+      "archived": false,
+      "default_branch": "main",
+      "errors": [
+        {
+          "error": "HTTPError",
+          "path": "README.md"
+        }
+      ],
+      "files_eligible": 1,
+      "files_fetched": 0,
+      "files_selected": 1,
+      "files_skipped_budget": 0,
+      "files_skipped_size": 0,
+      "files_small_enough": 1,
+      "fork": false,
+      "head_revision_pinned": false,
+      "hits": [],
+      "next_file_index": 1,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/the-l1-l2",
-      "status": "PENDING"
+      "scan_mode": "ALL_SIZE_ELIGIBLE_FILES",
+      "status": "SCANNED"
     },
     "DavidWise01/the-lacuna": {
+      "archived": false,
+      "default_branch": "main",
+      "errors": [
+        {
+          "error": "HTTPError",
+          "path": "README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "the-lacuna.dlw/manifest.dlw.json"
+        }
+      ],
+      "files_eligible": 3,
+      "files_fetched": 0,
+      "files_selected": 3,
+      "files_skipped_budget": 0,
+      "files_skipped_size": 0,
+      "files_small_enough": 3,
+      "fork": false,
+      "head_revision_pinned": false,
+      "hits": [],
+      "next_file_index": 3,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/the-lacuna",
-      "status": "PENDING"
+      "scan_mode": "ALL_SIZE_ELIGIBLE_FILES",
+      "status": "SCANNED"
     },
     "DavidWise01/the-ladder-of-languages": {
+      "archived": false,
+      "default_branch": "main",
+      "errors": [
+        {
+          "error": "HTTPError",
+          "path": "README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "the-ladder-of-languages.dlw/manifest.dlw.json"
+        }
+      ],
+      "files_eligible": 3,
+      "files_fetched": 0,
+      "files_selected": 3,
+      "files_skipped_budget": 0,
+      "files_skipped_size": 0,
+      "files_small_enough": 3,
+      "fork": false,
+      "head_revision_pinned": false,
+      "hits": [],
+      "next_file_index": 3,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/the-ladder-of-languages",
-      "status": "PENDING"
+      "scan_mode": "ALL_SIZE_ELIGIBLE_FILES",
+      "status": "SCANNED"
     },
     "DavidWise01/the-lagrange-multiplier": {
+      "archived": false,
+      "default_branch": "main",
+      "errors": [
+        {
+          "error": "HTTPError",
+          "path": "README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "the-lagrange-multiplier.dlw/manifest.dlw.json"
+        }
+      ],
+      "files_eligible": 3,
+      "files_fetched": 0,
+      "files_selected": 3,
+      "files_skipped_budget": 0,
+      "files_skipped_size": 0,
+      "files_small_enough": 3,
+      "fork": false,
+      "head_revision_pinned": false,
+      "hits": [],
+      "next_file_index": 3,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/the-lagrange-multiplier",
-      "status": "PENDING"
+      "scan_mode": "ALL_SIZE_ELIGIBLE_FILES",
+      "status": "SCANNED"
     },
     "DavidWise01/the-lambda-calculus": {
+      "archived": false,
+      "default_branch": "main",
+      "errors": [
+        {
+          "error": "HTTPError",
+          "path": "README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "the-lambda-calculus.dlw/manifest.dlw.json"
+        }
+      ],
+      "files_eligible": 3,
+      "files_fetched": 0,
+      "files_selected": 3,
+      "files_skipped_budget": 0,
+      "files_skipped_size": 0,
+      "files_small_enough": 3,
+      "fork": false,
+      "head_revision_pinned": false,
+      "hits": [],
+      "next_file_index": 3,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/the-lambda-calculus",
-      "status": "PENDING"
+      "scan_mode": "ALL_SIZE_ELIGIBLE_FILES",
+      "status": "SCANNED"
     },
     "DavidWise01/the-lanchester-law": {
+      "archived": false,
+      "default_branch": "main",
+      "errors": [
+        {
+          "error": "HTTPError",
+          "path": "README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "the-lanchester-law.dlw/manifest.dlw.json"
+        }
+      ],
+      "files_eligible": 3,
+      "files_fetched": 0,
+      "files_selected": 3,
+      "files_skipped_budget": 0,
+      "files_skipped_size": 0,
+      "files_small_enough": 3,
+      "fork": false,
+      "head_revision_pinned": false,
+      "hits": [],
+      "next_file_index": 3,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/the-lanchester-law",
-      "status": "PENDING"
+      "scan_mode": "ALL_SIZE_ELIGIBLE_FILES",
+      "status": "SCANNED"
     },
     "DavidWise01/the-langton-ant": {
+      "archived": false,
+      "default_branch": "main",
+      "errors": [
+        {
+          "error": "HTTPError",
+          "path": "README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "the-langton-ant.dlw/manifest.dlw.json"
+        }
+      ],
+      "files_eligible": 3,
+      "files_fetched": 0,
+      "files_selected": 3,
+      "files_skipped_budget": 0,
+      "files_skipped_size": 0,
+      "files_small_enough": 3,
+      "fork": false,
+      "head_revision_pinned": false,
+      "hits": [],
+      "next_file_index": 3,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/the-langton-ant",
-      "status": "PENDING"
+      "scan_mode": "ALL_SIZE_ELIGIBLE_FILES",
+      "status": "SCANNED"
     },
     "DavidWise01/the-language-of-the-machine": {
+      "archived": false,
+      "default_branch": "main",
+      "errors": [
+        {
+          "error": "HTTPError",
+          "path": "README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "agents/_personas.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "agents/manifest.dlw.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "build.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "language-of-the-machine.dlw/manifest.dlw.json"
+        }
+      ],
+      "files_eligible": 6,
+      "files_fetched": 0,
+      "files_selected": 6,
+      "files_skipped_budget": 0,
+      "files_skipped_size": 0,
+      "files_small_enough": 6,
+      "fork": false,
+      "head_revision_pinned": false,
+      "hits": [],
+      "next_file_index": 6,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/the-language-of-the-machine",
-      "status": "PENDING"
+      "scan_mode": "ALL_SIZE_ELIGIBLE_FILES",
+      "status": "SCANNED"
     },
     "DavidWise01/the-last-king-of-osten-ard": {
+      "archived": false,
+      "default_branch": "main",
+      "errors": [
+        {
+          "error": "HTTPError",
+          "path": "README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "agents/_personas.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "lko.dlw/manifest.dlw.json"
+        }
+      ],
+      "files_eligible": 4,
+      "files_fetched": 0,
+      "files_selected": 4,
+      "files_skipped_budget": 0,
+      "files_skipped_size": 0,
+      "files_small_enough": 4,
+      "fork": false,
+      "head_revision_pinned": false,
+      "hits": [],
+      "next_file_index": 4,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/the-last-king-of-osten-ard",
-      "status": "PENDING"
+      "scan_mode": "ALL_SIZE_ELIGIBLE_FILES",
+      "status": "SCANNED"
     },
     "DavidWise01/the-last-mimzy": {
+      "archived": false,
+      "default_branch": "main",
+      "errors": [
+        {
+          "error": "HTTPError",
+          "path": "README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "agents/_personas.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "build.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "lmz.dlw/manifest.dlw.json"
+        }
+      ],
+      "files_eligible": 5,
+      "files_fetched": 0,
+      "files_selected": 5,
+      "files_skipped_budget": 0,
+      "files_skipped_size": 0,
+      "files_small_enough": 5,
+      "fork": false,
+      "head_revision_pinned": false,
+      "hits": [],
+      "next_file_index": 5,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/the-last-mimzy",
-      "status": "PENDING"
+      "scan_mode": "ALL_SIZE_ELIGIBLE_FILES",
+      "status": "SCANNED"
     },
     "DavidWise01/the-lateral-inhibition": {
+      "archived": false,
+      "default_branch": "main",
+      "errors": [
+        {
+          "error": "HTTPError",
+          "path": "README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "the-lateral-inhibition.dlw/manifest.dlw.json"
+        }
+      ],
+      "files_eligible": 3,
+      "files_fetched": 0,
+      "files_selected": 3,
+      "files_skipped_budget": 0,
+      "files_skipped_size": 0,
+      "files_small_enough": 3,
+      "fork": false,
+      "head_revision_pinned": false,
+      "hits": [],
+      "next_file_index": 3,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/the-lateral-inhibition",
-      "status": "PENDING"
+      "scan_mode": "ALL_SIZE_ELIGIBLE_FILES",
+      "status": "SCANNED"
     },
     "DavidWise01/the-lattice": {
+      "archived": false,
+      "default_branch": "main",
+      "errors": [
+        {
+          "error": "HTTPError",
+          "path": "README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/cubit-baby-cubi-nursery.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/cubit-cubit-map.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/cubit-decentralized-cubit.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/cubit-nested-cubit-synth.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/cubit-sentient-cubit.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/10-3-merkle-tree-10-3-v1.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/10-3-merkle-tree-10-x-60-v1.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/ai-ethics-geometric-emergent-v1.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/attribute-seed-studio-hypercube-yes-on-no.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/attribute-seed-studio-index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/automata-theory-studio-automata-00-primer.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/automata-theory-studio-automata-01-finite.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/automata-theory-studio-automata-02-regex.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/automata-theory-studio-automata-03-pda.html"
+        }
+      ],
+      "files_eligible": 115,
+      "files_fetched": 0,
+      "files_selected": 16,
+      "files_skipped_budget": 93,
+      "files_skipped_size": 6,
+      "files_small_enough": 109,
+      "fork": false,
+      "head_revision_pinned": false,
+      "hits": [],
+      "next_file_index": 16,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/the-lattice",
-      "status": "PENDING"
+      "scan_mode": "RESUMABLE_PARTIAL",
+      "status": "PARTIAL"
     },
     "DavidWise01/the-lattice-doesnt-dream": {
+      "archived": false,
+      "default_branch": "main",
+      "errors": [
+        {
+          "error": "HTTPError",
+          "path": "README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "the-lattice-doesnt-dream.dlw/manifest.dlw.json"
+        }
+      ],
+      "files_eligible": 3,
+      "files_fetched": 0,
+      "files_selected": 3,
+      "files_skipped_budget": 0,
+      "files_skipped_size": 0,
+      "files_small_enough": 3,
+      "fork": false,
+      "head_revision_pinned": false,
+      "hits": [],
+      "next_file_index": 3,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/the-lattice-doesnt-dream",
-      "status": "PENDING"
+      "scan_mode": "ALL_SIZE_ELIGIBLE_FILES",
+      "status": "SCANNED"
     },
     "DavidWise01/the-laundered-provenance": {
+      "archived": false,
+      "default_branch": "main",
+      "errors": [
+        {
+          "error": "HTTPError",
+          "path": "README.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "the-laundered-provenance.dlw/manifest.dlw.json"
+        }
+      ],
+      "files_eligible": 3,
+      "files_fetched": 0,
+      "files_selected": 3,
+      "files_skipped_budget": 0,
+      "files_skipped_size": 0,
+      "files_small_enough": 3,
+      "fork": false,
+      "head_revision_pinned": false,
+      "hits": [],
+      "next_file_index": 3,
+      "observed_utc": "2026-12-05T07:44:56.331399+00:00",
       "repo": "DavidWise01/the-laundered-provenance",
-      "status": "PENDING"
+      "scan_mode": "ALL_SIZE_ELIGIBLE_FILES",
+      "status": "SCANNED"
     },
     "DavidWise01/the-layered-realm": {
       "repo": "DavidWise01/the-layered-realm",
