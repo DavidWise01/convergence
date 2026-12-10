@@ -1,0 +1,29 @@
+name: CONVERGENCE-026 original projection evidence gate
+on:
+  push:
+    paths:
+      - 'research/shadows026/**'
+      - 'research/CONVERGENCE-026-ORIGINAL-PROJECTION-GATE.md'
+      - '.github/workflows/shadows026.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  evidence-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Exact arithmetic fail-closed fixture tests
+        env:
+          PYTHONPATH: research/shadows026
+        run: |
+          python -m compileall -q research/shadows026
+          python -m unittest discover -s research/shadows026 -p 'test_*.py' -v
+      - name: Original source qualification remains HOLD
+        run: |
+          echo "CONVERGENCE-026 synthetic verifier checks only"
+          echo "HJC-125 six original matrices not supplied"
+          echo "HJC-125 exact joint-kernel result: HOLD"
