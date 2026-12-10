@@ -1,0 +1,29 @@
+name: CONVERGENCE-025 exact shadow reconstruction
+on:
+  push:
+    paths:
+      - 'research/shadows025/**'
+      - 'research/CONVERGENCE-025-RECONSTRUCTION-FROM-SHADOWS.md'
+      - '.github/workflows/shadows025.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-fixtures:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Exact synthetic projection and CRT regression
+        env:
+          PYTHONPATH: research/shadows025
+        run: |
+          python -m compileall -q research/shadows025
+          python -m unittest discover -s research/shadows025 -p 'test_*.py' -v
+      - name: Qualification boundary
+        run: |
+          echo "Only synthetic exact fixtures were tested."
+          echo "Original HJC-125 projector replay: HOLD"
+          echo "Root XIX global existence: HOLD"
