@@ -36,6 +36,8 @@ def matrix_parse(m,n):
                 if type(val) is not str or not val or any(v in val.lower() for v in ("nan","inf","e")):
                     raise QualificationHold("matrix entries require exact rational strings")
         return [[Fraction(v) for v in row] for row in m]
+    except QualificationHold:
+        raise
     except (ValueError,ZeroDivisionError) as e:
         raise QualificationHold("nonrational projector entry") from e
 
