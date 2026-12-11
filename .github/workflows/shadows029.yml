@@ -1,0 +1,29 @@
+name: CONVERGENCE-029 independently checkable rank witness
+on:
+  push:
+    paths:
+      - 'research/shadows029/**'
+      - 'research/CONVERGENCE-029-EXACT-RANK-WITNESS.md'
+      - '.github/workflows/shadows029.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-certification:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Exact determinant and nullspace fixtures
+        env:
+          PYTHONPATH: research/shadows029
+        run: |
+          python -m compileall -q research/shadows029
+          python -m unittest discover -s research/shadows029 -p 'test_*.py' -v
+      - name: Historical input boundary
+        run: |
+          echo "Nine synthetic arithmetic tests only"
+          echo "Original HJC-125 six matrices: HOLD"
+          echo "Original HJC-125 joint rank: HOLD"
