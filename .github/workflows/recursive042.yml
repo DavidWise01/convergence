@@ -1,0 +1,30 @@
+name: CONVERGENCE-042 cross-process differential replay
+on:
+  push:
+    paths:
+      - 'research/recursive042/**'
+      - 'research/CONVERGENCE-042-CROSS-PROCESS-REPLAY.md'
+      - '.github/workflows/recursive042.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cross-process-replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install pinned approval verification dependency
+        run: python -m pip install 'cryptography>=46,<47'
+      - name: Reproduce exact candidate results across worker processes
+        env:
+          PYTHONPATH: research/recursive040:research/recursive041:research/recursive042
+        run: |
+          python -m compileall -q research/recursive040 research/recursive041 research/recursive042
+          python -m unittest discover -s research/recursive042 -p 'test_*.py' -v
+      - name: Maintain execution boundary
+        run: |
+          echo 'Accepted evidence is a PLAN only, not executed self-modification.'
+          echo 'Independent custody, external finality and original HJC-125 reconstruction: HOLD.'
