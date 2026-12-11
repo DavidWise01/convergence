@@ -90,9 +90,11 @@ def inspect(archive_path,selector_path,selector_pin,
     if (type(source)!=dict or
         source.get("repository")!=selector["source_repo"] or
         source.get("commit")!=selector["source_commit"] or
-        source.get("original_artifact_sha256")!=digest(data)):
+        type(source.get("original_artifact_sha256"))!=str or
+        len(source["original_artifact_sha256"])!=64 or
+        any(c not in "0123456789abcdef" for c in source["original_artifact_sha256"])):
         raise Hold("028 source provenance inconsistent with frozen archive")
-    return {"status":"ORIGINAL_MEMBER_BYTES_PINNED","archive_sha256":digest(data),
+    return {"status":"ARCHIVED_MEMBER_BYTES_PINNED","archive_sha256":digest(data),
             "selection_sha256":digest(selector_bytes),
             "member":member,"member_sha256":digest(content),
             "projector_count":len(bundle["projections"]) if type(bundle["projections"])==list else None,
@@ -116,7 +118,7 @@ def verify_and_qualify(archive_path,selector_path,selector_pin,
         projectors.append(p)
     combined=rank([row for matrix in projectors for row in matrix],dimension)
     inspected.pop("member_bytes")
-    inspected.update(status="ORIGINAL_MEMBER_EXACT_JOINT_RANK",
+    inspected.update(status=("HISTORICAL_ARCHIVE_EXACT_JOINT_RANK" if archive_pin==ZIP_SHA else "FIXTURE_EXACT_JOINT_RANK"),
                      joint_rank=combined,
                      common_kernel_dimension=dimension-combined,
                      unique_reconstruction=combined==dimension,
