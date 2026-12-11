@@ -1,0 +1,62 @@
+name: CONVERGENCE-071 immutable publication and recovery
+on:
+  push:
+    paths:
+      - 'research/recursive071/**'
+      - 'research/CONVERGENCE-071-IMMUTABLE-PUBLICATION.md'
+      - '.github/workflows/recursive071.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  retained-readback:
+    name: Witness publication Python ${{ matrix.python-version }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ['3.12','3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install verifier
+        run: python -m pip install 'cryptography>=46,<47'
+      - name: Requalify 069 and 070 historical fixtures
+        run: |
+          python -m unittest discover -s research/recursive069 -p 'test_*.py' -v
+          python -m unittest discover -s research/recursive070 -p 'test_*.py' -v
+      - name: Qualify 071 cross-session retained readback
+        run: |
+          python -m compileall -q research/recursive071
+          python -m unittest discover -s research/recursive071 -p 'test_*.py' -v
+      - name: Preserve independent custody HOLD
+        run: |
+          echo 'Synthetic publication fixtures are not independently administered witnesses.'
+          echo 'independent_custody=UNVERIFIED external_finality=HOLD deployment=HOLD'
+  live-immutable-report:
+    name: Live original GitHub commit HTTPS
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Verify real remote exact original twice without promotion
+        env:
+          GITHUB_COMMIT: ${{ github.sha }}
+        run: |
+          python - <<'PY'
+          import hashlib, os, sys
+          sys.path.insert(0,"research/recursive071")
+          from publication071 import read_exact
+          path="research/CONVERGENCE-071-IMMUTABLE-PUBLICATION.md"
+          original=open(path,"rb").read()
+          expected=hashlib.sha256(original).hexdigest()
+          url=f"https://raw.githubusercontent.com/DavidWise01/convergence/{os.environ['GITHUB_COMMIT']}/{path}"
+          result=read_exact(url,expected)
+          if result != original: raise SystemExit("Original-byte comparison failed")
+          print("CONVERGENCE-071 immutable HTTPS double readback PASS")
+          print("independent_custody=UNVERIFIED external_finality=HOLD")
+          PY
