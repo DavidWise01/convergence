@@ -1,0 +1,39 @@
+name: CONVERGENCE-039 actual HTTPS remote readback
+on:
+  push:
+    paths:
+      - 'research/shadows039/**'
+      - 'research/CONVERGENCE-039-REMOTE-RETRIEVAL.md'
+      - '.github/workflows/shadows039.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  authenticated-remote-readback:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install Ed25519 verification
+        run: python -m pip install 'cryptography>=46,<47'
+      - name: Real HTTP loopback and adversarial verification
+        env:
+          PYTHONPATH: research/shadows037:research/shadows038:research/shadows039
+        run: |
+          python -m compileall -q research/shadows037 research/shadows038 research/shadows039
+          python -m unittest discover -s research/shadows039 -p 'test_*.py' -v
+      - name: Live pinned GitHub HTTPS readback
+        env:
+          PYTHONPATH: research/shadows037:research/shadows038:research/shadows039
+        run: |
+          EXPECTED=$(sha256sum research/CONVERGENCE-039-REMOTE-RETRIEVAL.md | cut -d' ' -f1)
+          URL="https://raw.githubusercontent.com/DavidWise01/convergence/${GITHUB_SHA}/research/CONVERGENCE-039-REMOTE-RETRIEVAL.md"
+          python research/shadows039/remote039.py fetch "$URL" "$EXPECTED" raw.githubusercontent.com /tmp/convergence039-live-readback.txt
+          cmp research/CONVERGENCE-039-REMOTE-RETRIEVAL.md /tmp/convergence039-live-readback.txt
+      - name: Preserve evidence boundary
+        run: |
+          echo 'Actual GitHub remote byte readback is NOT independent witness custody.'
+          echo 'HJC-125 original projection reconstruction: HOLD'
+          echo 'External finality: HOLD'
