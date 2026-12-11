@@ -1,0 +1,29 @@
+name: CONVERGENCE-032 interruption recovery
+on:
+  push:
+    paths:
+      - 'research/shadows032/**'
+      - 'research/CONVERGENCE-032-INTERRUPTION-RECOVERY.md'
+      - '.github/workflows/shadows032.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  process-exit-replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Actual process termination and fresh readback tests
+        env:
+          PYTHONPATH: research/shadows029:research/shadows030:research/shadows031:research/shadows032
+        run: |
+          python -m compileall -q research/shadows029 research/shadows030 research/shadows031 research/shadows032
+          python -m unittest discover -s research/shadows032 -p 'test_*.py' -v
+      - name: Original source and custody limitations
+        run: |
+          echo "Child os._exit is NOT a hardware power-loss test."
+          echo "Local checkpoint is NOT independent custody."
+          echo "Original HJC-125 matrix and HJC-132 archive: HOLD."
