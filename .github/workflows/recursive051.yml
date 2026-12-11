@@ -1,0 +1,52 @@
+name: CONVERGENCE-051 signed historical archive witness
+on:
+  push:
+    paths:
+      - 'research/recursive051/**'
+      - 'research/CONVERGENCE-051-SIGNED-ARCHIVE-WITNESS.md'
+      - '.github/workflows/recursive051.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  signed-history:
+    name: Witness and history tests Python ${{ matrix.python-version }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ['3.12','3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install Ed25519 verifier
+        run: python -m pip install 'cryptography>=46,<47'
+      - name: Reverify full history and signed archive witness
+        env:
+          PYTHONPATH: research/recursive040:research/recursive041:research/recursive043:research/recursive044:research/recursive045:research/recursive046:research/recursive047:research/recursive048:research/recursive049:research/recursive050:research/recursive051:research/shadows037:research/shadows038:research/shadows039
+        run: |
+          python -m compileall -q research/recursive051
+          python -m unittest discover -s research/recursive051 -p 'test_*.py' -v
+      - name: Preserve separate-custody and execution boundaries
+        run: |
+          echo 'All fixture keys are local synthetic sources; outside custody HOLD.'
+          echo 'Automatic source modification and deployment DISABLED.'
+  live-immutable-publication:
+    name: Verify GitHub exact immutable report bytes
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install 'cryptography>=46,<47'
+      - name: Read exact original report back over HTTPS
+        env:
+          PYTHONPATH: research/shadows037:research/shadows038:research/shadows039
+        run: |
+          EXPECTED=$(sha256sum research/CONVERGENCE-051-SIGNED-ARCHIVE-WITNESS.md | cut -d' ' -f1)
+          URL="https://raw.githubusercontent.com/DavidWise01/convergence/${GITHUB_SHA}/research/CONVERGENCE-051-SIGNED-ARCHIVE-WITNESS.md"
+          python research/shadows039/remote039.py fetch "$URL" "$EXPECTED" raw.githubusercontent.com /tmp/convergence051-live
+          cmp research/CONVERGENCE-051-SIGNED-ARCHIVE-WITNESS.md /tmp/convergence051-live
