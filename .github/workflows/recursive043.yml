@@ -1,0 +1,84 @@
+name: CONVERGENCE-043 environment-diverse replay and review
+on:
+  push:
+    paths:
+      - 'research/recursive043/**'
+      - 'research/CONVERGENCE-043-ENVIRONMENT-DIVERSE-REPLAY.md'
+      - '.github/workflows/recursive043.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  produce:
+    name: Reproduce with Python ${{ matrix.python-version }}
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ['3.12', '3.13']
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install review verification dependency
+        run: python -m pip install 'cryptography>=46,<47'
+      - name: Reconstruct frozen candidate and replay
+        env:
+          PYTHONPATH: research/recursive040:research/recursive041:research/recursive043
+        run: |
+          python -m compileall -q research/recursive040 research/recursive041 research/recursive043
+          python research/recursive043/runner043.py produce "python_${{ matrix.python-version }}" evidence
+          python -m unittest discover -s research/recursive043 -p 'test_*.py' -v
+      - uses: actions/upload-artifact@v4
+        with:
+          name: evidence-python-${{ matrix.python-version }}
+          path: |
+            evidence/evaluation.json
+            evidence/manifest.json
+          if-no-files-found: error
+          retention-days: 30
+  reconcile:
+    name: Compare real Python 3.12 and 3.13 evidence
+    needs: produce
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install Ed25519 verifier
+        run: python -m pip install 'cryptography>=46,<47'
+      - uses: actions/download-artifact@v4
+        with:
+          name: evidence-python-3.12
+          path: evidence/py312
+      - uses: actions/download-artifact@v4
+        with:
+          name: evidence-python-3.13
+          path: evidence/py313
+      - name: Exact cross-environment comparison
+        id: comparison
+        continue-on-error: true
+        env:
+          PYTHONPATH: research/recursive040:research/recursive041:research/recursive043
+        run: |
+          python research/recursive043/runner043.py compare evidence/py312 evidence/py313 evidence/comparison.json
+      - name: Retain exact comparison evidence even on mismatch
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: evidence-python-comparison
+          path: evidence/comparison.json
+          if-no-files-found: ignore
+          retention-days: 30
+      - name: Stop on mismatch
+        if: steps.comparison.outcome != 'success'
+        run: |
+          echo "HOLD: cross-environment reproduction mismatch or failed verification"
+          exit 1
+      - name: Preserve authority boundary
+        run: |
+          echo 'Two different Python versions PASS only reproducible bounded lookup fixtures.'
+          echo 'Approval: PLAN_REVIEW_ONLY. Code installation and deployment: HOLD.'
+          echo 'Independent external custodian and HJC-125 original reconstruction: HOLD.'
