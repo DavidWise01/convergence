@@ -60,8 +60,9 @@ class Highwater036Tests(unittest.TestCase):
         self.assertEqual(self.cps.audit(second["tip"],rotation["tip"],True)["latest_checkpoint_epoch"],1)
     def test_009_substituted_public_key_denied(self):
         first=self.checkpoint()
-        self.cps.db.execute("UPDATE checkpoints SET payload=replace(CAST(payload AS TEXT),?,?)",
-                            (self.p0,self.p2))
+        original=self.cps.db.execute("SELECT payload FROM checkpoints WHERE sequence=1").fetchone()[0]
+        altered=original.replace(self.p0.encode(),self.p2.encode())
+        self.cps.db.execute("UPDATE checkpoints SET payload=? WHERE sequence=1",(altered,))
         with self.assertRaisesRegex(Hold,"substituted epoch"):
             self.cps.audit(first["tip"],self.g0)
     def test_010_forged_signature_denied(self):
