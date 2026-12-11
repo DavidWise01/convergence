@@ -1,0 +1,52 @@
+name: CONVERGENCE-062 dual original custodian succession
+on:
+  push:
+    paths:
+      - 'research/recursive062/**'
+      - 'research/CONVERGENCE-062-DUAL-CUSTODY-SUCCESSION.md'
+      - '.github/workflows/recursive062.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  dual-signed-custody:
+    name: Dual original signed custody Python ${{ matrix.python-version }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ['3.12','3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install Ed25519 verifier
+        run: python -m pip install 'cryptography>=46,<47'
+      - name: Verify complete dual source ancestry, replay and signed retained originals
+        env:
+          PYTHONPATH: research/recursive040:research/recursive041:research/recursive043:research/recursive044:research/recursive045:research/recursive046:research/recursive047:research/recursive048:research/recursive049:research/recursive050:research/recursive051:research/recursive052:research/recursive053:research/recursive054:research/recursive055:research/recursive056:research/recursive057:research/recursive058:research/recursive059:research/recursive060:research/recursive061:research/recursive062:research/shadows037:research/shadows038:research/shadows039
+        run: |
+          python -m compileall -q research/recursive062
+          python -m unittest discover -s research/recursive062 -p 'test_*.py' -v
+      - name: Preserve synthetic evidence boundary
+        run: |
+          echo 'Both source custodians are locally controlled fixture identities.'
+          echo 'Independent custody UNVERIFIED; external finality HOLD; deployment DISABLED.'
+  original-publication:
+    name: Live pinned immutable GitHub HTTPS report
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install 'cryptography>=46,<47'
+      - name: Verify exact original report
+        env:
+          PYTHONPATH: research/shadows037:research/shadows038:research/shadows039
+        run: |
+          EXPECTED=$(sha256sum research/CONVERGENCE-062-DUAL-CUSTODY-SUCCESSION.md | cut -d' ' -f1)
+          URL="https://raw.githubusercontent.com/DavidWise01/convergence/${GITHUB_SHA}/research/CONVERGENCE-062-DUAL-CUSTODY-SUCCESSION.md"
+          python research/shadows039/remote039.py fetch "$URL" "$EXPECTED" raw.githubusercontent.com /tmp/convergence062-original
+          cmp research/CONVERGENCE-062-DUAL-CUSTODY-SUCCESSION.md /tmp/convergence062-original
