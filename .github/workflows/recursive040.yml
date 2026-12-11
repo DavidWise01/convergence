@@ -1,0 +1,29 @@
+name: CONVERGENCE-040 bounded brace box toroid recursive improvement
+on:
+  push:
+    paths:
+      - 'research/recursive040/**'
+      - 'research/CONVERGENCE-040-RECURSIVE-SELF-IMPROVEMENT.md'
+      - '.github/workflows/recursive040.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  deterministic-bounded-rsi:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Compile bounded controller
+        run: python -m compileall -q research/recursive040
+      - name: Test self/time/other independent proposal gates
+        env:
+          PYTHONPATH: research/recursive040
+        run: python -m unittest discover -s research/recursive040 -p 'test_*.py' -v
+      - name: Safety and custody boundary
+        run: |
+          echo 'Controller accepts plans only: execution NOT_EXECUTED'
+          echo 'No autonomous self modification or deployment.'
+          echo 'Independent source custody and historical HJC-125 reconstruction: HOLD'
