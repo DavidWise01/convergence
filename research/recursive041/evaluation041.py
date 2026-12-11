@@ -88,6 +88,14 @@ def evaluate(controller,proposal_id,baseline_file,candidate_file,cases_file,case
     if len(matching)!=1 or matching[0]["execution"]!="NOT_EXECUTED":
         raise Hold("041 original 040 receipt absent")
     original=matching[0]
+    if (original.get("receipt_sha")!=digest({k:v for k,v in original.items() if k!="receipt_sha"}) or
+        original.get("proposal_id")!=proposal_id or
+        original.get("previous_sha")!=controller.baseline_sha or
+        original.get("candidate_sha")!=proposal["candidate_sha"] or
+        type(original.get("gates"))!=dict or
+        set(original["gates"])!={"define_self","fine_self","others_not_self"} or
+        any(v is not True for v in original["gates"].values())):
+        raise Hold("041 accepted-plan receipt or candidate binding altered")
     baseline=function(read_pinned(baseline_file,controller.baseline_sha))
     candidate=function(read_pinned(candidate_file,proposal["candidate_sha"]))
     entries=cases(read_pinned(cases_file,cases_pin))
