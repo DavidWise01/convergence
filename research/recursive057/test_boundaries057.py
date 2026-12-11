@@ -77,9 +77,15 @@ class Boundary057Tests(unittest.TestCase):
         self.assertEqual(marker.read_text(),phase)
         return orig
     def checked(self,phase,expected=None,**changes):
-        proof=self.fixture.check()
-        successor=hashbytes(canonical(proof)+self.previous.encode())
-        tip=expected if expected is not None else (successor if phase=="AFTER_COMMIT" else self.previous)
+        # Do not pre-qualify damaged originals in the test harness:
+        # exercise the 057 verifier's own fail-closed source handling.
+        if expected is not None:
+            tip=expected
+        elif phase=="AFTER_COMMIT":
+            proof=self.fixture.check()
+            tip=hashbytes(canonical(proof)+self.previous.encode())
+        else:
+            tip=self.previous
         args=dict(ledger_path=self.ledger_file,previous_tip=self.previous,
             original055_args=self.args(),checkpoint=tip,
             nonce=self.fixture.nonce,phase=phase,loopback_test=True)
