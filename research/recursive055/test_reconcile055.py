@@ -179,7 +179,8 @@ from reconcile055 import Ledger,GENESIS
 p,proof,pub,pin=sys.argv[1:]
 with Ledger(p,pub,pin) as d:
     result=d.consume(json.loads(open(proof,'rb').read()),GENESIS)
-    open(p+'.expected','w').write(result['tip'])
+    from pathlib import Path
+    Path(p+'.expected').write_text(result['tip'])
     os._exit(0)
 """
         env=dict(os.environ)
