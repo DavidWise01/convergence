@@ -1,0 +1,52 @@
+name: CONVERGENCE-052 external archive highwater and consumption
+on:
+  push:
+    paths:
+      - 'research/recursive052/**'
+      - 'research/CONVERGENCE-052-EXTERNAL-HIGHWATER.md'
+      - '.github/workflows/recursive052.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  external-highwater-fixtures:
+    name: Signed archive highwater Python ${{ matrix.python-version }}
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ['3.12','3.13']
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install Ed25519 signature verification
+        run: python -m pip install 'cryptography>=46,<47'
+      - name: Reverify complete history and external highwater
+        env:
+          PYTHONPATH: research/recursive040:research/recursive041:research/recursive043:research/recursive044:research/recursive045:research/recursive046:research/recursive047:research/recursive048:research/recursive049:research/recursive050:research/recursive051:research/recursive052:research/shadows037:research/shadows038:research/shadows039
+        run: |
+          python -m compileall -q research/recursive052
+          python -m unittest discover -s research/recursive052 -p 'test_*.py' -v
+      - name: Keep external independence on HOLD
+        run: |
+          echo 'Locally generated CI witness keys do not prove outside custody.'
+          echo 'External finality HOLD; autonomous deployment DISABLED.'
+  live-github-readback:
+    name: Pinned immutable GitHub HTTPS publication
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install 'cryptography>=46,<47'
+      - name: Verify published original report bytes
+        env:
+          PYTHONPATH: research/shadows037:research/shadows038:research/shadows039
+        run: |
+          EXPECTED=$(sha256sum research/CONVERGENCE-052-EXTERNAL-HIGHWATER.md | cut -d' ' -f1)
+          URL="https://raw.githubusercontent.com/DavidWise01/convergence/${GITHUB_SHA}/research/CONVERGENCE-052-EXTERNAL-HIGHWATER.md"
+          python research/shadows039/remote039.py fetch "$URL" "$EXPECTED" raw.githubusercontent.com /tmp/convergence052-original
+          cmp research/CONVERGENCE-052-EXTERNAL-HIGHWATER.md /tmp/convergence052-original
