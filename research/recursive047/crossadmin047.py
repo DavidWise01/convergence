@@ -146,6 +146,7 @@ def qualify(source_file,source_sha,source_admin_pub,source_admin_pin,source_witn
             "ordinal":highwater_proof["ordinal"],"nonce":highwater_proof["nonce"],
             "predecessor":expected_predecessor,"signed_highwater_sha":signed["receipt_sha"],
             "source_attestation_sha":source_sha,"highwater_attestation_sha":high_sha,
+            "source_admin_key_sha":source_admin_pin,"highwater_admin_key_sha":high_admin_pin,
             "source_witness_id":anchors["source_witness_id"],
             "highwater_witness_id":anchors["highwater_witness_id"],
             "source_witness_key_sha":anchors["source_witness_key_sha"],
@@ -192,8 +193,11 @@ class Registry:
                 hashbytes(raw+tip.encode())!=commit):
                 raise Hold("047 retained admission altered")
             for keyname in ("source_attestation_sha","highwater_attestation_sha",
+                            "source_admin_key_sha","highwater_admin_key_sha",
                             "signed_highwater_sha","highwater_witness_key_sha"):
                 pin(body.get(keyname))
+            if body.get("source_admin_key_sha")!=self.source_pin or body.get("highwater_admin_key_sha")!=self.high_pin:
+                raise Hold("047 retained administrator enrollment drift")
             if body.get("highwater_public_key")!=self.highwater_pub:
                 raise Hold("047 substituted retained highwater key")
             tip=commit
@@ -216,6 +220,8 @@ class Registry:
                 raise Hold("047 competing or backward admission ordinal")
             if self.db.execute("SELECT 1 FROM admissions WHERE nonce=?",(verdict["nonce"],)).fetchone():
                 raise Hold("047 consumed enrollment nonce replay")
+            if verdict.get("source_admin_key_sha")!=self.source_pin or verdict.get("highwater_admin_key_sha")!=self.high_pin:
+                raise Hold("047 administrator trust anchor substitution")
             if verdict.get("highwater_public_key")!=self.highwater_pub:
                 raise Hold("047 retained witness substitution")
             raw=canonical(verdict);commit=hashbytes(raw+state["tip"].encode())
