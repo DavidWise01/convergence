@@ -1,0 +1,29 @@
+name: CONVERGENCE-030 independent frozen reconstruction certificate
+on:
+  push:
+    paths:
+      - 'research/shadows030/**'
+      - 'research/CONVERGENCE-030-INDEPENDENT-REPLAY.md'
+      - '.github/workflows/shadows030.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-independent-replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Exact certificate independent replay and mutations
+        env:
+          PYTHONPATH: research/shadows029:research/shadows030
+        run: |
+          python -m compileall -q research/shadows029 research/shadows030
+          python -m unittest discover -s research/shadows030 -p 'test_*.py' -v
+      - name: Historical evidence boundary
+        run: |
+          echo "Independent arithmetic checks of synthetic fixtures only."
+          echo "Historical HJC-125 projectors absent: HOLD"
+          echo "Independent archival custody absent: HOLD"
