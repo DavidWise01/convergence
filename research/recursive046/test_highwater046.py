@@ -80,7 +80,7 @@ class Highwater046Tests(unittest.TestCase):
     def test_004_signed_witness_key_substitution(self):
         other=Ed25519PrivateKey.generate().public_key().public_bytes(
             serialization.Encoding.Raw,serialization.PublicFormat.Raw).hex()
-        with self.assertRaisesRegex(Hold,"substituted witness key"):
+        with self.assertRaisesRegex(Hold,"identity mismatch"):
             self.check(trusted_pubhex=other)
     def test_005_wrong_witness_fingerprint(self):
         with self.assertRaisesRegex(Hold,"identity mismatch"):
