@@ -1,0 +1,32 @@
+name: CONVERGENCE-037 externally pinned source witness verifier
+on:
+  push:
+    paths:
+      - 'research/shadows037/**'
+      - 'research/CONVERGENCE-037-EXTERNAL-WITNESS-ENROLLMENT.md'
+      - '.github/workflows/shadows037.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  external-witness-verifier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install Ed25519 verifier
+        run: python -m pip install 'cryptography>=46,<47'
+      - name: Verify source-and-checkpoint-bound witness signatures
+        env:
+          PYTHONPATH: research/shadows037
+        run: |
+          python -m compileall -q research/shadows037
+          python -m unittest discover -s research/shadows037 -p 'test_*.py' -v
+      - name: Record custody scope
+        run: |
+          echo 'All Ed25519 test identities are ephemeral and locally controlled.'
+          echo 'Actual external witness enrollment: HOLD'
+          echo 'External finality: HOLD'
+          echo 'Original HJC-125 reconstruction: HOLD'
