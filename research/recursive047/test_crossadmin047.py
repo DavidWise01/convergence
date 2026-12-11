@@ -131,7 +131,7 @@ class CrossAdmin047Tests(unittest.TestCase):
             self.check()
     def test_012_source_receipt_digest_substitution_denied(self):
         self.proof["source_receipt_sha"]="f"*64
-        with self.assertRaisesRegex(Hold,"commitment changed"):
+        with self.assertRaisesRegex(Hold,"original signed highwater invalid"):
             self.check()
     def test_013_original_admission_retained(self):
         with self.archive() as db:
