@@ -1,0 +1,28 @@
+name: CONVERGENCE-028 authenticated original member extraction
+on:
+  push:
+    paths:
+      - 'research/shadows028/**'
+      - 'research/CONVERGENCE-028-ORIGINAL-MEMBER-EXTRACTION.md'
+      - '.github/workflows/shadows028.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  archive-member-qualification:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Run exact source custody and projection fixture tests
+        env:
+          PYTHONPATH: research/shadows026:research/shadows028
+        run: |
+          python -m compileall -q research/shadows026 research/shadows028
+          python -m unittest discover -s research/shadows028 -p 'test_*.py' -v
+      - name: Historical HJC source boundary
+        run: |
+          echo "Historical HJC-132 ZIP bytes not recovered."
+          echo "HJC-125 exact original joint-rank qualification remains HOLD."
