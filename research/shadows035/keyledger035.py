@@ -114,6 +114,8 @@ class KeyLedger:
         self.db.execute("BEGIN IMMEDIATE")
         try:
             state=self.audit(expected_tip)
+            if type(statement)==dict and type(statement.get("nonce"))==str and self.db.execute("SELECT 1 FROM rotations WHERE nonce=?",(statement["nonce"],)).fetchone():
+                raise Hold("035 one-use challenge replay")
             if type(statement)!=dict or set(statement)!={
                 "domain","epoch","nonce","old_public_key","new_public_key","predecessor"}:
                 raise Hold("035 rotation schema mismatch")
