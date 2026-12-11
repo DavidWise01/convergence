@@ -1,0 +1,28 @@
+name: CONVERGENCE-031 durable exact reconstruction witness
+on:
+  push:
+    paths:
+      - 'research/shadows031/**'
+      - 'research/CONVERGENCE-031-WITNESS-SUCCESSION.md'
+      - '.github/workflows/shadows031.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  local-witness-registry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Exact replay and retained registry adversarial tests
+        env:
+          PYTHONPATH: research/shadows029:research/shadows030:research/shadows031
+        run: |
+          python -m compileall -q research/shadows029 research/shadows030 research/shadows031
+          python -m unittest discover -s research/shadows031 -p 'test_*.py' -v
+      - name: Historical source boundary
+        run: |
+          echo "Synthetic exact-source tests only; historical HJC-125 archive absent."
+          echo "Independent custody and original HJC-125 rank: HOLD"
