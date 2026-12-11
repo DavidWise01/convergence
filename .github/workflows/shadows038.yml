@@ -1,0 +1,31 @@
+name: CONVERGENCE-038 dual publication readback consumption
+on:
+  push:
+    paths:
+      - 'research/shadows038/**'
+      - 'research/CONVERGENCE-038-DUAL-PUBLICATION-READBACK.md'
+      - '.github/workflows/shadows038.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  dual-pinned-publication:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install verifier dependency
+        run: python -m pip install 'cryptography>=46,<47'
+      - name: Run source and publication custody fixtures
+        env:
+          PYTHONPATH: research/shadows037:research/shadows038
+        run: |
+          python -m compileall -q research/shadows037 research/shadows038
+          python -m unittest discover -s research/shadows038 -p 'test_*.py' -v
+      - name: Preserve external custody HOLD
+        run: |
+          echo 'Source labels are not independently authenticated remote endpoints.'
+          echo 'Original HJC-125 and HJC-132 data: HOLD.'
+          echo 'Independent external finality: HOLD.'
