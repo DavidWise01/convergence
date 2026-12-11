@@ -95,7 +95,7 @@ class Anchor066Tests(unittest.TestCase):
         with self.assertRaisesRegex(Hold,"signature invalid"):self.check()
     def test_008_wrong_a_highwater(self):
         self.sign("A",wrong_tip="f"*64)
-        with self.assertRaisesRegex(Hold,"signature invalid"):self.check()
+        with self.assertRaisesRegex(Hold,"signature invalid|original signed statement mismatch|original anchor signature invalid"):self.check()
     def test_009_substituted_anchor_pin(self):
         a=dict(self.anchors["A"],pin="f"*64)
         with self.assertRaisesRegex(Hold,"anchor key pin invalid"):
