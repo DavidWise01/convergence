@@ -1,0 +1,28 @@
+name: CONVERGENCE-033 separate-process witness reconciliation
+on:
+  push:
+    paths:
+      - 'research/shadows033/**'
+      - 'research/CONVERGENCE-033-WITNESS-RECONCILIATION.md'
+      - '.github/workflows/shadows033.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  simulated-witness-replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Run synthetic separate-process witness and reconciliation cases
+        env:
+          PYTHONPATH: research/shadows029:research/shadows030:research/shadows031:research/shadows032:research/shadows033
+        run: |
+          python -m compileall -q research/shadows029 research/shadows030 research/shadows031 research/shadows032 research/shadows033
+          python -m unittest discover -s research/shadows033 -p 'test_*.py' -v
+      - name: Preserve finality boundary
+        run: |
+          echo "Synthetic source and a locally simulated separate-process witness only"
+          echo "Third-party custody and HJC-125 original reconstruction: HOLD"
