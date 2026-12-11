@@ -75,7 +75,7 @@ class Signed034Tests(unittest.TestCase):
     def test_007_duplicate_signing_denied(self):
         self.assertEqual(self.proc().returncode,0)
         p=self.proc();self.assertEqual(p.returncode,2)
-        self.assertIn("already exists",p.stderr)
+        self.assertIn("already consumed",p.stderr)
     def test_008_tamper_retained_signed_bytes_denied(self):
         self.assertEqual(self.proc().returncode,0)
         with SignedReceiptStore(self.sdb) as s:
