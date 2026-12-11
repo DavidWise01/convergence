@@ -9,7 +9,7 @@ N1="convergence031-challenge-000001"
 N2="convergence031-challenge-000002"
 
 def projector(n,discard):
-    return [["0" if i==j==discard else "1" if i==j else "0" for j in range(n)]
+    return [["0" if i==j==discard else "1" if i==j else "0" for j in range(n)] for i in range(n)]
 def sha(data):return hashlib.sha256(data).hexdigest()
 
 class Registry031Tests(unittest.TestCase):
