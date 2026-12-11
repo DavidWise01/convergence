@@ -172,6 +172,6 @@ class Archive051Tests(unittest.TestCase):
             self.check(history_args=args)
     def test_024_unapproved_execution_flag_rejected(self):
         self.sign(change={"execute":True})
-        with self.assertRaisesRegex(Hold,"unauthorized or substituted"):
+        with self.assertRaisesRegex(Hold,"competing history or predecessor"):
             self.check()
 if __name__=="__main__":unittest.main(verbosity=2)
