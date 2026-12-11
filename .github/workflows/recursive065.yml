@@ -1,0 +1,52 @@
+name: CONVERGENCE-065 precommit bilateral highwater recovery
+on:
+  push:
+    paths:
+      - 'research/recursive065/**'
+      - 'research/CONVERGENCE-065-PRECOMMIT-BILATERAL.md'
+      - '.github/workflows/recursive065.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  precommit-recovery:
+    name: Precommit A/B crash Python ${{ matrix.python-version }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ['3.12','3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install Ed25519 verifier
+        run: python -m pip install 'cryptography>=46,<47'
+      - name: Qualify precommit interruption and recovery of original signed receipts
+        env:
+          PYTHONPATH: research/recursive040:research/recursive041:research/recursive043:research/recursive044:research/recursive045:research/recursive046:research/recursive047:research/recursive048:research/recursive049:research/recursive050:research/recursive051:research/recursive052:research/recursive053:research/recursive054:research/recursive055:research/recursive056:research/recursive057:research/recursive058:research/recursive059:research/recursive060:research/recursive061:research/recursive062:research/recursive063:research/recursive064:research/recursive065:research/shadows037:research/shadows038:research/shadows039
+        run: |
+          python -m compileall -q research/recursive065
+          python -m unittest discover -s research/recursive065 -p 'test_*.py' -v
+      - name: Preserve custody truth boundary
+        run: |
+          echo 'os._exit before COMMIT tests process-crash atomicity only.'
+          echo 'Independent custody UNVERIFIED; physical power-loss HOLD; deployment DISABLED.'
+  exact-https-original:
+    name: Immutable commit-pinned GitHub HTTPS report
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install 'cryptography>=46,<47'
+      - name: Read exact original report from immutable commit over TLS
+        env:
+          PYTHONPATH: research/shadows037:research/shadows038:research/shadows039
+        run: |
+          EXPECTED=$(sha256sum research/CONVERGENCE-065-PRECOMMIT-BILATERAL.md | cut -d' ' -f1)
+          URL="https://raw.githubusercontent.com/DavidWise01/convergence/${GITHUB_SHA}/research/CONVERGENCE-065-PRECOMMIT-BILATERAL.md"
+          python research/shadows039/remote039.py fetch "$URL" "$EXPECTED" raw.githubusercontent.com /tmp/convergence065-original
+          cmp research/CONVERGENCE-065-PRECOMMIT-BILATERAL.md /tmp/convergence065-original
