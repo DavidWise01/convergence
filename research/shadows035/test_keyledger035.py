@@ -89,7 +89,7 @@ class KeySuccession035Tests(unittest.TestCase):
     def test_011_replay_consumed_rotation_denied(self):
         r=self.rotate_first()
         stmt,olds,news=self.first()
-        with self.assertRaisesRegex(Hold,"stale or competing"):
+        with self.assertRaisesRegex(Hold,"one-use challenge replay"):
             self.ledger.rotate(stmt,olds,news,r["tip"])
     def test_012_retained_signature_tamper_denied(self):
         self.rotate_first()
