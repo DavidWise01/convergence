@@ -1,0 +1,28 @@
+name: CONVERGENCE-027 historical certificate custody gate
+on:
+  push:
+    paths:
+      - 'research/shadows027/**'
+      - 'research/CONVERGENCE-027-HISTORICAL-CERTIFICATE-RECOVERY.md'
+      - '.github/workflows/shadows027.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  bounded-custody-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Exact bounded archive intake fixtures
+        env:
+          PYTHONPATH: research/shadows027
+        run: |
+          python -m compileall -q research/shadows027
+          python -m unittest discover -s research/shadows027 -p 'test_*.py' -v
+      - name: Original joint projector source remains HOLD
+        run: |
+          echo "Fixture tests only; original HJC-132 ZIP unavailable"
+          echo "HJC-125 exact original joint rank: HOLD"
