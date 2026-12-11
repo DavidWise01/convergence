@@ -10,7 +10,7 @@ from registry031 import Registry,GENESIS
 
 def sha(b):return hashlib.sha256(b).hexdigest()
 def proj(n,d):
-    return [["0" if i==j==d else "1" if i==j else "0" for j in range(n)]
+    return [["0" if i==j==d else "1" if i==j else "0" for j in range(n)] for i in range(n)]
 class Crash032Tests(unittest.TestCase):
     def setUp(self):
         t=tempfile.TemporaryDirectory();self.addCleanup(t.cleanup)
