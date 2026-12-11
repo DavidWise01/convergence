@@ -34,7 +34,7 @@ class Crash032Tests(unittest.TestCase):
     def execute(self,action="recover",point="none",nonce="convergence032-once-00000001"):
         args=[sys.executable,str(self.script),action,str(self.db),str(self.cp)]
         if action=="admit":
-            args += [str(self.src),self.source_pin,str(self.cert),self.cert_pin,nonce,point]
+            args += [str(self.src),self.source_pin,str(self.cert),self.cert_pin,nonce,point,"2","4","3"]
         env=os.environ.copy()
         # GitHub Actions installs the module paths. Re-export as subprocess environment.
         return subprocess.run(args,env=env,capture_output=True,text=True,timeout=15)
