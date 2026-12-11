@@ -1,0 +1,31 @@
+name: CONVERGENCE-036 signed epoch and highwater
+on:
+  push:
+    paths:
+      - 'research/shadows036/**'
+      - 'research/CONVERGENCE-036-SIGNED-HIGHWATER.md'
+      - '.github/workflows/shadows036.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  signed-highwater-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install pinned Ed25519 dependency range
+        run: python -m pip install 'cryptography>=46,<47'
+      - name: Signed authority epoch and checkpoint adversarial tests
+        env:
+          PYTHONPATH: research/shadows035:research/shadows036
+        run: |
+          python -m compileall -q research/shadows035 research/shadows036
+          python -m unittest discover -s research/shadows036 -p 'test_*.py' -v
+      - name: Historical original and external custody boundaries
+        run: |
+          echo 'Ephemeral keys, local SQLite files, and synthetic authority history ONLY.'
+          echo 'External independent witness custody: HOLD.'
+          echo 'Original HJC-125 joint reconstruction: HOLD.'
