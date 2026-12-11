@@ -1,0 +1,31 @@
+name: CONVERGENCE-034 pinned Ed25519 witness identity
+on:
+  push:
+    paths:
+      - 'research/shadows034/**'
+      - 'research/CONVERGENCE-034-SIGNED-WITNESS-ENROLLMENT.md'
+      - '.github/workflows/shadows034.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  synthetic-signature-qualification:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install pinned cryptography implementation
+        run: python -m pip install 'cryptography>=46,<47'
+      - name: Ed25519 signer and interrupted receipt readback
+        env:
+          PYTHONPATH: research/shadows029:research/shadows030:research/shadows031:research/shadows032:research/shadows033:research/shadows034
+        run: |
+          python -m compileall -q research/shadows029 research/shadows030 research/shadows031 research/shadows032 research/shadows033 research/shadows034
+          python -m unittest discover -s research/shadows034 -p 'test_*.py' -v
+      - name: Preserve independent custody boundary
+        run: |
+          echo 'Locally simulated witness keys and synthetic matrices ONLY.'
+          echo 'Independent external custody: HOLD.'
+          echo 'Original HJC-125 matrices and reconstruction: HOLD.'
