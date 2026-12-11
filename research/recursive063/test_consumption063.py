@@ -94,11 +94,11 @@ class Consumption063Tests(unittest.TestCase):
         self.consume_both()
         self.assertEqual(self.check()["status"],"DUAL_CONSUMPTION_RECONCILED")
     def test_002_missing_b_before_consumption(self):
-        with self.wita() as db:db.consume(self.docs[0],GENESIS_A)
+        with self.wita() as db:self.tip_a=db.consume(self.docs[0],GENESIS_A)["tip"]
         with self.assertRaisesRegex(Hold,"missing or mismatched dual retained consumption"):
             self.check()
     def test_003_missing_a_before_consumption(self):
-        with self.witb() as db:db.consume(self.docs[1],GENESIS_B)
+        with self.witb() as db:self.tip_b=db.consume(self.docs[1],GENESIS_B)["tip"]
         with self.assertRaisesRegex(Hold,"missing or mismatched dual retained consumption"):
             self.check()
     def test_004_062_retained_history_absent(self):
