@@ -1,0 +1,35 @@
+name: CONVERGENCE-070 original-byte publication and retained witness readback
+on:
+  push:
+    paths:
+      - 'research/recursive070/**'
+      - '.github/workflows/recursive070.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  publication-readback:
+    name: Retained publication readback Python ${{ matrix.python-version }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ['3.12','3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install cryptography
+        run: python -m pip install 'cryptography>=46,<47'
+      - name: Requalify original 069 synthetic checkpoints
+        run: |
+          python -m unittest discover -s research/recursive069 -p 'test_*.py' -v
+      - name: Qualify 070 readback, replay, fork and restart
+        run: |
+          python -m compileall -q research/recursive070
+          python -m unittest discover -s research/recursive070 -p 'test_*.py' -v
+      - name: Preserve authentic custody HOLD
+        run: |
+          echo '070 publication tests use local in-process synthetic readback callbacks.'
+          echo 'Independent administration UNVERIFIED; finality HOLD; deployment HOLD.'
