@@ -83,7 +83,7 @@ class Checkpoint044Tests(unittest.TestCase):
         with Succession(self.db) as store:
             first=store.append(self.sign(),GENESIS)
             with self.assertRaisesRegex(Hold,"competing signed checkpoint"):
-                store.append(self.sign(nonce="challenge_044_000002"),first["tip"])
+                store.append(self.sign(nonce="challenge_044_000002",previous=GENESIS),first["tip"])
     def test_012_deleted_history_detected_by_pin(self):
         with Succession(self.db) as store:
             first=store.append(self.sign(),GENESIS)
