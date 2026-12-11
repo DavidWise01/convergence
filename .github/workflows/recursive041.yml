@@ -1,0 +1,31 @@
+name: CONVERGENCE-041 bounded candidate evaluation and approval
+on:
+  push:
+    paths:
+      - 'research/recursive041/**'
+      - 'research/CONVERGENCE-041-CONTROLLED-EVALUATION.md'
+      - '.github/workflows/recursive041.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  candidate-replay-and-approval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install Ed25519 dependency
+        run: python -m pip install 'cryptography>=46,<47'
+      - name: Compile and test bounded candidate evaluations
+        env:
+          PYTHONPATH: research/recursive040:research/recursive041
+        run: |
+          python -m compileall -q research/recursive040 research/recursive041
+          python -m unittest discover -s research/recursive041 -p 'test_*.py' -v
+      - name: Preserve execution and custody boundary
+        run: |
+          echo 'Only deterministic, pinned lookup fixtures are evaluated'
+          echo 'Approval authorizes PLAN_REVIEW_ONLY; execute=false, deployment=HOLD'
+          echo 'Independent witness and historical HJC-125 reconstruction remain HOLD'
