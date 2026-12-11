@@ -1,0 +1,84 @@
+name: CONVERGENCE-044 signed checkpoint and rejection succession
+on:
+  push:
+    paths:
+      - 'research/recursive044/**'
+      - 'research/CONVERGENCE-044-SIGNED-CHECKPOINT.md'
+      - '.github/workflows/recursive044.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    name: Reproduce Python ${{ matrix.python-version }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ['3.12', '3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install Ed25519 verification
+        run: python -m pip install 'cryptography>=46,<47'
+      - name: Bounded cross-environment fixture and 044 adversarial tests
+        env:
+          PYTHONPATH: research/recursive040:research/recursive041:research/recursive043:research/recursive044
+        run: |
+          python -m compileall -q research/recursive043 research/recursive044
+          python research/recursive043/runner043.py produce "python_${{ matrix.python-version }}" evidence
+          python -m unittest discover -s research/recursive044 -p 'test_*.py' -v
+      - uses: actions/upload-artifact@v4
+        with:
+          name: checkpoint-source-python-${{ matrix.python-version }}
+          path: |
+            evidence/evaluation.json
+            evidence/manifest.json
+          if-no-files-found: error
+          retention-days: 30
+  reconcile:
+    name: Exact signed checkpoint source eligibility
+    needs: reproduce
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Verify dependency
+        run: python -m pip install 'cryptography>=46,<47'
+      - uses: actions/download-artifact@v4
+        with:
+          name: checkpoint-source-python-3.12
+          path: evidence/py312
+      - uses: actions/download-artifact@v4
+        with:
+          name: checkpoint-source-python-3.13
+          path: evidence/py313
+      - name: Compare actual 3.12 and 3.13 evidence
+        id: compare
+        continue-on-error: true
+        env:
+          PYTHONPATH: research/recursive040:research/recursive041:research/recursive043:research/recursive044
+        run: |
+          python research/recursive044/checkpoint044.py compare evidence/py312 evidence/py313 evidence/unsigned-comparison.json
+      - name: Retain comparison result on success or failure
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: checkpoint-044-unsigned-comparison
+          path: evidence/unsigned-comparison.json
+          if-no-files-found: ignore
+          retention-days: 30
+      - name: Refuse unverified comparison
+        if: steps.compare.outcome != 'success'
+        run: |
+          echo 'HOLD: environment evidence divergence or missing source'
+          exit 1
+      - name: Preserve external signature boundary
+        run: |
+          echo 'Exact two-environment comparison verified; NO external witness signature supplied.'
+          echo 'Independent signing authority: HOLD'
+          echo 'Deployment and historical HJC-125 reconstruction: HOLD'
