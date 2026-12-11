@@ -34,8 +34,8 @@ class CrossProcess042Tests(unittest.TestCase):
         self.candidate_sha=sha(self.candidate.read_bytes())
         self.tests_sha=sha(self.tests.read_bytes())
         self.controller=Controller(self.baseline_sha)
-        self.controller.observe("self_agent","other_a","a"*64,{"test":"a"})
-        self.controller.observe("self_agent","other_b","b"*64,{"test":"b"})
+        self.controller.observe("self_agent","other_alpha","a"*64,{"test":"a"})
+        self.controller.observe("self_agent","other_beta","b"*64,{"test":"b"})
         self.controller.propose("proposal_042",self.baseline_sha,
             {"description":"exact lookup fixture","candidate_sha":self.candidate_sha},
             [1,2],TIME,CYCLEMAP,REFLECTION)
@@ -93,8 +93,8 @@ class CrossProcess042Tests(unittest.TestCase):
         self.candidate.write_bytes(canonical(lookup(a=0,b=2)))
         self.candidate_sha=sha(self.candidate.read_bytes())
         c=Controller(self.baseline_sha)
-        c.observe("self_agent","other_a","a"*64,{"test":"a"})
-        c.observe("self_agent","other_b","b"*64,{"test":"b"})
+        c.observe("self_agent","other_alpha","a"*64,{"test":"a"})
+        c.observe("self_agent","other_beta","b"*64,{"test":"b"})
         c.propose("proposal_042",self.baseline_sha,
                   {"description":"regressive","candidate_sha":self.candidate_sha},
                   [1,2],TIME,CYCLEMAP,REFLECTION)
