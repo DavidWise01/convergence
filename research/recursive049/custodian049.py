@@ -146,9 +146,11 @@ class Intake:
                             "receipt_sha256":rec["receipt_sha256"]}
             try:
                 rawkey=bytes.fromhex(rec["public_key_hex"])
-                if hashbytes(rawkey)!=self.key_sha:raise Hold("049 retained custodian key changed")
-                verify_signed(acknowledgment,stmt,rawkey)
-            except (ValueError,TypeError) as e:raise Hold("049 retained key malformed") from e
+            except (ValueError,TypeError) as e:
+                raise Hold("049 retained key malformed") from e
+            if hashbytes(rawkey)!=self.key_sha:
+                raise Hold("049 retained custodian key changed")
+            verify_signed(acknowledgment,stmt,rawkey)
             if hashbytes(raw+tip.encode())!=commit:raise Hold("049 retained commitment changed")
             tip=commit
         if expected_tip is not None and pin(expected_tip)!=tip:raise Hold("049 trusted highwater rollback")
