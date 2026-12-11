@@ -1,0 +1,32 @@
+name: CONVERGENCE-069 synthetic witness checkpoint qualification
+on:
+  push:
+    paths:
+      - 'research/recursive069/**'
+      - '.github/workflows/recursive069.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  witness-checkpoint:
+    name: Witness checkpoint Python ${{ matrix.python-version }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ['3.12', '3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install cryptographic verifier
+        run: python -m pip install 'cryptography>=46,<47'
+      - name: Qualify signed checkpoint, restart, replay and fail-closed cases
+        run: |
+          python -m compileall -q research/recursive069
+          python -m unittest discover -s research/recursive069 -p 'test_*.py' -v
+      - name: Preserve independent custody HOLD
+        run: |
+          echo '069 evidence uses locally administered synthetic witness keys.'
+          echo 'independent_custody=UNVERIFIED external_finality=HOLD deployment=HOLD'
