@@ -99,7 +99,7 @@ class Checkpoint058Tests(unittest.TestCase):
         self.prepare(signer=Ed25519PrivateKey.generate())
         with self.assertRaisesRegex(Hold,"witness signature rejected"):self.check()
     def test_008_wrong_key_pin(self):
-        with self.assertRaisesRegex(Hold,"source, phase or scope changed"):
+        with self.assertRaisesRegex(Hold,"witness key substituted"):
             self.check(witness_pin="e"*64)
     def test_009_wrong_nonce(self):
         with self.assertRaisesRegex(Hold,"source, phase or scope changed"):
