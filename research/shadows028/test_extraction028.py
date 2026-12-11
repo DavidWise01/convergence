@@ -74,4 +74,13 @@ class Extraction028Tests(unittest.TestCase):
         with self.assertRaisesRegex(Hold,"source provenance inconsistent"):
             verify_and_qualify(self.archive,self.selector,sel,arc,2,4,3)
 
+    def test_009_exact_fixture_projectors_qualify_without_historical_claim(self):
+        self.bundle["source"]["original_artifact_sha256"]="a"*64
+        content=json.dumps(self.bundle).encode()
+        arc,sel=self.make(entries=[("original.json",content)])
+        result=verify_and_qualify(self.archive,self.selector,sel,arc,2,4,3)
+        self.assertEqual(result["joint_rank"],4)
+        self.assertEqual(result["common_kernel_dimension"],0)
+        self.assertEqual(result["status"],"FIXTURE_EXACT_JOINT_RANK")
+
 if __name__=="__main__":unittest.main(verbosity=2)
