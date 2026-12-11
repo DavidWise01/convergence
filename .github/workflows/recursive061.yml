@@ -1,0 +1,52 @@
+name: CONVERGENCE-061 enrolled custodian and competing checkpoint
+on:
+  push:
+    paths:
+      - 'research/recursive061/**'
+      - 'research/CONVERGENCE-061-COMPETING-CHECKPOINT.md'
+      - '.github/workflows/recursive061.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  enrolled-custodian:
+    name: Enrollment and checkpoint Python ${{ matrix.python-version }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ['3.12','3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install signature verifier
+        run: python -m pip install 'cryptography>=46,<47'
+      - name: Revalidate signed source ancestry and competing checkpoints
+        env:
+          PYTHONPATH: research/recursive040:research/recursive041:research/recursive043:research/recursive044:research/recursive045:research/recursive046:research/recursive047:research/recursive048:research/recursive049:research/recursive050:research/recursive051:research/recursive052:research/recursive053:research/recursive054:research/recursive055:research/recursive056:research/recursive057:research/recursive058:research/recursive059:research/recursive060:research/recursive061:research/shadows037:research/shadows038:research/shadows039
+        run: |
+          python -m compileall -q research/recursive061
+          python -m unittest discover -s research/recursive061 -p 'test_*.py' -v
+      - name: Preserve independent custody HOLD
+        run: |
+          echo 'Signer administration and publication in the CI suite are synthetic and local.'
+          echo 'Independent custody UNVERIFIED; finality HOLD; deployment DISABLED.'
+  immutable-readback:
+    name: Immutable GitHub HTTPS report readback
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install 'cryptography>=46,<47'
+      - name: Match original report from exact GitHub commit
+        env:
+          PYTHONPATH: research/shadows037:research/shadows038:research/shadows039
+        run: |
+          EXPECTED=$(sha256sum research/CONVERGENCE-061-COMPETING-CHECKPOINT.md | cut -d' ' -f1)
+          URL="https://raw.githubusercontent.com/DavidWise01/convergence/${GITHUB_SHA}/research/CONVERGENCE-061-COMPETING-CHECKPOINT.md"
+          python research/shadows039/remote039.py fetch "$URL" "$EXPECTED" raw.githubusercontent.com /tmp/convergence061-report
+          cmp research/CONVERGENCE-061-COMPETING-CHECKPOINT.md /tmp/convergence061-report
