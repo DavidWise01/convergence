@@ -41,6 +41,11 @@ class Eval041Tests(unittest.TestCase):
             serialization.Encoding.Raw,serialization.PublicFormat.Raw).hex()
         self.pub_sha=sha(bytes.fromhex(self.public))
         self.nonce="operator_review_041"
+    def rebuild_plan(self):
+        self.controller=Controller(self.baseline_sha)
+        self.controller.observe("self_agent","external_one","a"*64,{"kind":"test"})
+        self.controller.observe("self_agent","external_two","b"*64,{"kind":"review"})
+        self.submit()
     def submit(self):
         self.controller.propose("plan_041_test",self.baseline_sha,
             {"description":"pure lookup candidate","candidate_sha":self.candidate_sha},
@@ -63,19 +68,19 @@ class Eval041Tests(unittest.TestCase):
         self.assertFalse(self.controller.status()["self_modified"])
     def test_003_critical_regression_rejected(self):
         self.candidate.write_bytes(canonical(lookup(a=0,b=2,c=3,d=4)))
-        self.controller.proposals[0]["candidate_sha"]=sha(self.candidate.read_bytes())
+        self.candidate_sha=sha(self.candidate.read_bytes());self.rebuild_plan()
         report=self.eval()
         self.assertFalse(report["qualified"])
         self.assertEqual(report["critical_regression"],["critical_a"])
     def test_004_candidate_missing_critical_rejected(self):
         self.candidate.write_bytes(canonical(lookup(a=1,c=3,d=4)))
-        self.controller.proposals[0]["candidate_sha"]=sha(self.candidate.read_bytes())
+        self.candidate_sha=sha(self.candidate.read_bytes());self.rebuild_plan()
         report=self.eval()
         self.assertFalse(report["qualified"])
         self.assertEqual(report["critical_failures"],["critical_b"])
     def test_005_zero_gain_below_threshold_rejected(self):
         self.candidate.write_bytes(canonical(lookup(a=1,b=2,c=0,d=0)))
-        self.controller.proposals[0]["candidate_sha"]=sha(self.candidate.read_bytes())
+        self.candidate_sha=sha(self.candidate.read_bytes());self.rebuild_plan()
         report=self.eval()
         self.assertFalse(report["qualified"])
         self.assertEqual(report["noncritical_gain"],0)
@@ -116,7 +121,7 @@ class Eval041Tests(unittest.TestCase):
             self.assertEqual(e.audit(result["tip"])["count"],1)
     def test_013_failing_evaluation_also_retained(self):
         self.candidate.write_bytes(canonical(lookup(a=0,b=2,c=3,d=4)))
-        self.controller.proposals[0]["candidate_sha"]=sha(self.candidate.read_bytes())
+        self.candidate_sha=sha(self.candidate.read_bytes());self.rebuild_plan()
         report=self.eval()
         with Evaluations(self.path) as e:
             result=e.retain(report,GENESIS)
@@ -156,7 +161,7 @@ class Eval041Tests(unittest.TestCase):
                 e.approve(report,self.nonce,self.public,self.signed(report),self.pub_sha)
     def test_020_rejected_candidate_cannot_be_approved(self):
         self.candidate.write_bytes(canonical(lookup(a=0,b=2,c=3,d=4)))
-        self.controller.proposals[0]["candidate_sha"]=sha(self.candidate.read_bytes())
+        self.candidate_sha=sha(self.candidate.read_bytes());self.rebuild_plan()
         report=self.eval()
         with self.assertRaisesRegex(Hold,"rejected candidate"):
             approval_statement(report,self.nonce)
