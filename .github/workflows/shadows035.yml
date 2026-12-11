@@ -1,0 +1,31 @@
+name: CONVERGENCE-035 Ed25519 key succession and revocation
+on:
+  push:
+    paths:
+      - 'research/shadows035/**'
+      - 'research/CONVERGENCE-035-KEY-SUCCESSION.md'
+      - '.github/workflows/shadows035.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-key-succession:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install Ed25519 dependency
+        run: python -m pip install 'cryptography>=46,<47'
+      - name: Exact key-chain and revocation regression
+        env:
+          PYTHONPATH: research/shadows035
+        run: |
+          python -m compileall -q research/shadows035
+          python -m unittest discover -s research/shadows035 -p 'test_*.py' -v
+      - name: Qualification boundary
+        run: |
+          echo "Synthetic keys and locally retained receipts ONLY"
+          echo "Independent witness and external finality: HOLD"
+          echo "Original HJC-125 joint reconstruction: HOLD"
