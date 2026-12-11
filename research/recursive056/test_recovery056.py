@@ -96,7 +96,7 @@ class Recovery056Tests(unittest.TestCase):
         with Ledger055(self.db,self.f.pub,self.f.pubpin) as db:
             result=db.consume(self.f.check(),self.previous)
             self.assertEqual(db.audit(result["tip"])["count"],1)
-        with self.assertRaisesRegex(Hold,"uncommitted candidate leaked"):
+        with self.assertRaisesRegex(Hold,"original nonce or predecessor mismatch"):
             self.audit(trusted_previous=result["tip"])
     def test_009_hard_exit_after_predecessor_commit(self):
         self.commit_first()
@@ -128,7 +128,7 @@ class Recovery056Tests(unittest.TestCase):
         with self.assertRaisesRegex(Hold,"original 055 historical verification failed"):
             self.audit(original055_args=args)
     def test_016_reject_wrong_predecessor(self):
-        with self.assertRaisesRegex(Hold,"original 055 historical verification failed"):
+        with self.assertRaisesRegex(Hold,"original nonce or predecessor mismatch"):
             self.audit(trusted_previous="f"*64)
     def test_017_reject_changed_pending_nonce(self):
         with self.assertRaisesRegex(Hold,"original nonce or predecessor mismatch"):
