@@ -109,7 +109,7 @@ class Recovery056Tests(unittest.TestCase):
             self.assertEqual(db.audit(self.previous)["count"],1)
     def test_011_reject_stale_trusted_highwater(self):
         self.commit_first()
-        with self.assertRaisesRegex(Hold,"recovered archive mismatches trusted"):
+        with self.assertRaisesRegex(Hold,"original nonce or predecessor mismatch"):
             self.audit(trusted_previous=GENESIS055)
     def test_012_reject_missing_original_054(self):
         self.f.parent.restart_file.unlink()
