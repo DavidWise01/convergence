@@ -104,6 +104,9 @@ def qualify(source_evidence,ordinal,nonce,predecessor,original_path,original_sha
         raise Hold("046 original 045 verification absent")
     for field in ("signed_sha","comparison_sha","enrollment_sha"):
         pin(source_evidence.get(field))
+    # Validate the trusted witness enrollment independently before comparing
+    # the statement, so a substituted key pin has an exact HOLD cause.
+    key(trusted_pubhex,trusted_pubpin)
     original=verify_remote(original_path,original_sha,url_a,host_a,url_b,host_b,loopback_test)
     if type(original)!=dict or set(original)!={"statement","public_key_hex","signature_hex","receipt_sha"}:
         raise Hold("046 signed witness receipt required")
