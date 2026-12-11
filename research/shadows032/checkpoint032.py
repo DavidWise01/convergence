@@ -95,9 +95,10 @@ def main(argv):
             print(initialize(argv[2],argv[3]));return 0
         if action=="recover" and len(argv)==4:
             print(json.dumps(recover(argv[2],argv[3]),sort_keys=True));return 0
-        if action=="admit" and len(argv)==10:
-            _,_,db,checkpoint,source,source_pin,cert,cert_pin,nonce,point=argv
-            print(json.dumps(admit(db,checkpoint,source,source_pin,cert,cert_pin,nonce,point),sort_keys=True))
+        if action=="admit" and len(argv) in (10,13):
+            _,_,db,checkpoint,source,source_pin,cert,cert_pin,nonce,point=argv[:10]
+            dims=tuple(int(x) for x in argv[10:]) if len(argv)==13 else (6,32,29)
+            print(json.dumps(admit(db,checkpoint,source,source_pin,cert,cert_pin,nonce,point,*dims),sort_keys=True))
             return 0
         raise Hold("032 usage: init db cp | recover db cp | admit db cp src src_sha cert cert_sha nonce point")
     except (Hold,OSError,ValueError) as exc:
