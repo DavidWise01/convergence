@@ -79,7 +79,7 @@ class Eval041Tests(unittest.TestCase):
         self.assertFalse(report["qualified"])
         self.assertEqual(report["critical_failures"],["critical_b"])
     def test_005_zero_gain_below_threshold_rejected(self):
-        self.candidate.write_bytes(canonical(lookup(a=1,b=2,c=0,d=0)))
+        self.candidate.write_bytes(canonical(lookup(a=1,b=2,c=0,d=0,unused=5)))
         self.candidate_sha=sha(self.candidate.read_bytes());self.rebuild_plan()
         report=self.eval()
         self.assertFalse(report["qualified"])
