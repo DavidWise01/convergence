@@ -94,7 +94,11 @@ class History050Tests(unittest.TestCase):
         with Intake(self.db,self.key_sha) as store:
             out=store.consume(qualified,self.tip)
         self.tip=out["tip"]
-        self.entries.append({"ordinal":ordinal,"upstream048":self.up_args(),"custodian049":args})
+        self.entries.append({"ordinal":ordinal,
+            "upstream048":{k:str(v) if isinstance(v,Path) else v
+                           for k,v in self.up_args().items()},
+            "custodian049":{k:str(v) if isinstance(v,Path) else v
+                           for k,v in args.items()}})
         self.write_catalog()
     def write_catalog(self):
         self.catalog.write_bytes(canonical({"schema":CATALOG,"entries":self.entries}))
