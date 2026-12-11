@@ -58,9 +58,12 @@ class Publication038Tests(unittest.TestCase):
         with self.assertRaisesRegex(Hold,"separate publication"):
             self.qualify()
     def test_003_missing_second_snapshot_denied(self):
+        a,b=self.pins()
         self.snap_b.unlink()
-        with self.assertRaisesRegex(OSError if False else Hold,"unavailable"):
-            self.qualify("a"*64 if False else None,"b"*64)
+        with self.assertRaisesRegex(Hold,"unavailable"):
+            qualify(self.en,self.en_sha,self.rec,self.rec_sha,
+                    self.src,self.srcsha,self.cert,self.certsha,
+                    self.auth,self.high,self.nonce,self.snap_a,a,self.snap_b,b)
     def test_004_stale_snapshot_pin_rejected(self):
         with self.assertRaisesRegex(Hold,"digest mismatch"):
             self.qualify(pina="f"*64)
