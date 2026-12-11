@@ -81,7 +81,7 @@ class Environments043Tests(unittest.TestCase):
         (self.b/"manifest.json").write_bytes(canonical(m))
         outcome=compare(self.a,self.b)
         with Archive(self.archive) as a:
-            receipt=a.retain("nonce_043_000001",outcome,GENESIS)
+            receipt=a.retain(outcome,"nonce_043_000001",GENESIS)
             self.assertFalse(receipt["qualified"])
             self.assertEqual(a.audit(receipt["tip"])["count"],1)
     def test_010_missing_environment_manifest_denied(self):
@@ -99,25 +99,25 @@ class Environments043Tests(unittest.TestCase):
     def test_013_compared_report_retained(self):
         outcome=compare(self.a,self.b)
         with Archive(self.archive) as a:
-            receipt=a.retain("nonce_043_000001",outcome,GENESIS)
+            receipt=a.retain(outcome,"nonce_043_000001",GENESIS)
             self.assertTrue(receipt["qualified"])
     def test_014_repeated_nonce_denied(self):
         outcome=compare(self.a,self.b)
         with Archive(self.archive) as a:
-            first=a.retain("nonce_043_000001",outcome,GENESIS)
+            first=a.retain(outcome,"nonce_043_000001",GENESIS)
             with self.assertRaisesRegex(Hold,"consumed comparison nonce"):
-                a.retain("nonce_043_000001",outcome,first["tip"])
+                a.retain(outcome,"nonce_043_000001",first["tip"])
     def test_015_rollback_against_tip_denied(self):
         outcome=compare(self.a,self.b)
         with Archive(self.archive) as a:
-            first=a.retain("nonce_043_000001",outcome,GENESIS)
+            first=a.retain(outcome,"nonce_043_000001",GENESIS)
             a.db.execute("DELETE FROM comparisons")
             with self.assertRaisesRegex(Hold,"highwater rollback"):
                 a.audit(first["tip"])
     def test_016_mutated_receipt_denied(self):
         outcome=compare(self.a,self.b)
         with Archive(self.archive) as a:
-            first=a.retain("nonce_043_000001",outcome,GENESIS)
+            first=a.retain(outcome,"nonce_043_000001",GENESIS)
             a.db.execute("UPDATE comparisons SET commitment=? WHERE ordinal=1",("a"*64,))
             with self.assertRaisesRegex(Hold,"retained comparison corrupted"):
                 a.audit(first["tip"])
