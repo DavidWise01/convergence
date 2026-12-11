@@ -149,12 +149,15 @@ def verify_signature_receipt(receipt):
         raise Hold("044 retained statement authority mismatch")
     for key in ("predecessor","comparison_sha256","enrollment_key_sha256"):exact_hex(stmt.get(key))
     pubhex=receipt["public_key_hex"];signaturehex=receipt["signature_hex"]
+    if type(pubhex)!=str or len(pubhex)!=64 or type(signaturehex)!=str or len(signaturehex)!=128:
+        raise Hold("044 invalid retained signature encoding")
     try:
-        if type(pubhex)!=str or len(pubhex)!=64 or type(signaturehex)!=str or len(signaturehex)!=128:
-            raise ValueError("signature length")
         pub=bytes.fromhex(pubhex);sig=bytes.fromhex(signaturehex)
-        if hashbytes(pub)!=stmt["enrollment_key_sha256"]:
-            raise Hold("044 witness identity substituted")
+    except ValueError as exc:
+        raise Hold("044 invalid retained signature encoding") from exc
+    if hashbytes(pub)!=stmt["enrollment_key_sha256"]:
+        raise Hold("044 witness identity substituted")
+    try:
         Ed25519PublicKey.from_public_bytes(pub).verify(sig,canonical(stmt))
     except (InvalidSignature,ValueError) as exc:
         raise Hold("044 invalid retained witness signature") from exc
