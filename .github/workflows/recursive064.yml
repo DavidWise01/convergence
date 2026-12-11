@@ -1,0 +1,53 @@
+name: CONVERGENCE-064 interrupted bilateral consumption recovery
+on:
+  push:
+    paths:
+      - 'research/recursive064/**'
+      - 'research/CONVERGENCE-064-INTERRUPTED-BILATERAL.md'
+      - '.github/workflows/recursive064.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  bilateral-interruption:
+    name: Bilateral hard exit Python ${{ matrix.python-version }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ['3.12','3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install cryptographic verifier
+        run: python -m pip install 'cryptography>=46,<47'
+      - name: Verify signed A-only process exit and resumed B consumption
+        env:
+          PYTHONPATH: research/recursive040:research/recursive041:research/recursive043:research/recursive044:research/recursive045:research/recursive046:research/recursive047:research/recursive048:research/recursive049:research/recursive050:research/recursive051:research/recursive052:research/recursive053:research/recursive054:research/recursive055:research/recursive056:research/recursive057:research/recursive058:research/recursive059:research/recursive060:research/recursive061:research/recursive062:research/recursive063:research/recursive064:research/shadows037:research/shadows038:research/shadows039
+        run: |
+          python -m compileall -q research/recursive064
+          python -m unittest discover -s research/recursive064 -p 'test_*.py' -v
+      - name: Preserve independent custody HOLD
+        run: |
+          echo 'Two locally controlled witnesses do not prove external administration.'
+          echo 'No atomic distributed transaction; partial receipt is HOLD.'
+          echo 'External finality HOLD and autonomous deployment DISABLED.'
+  immutable-original:
+    name: Pinned immutable GitHub HTTPS report readback
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install 'cryptography>=46,<47'
+      - name: Verify pinned source report bytes over HTTPS
+        env:
+          PYTHONPATH: research/shadows037:research/shadows038:research/shadows039
+        run: |
+          EXPECTED=$(sha256sum research/CONVERGENCE-064-INTERRUPTED-BILATERAL.md | cut -d' ' -f1)
+          URL="https://raw.githubusercontent.com/DavidWise01/convergence/${GITHUB_SHA}/research/CONVERGENCE-064-INTERRUPTED-BILATERAL.md"
+          python research/shadows039/remote039.py fetch "$URL" "$EXPECTED" raw.githubusercontent.com /tmp/convergence064-original
+          cmp research/CONVERGENCE-064-INTERRUPTED-BILATERAL.md /tmp/convergence064-original
