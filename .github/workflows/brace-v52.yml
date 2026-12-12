@@ -1,0 +1,60 @@
+name: BRACE v52 two signed external highwater originals
+on:
+  push:
+    paths:
+      - 'research/brace/**'
+      - '.github/workflows/brace-v52.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  dual-original:
+    name: BRACE v52 Node ${{ matrix.node }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: ['22','24']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Test dual signed originals and local SQLite durability
+        run: |
+          node --test research/brace/brace-external-highwater-v52.test.mjs
+          python -m unittest research/brace/test_sqlite_durable_v51.py -v
+      - name: Preserve finality hold
+        run: |
+          echo 'independent_administration=UNVERIFIED'
+          echo 'offhost_retention=UNVERIFIED'
+          echo 'external_finality=HOLD'
+  immutable-source:
+    name: Exact v52 GitHub report readback
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Compare commit-pinned HTTPS originals twice
+        env:
+          SHA: ${{ github.sha }}
+        run: |
+          python - <<'PY'
+          import hashlib,os,urllib.request
+          for path in (
+           'research/brace/BRACE-V52-DUAL-EXTERNAL-HIGHWATER.md',
+           'research/brace/brace-external-highwater-v52.mjs',
+           'research/brace/brace-external-highwater-v52.test.mjs'):
+              expected=open(path,'rb').read()
+              url=f"https://raw.githubusercontent.com/DavidWise01/convergence/{os.environ['SHA']}/{path}"
+              a=urllib.request.urlopen(url,timeout=20).read(1048577)
+              b=urllib.request.urlopen(url,timeout=20).read(1048577)
+              assert len(a)<=1048576 and a==b==expected
+              print(path,hashlib.sha256(a).hexdigest())
+          print('external_finality=HOLD')
+          PY
