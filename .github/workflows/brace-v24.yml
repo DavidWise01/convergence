@@ -1,0 +1,55 @@
+name: BRACE v24 authenticated service enrollment qualification
+on:
+  push:
+    paths:
+      - 'research/brace/**'
+      - '.github/workflows/brace-v24.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  witness:
+    name: BRACE v24 Node ${{ matrix.node }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: ['22','24']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Qualify BRACE v1-v24 service enrollment signed checkpoint chain
+        run: |
+          node --test research/brace/brace-ledger.test.mjs research/brace/brace-mirror-v2.test.mjs research/brace/brace-shadow-v3.test.mjs research/brace/brace-reconciliation-v4.test.mjs research/brace/brace-published-v5.test.mjs research/brace/brace-custody-v6.test.mjs research/brace/brace-external-v7.test.mjs research/brace/brace-provenance-v8.test.mjs research/brace/brace-epoch-v9.test.mjs research/brace/brace-cross-witness-v10.test.mjs research/brace/brace-highwater-v11.test.mjs research/brace/brace-custody-readback-v12.test.mjs research/brace/brace-challenge-v13.test.mjs research/brace/brace-atomic-v14.test.mjs research/brace/brace-sqlite-v15.test.mjs research/brace/brace-recovery-v16.test.mjs research/brace/brace-signed-recovery-v17.test.mjs research/brace/brace-remote-recovery-v18.test.mjs research/brace/brace-dual-authority-v19.test.mjs research/brace/brace-enrollment-v20.test.mjs research/brace/brace-root-succession-v21.test.mjs research/brace/brace-witness-highwater-v22.test.mjs research/brace/brace-cross-origin-v23.test.mjs research/brace/brace-service-enrollment-v24.test.mjs
+      - name: Preserve external custody HOLD
+        run: |
+          echo 'Service root and witness signing keys are synthetic.'
+          echo 'independent_administration=UNVERIFIED external_finality=HOLD'
+  published-report:
+    name: Exact GitHub HTTPS report original
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Double-read commit-pinned report bytes
+        env:
+          SHA: ${{ github.sha }}
+        run: |
+          python - <<'PY'
+          import hashlib,os,urllib.request
+          path="research/brace/BRACE-V24-SERVICE-ENROLLMENT.md"
+          original=open(path,"rb").read()
+          url=f"https://raw.githubusercontent.com/DavidWise01/convergence/{os.environ['SHA']}/{path}"
+          a=urllib.request.urlopen(url,timeout=20).read(1048577)
+          b=urllib.request.urlopen(url,timeout=20).read(1048577)
+          assert len(a)<=1048576 and a==b==original
+          print("BRACE v24 report SHA256",hashlib.sha256(a).hexdigest())
+          print("external_finality=HOLD")
+          PY
