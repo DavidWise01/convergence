@@ -30,3 +30,20 @@ trusted caller pins -> v44 double-read two original highwater claims
 ```
 
 The next evidence boundary is a **durable one-use challenge register** and independent physical readback from genuinely separate operators. Stop on any historical CI failure before treating this stage as qualified.
+
+## Production CLI (native HTTPS, no key generation)
+
+Supply a private, local configuration file containing **public** external pins and a SQLite path. Keys are public Ed25519 hex and SHA-256 fingerprints only; do not supply secret/private keys. The CLI refuses any extra input fields and does not permit a synthetic transport.
+
+```sh
+node research/brace/brace-signed-crosshost-v45.cli.mjs /path/to/public-v45-config.json
+```
+
+The configuration must contain exactly these nine fields:
+`databasePath`, `trustedStoredTip`, `expectedEpoch`, `expectedRecordCount`,
+`expectedPreviousTip`, `pinnedOriginals`, `signerRoots`, `signedOriginals`,
+and `expectedChallenges`. The `source-a` and `source-b` entries for `pinnedOriginals` contain `issuer`, `host`, `url`, `sha`; for `signerRoots`, `publicHex` and `fingerprint`; for `signedOriginals`, `url`, `host`, `sha`. Each challenge is provided by the caller, not the remote host.
+
+No inputs: exit 2 with machine-readable HOLD. Invalid inputs or failed verification: exit 1 with machine-readable HOLD. Valid local and signed network verification: output `SIGNED_CROSSHOST_HIGHWATER_VERIFIED_FINALITY_HOLD` (exit 0). Exit 0 means cryptographic qualification of the supplied evidence only, **never external finality**.
+
+The dedicated CLI test file adds four refusal tests, giving 19 new v45 tests and 736 cumulative tests per runtime.
