@@ -100,6 +100,10 @@ export class ProvenanceV8{
       event.originalSha===this.anchors[event.operator].expectedSha,"substituted publication origin");
     require_(this.sourceCheckpoints.includes(event.checkpoint),"unknown source original");
     require_(!seen.has(event.operator),"duplicate operator attestation");
+    const signed=await this.original(event.operator,keys[event.operator]);
+    require_(signed.operator===event.operator && signed.sourceTip===this.sourceTip &&
+      signed.ordinal===ordinal[event.operator]+1 && signed.previous===null &&
+      signed.checkpoint===event.checkpoint,"retained signed original mismatch");
     seen.add(event.operator);
     ordinal[event.operator]++;heads[event.operator]=record.hash;
    }
