@@ -19,13 +19,13 @@ ul{padding-left:22px}li{margin:8px 0}footer{border-top:1px solid var(--line);fon
 </style></head><body>
 <header><a href="./index.html">◈ CONVERGENCE / ROOT0</a><span class="eyebrow">BRACE / SIGNED CUSTODY / PUBLIC REPORT</span><a href="https://github.com/DavidWise01/convergence/tree/main/research/brace">SOURCE</a></header>
 <main>
-<div class="eyebrow">VERSION 45 · SOURCE-LEVEL IMPLEMENTATION</div>
+<div class="eyebrow">VERSION 46 · SOURCE-LEVEL IMPLEMENTATION</div>
 <h1>THE LAST WITNESS<br>HOLDS THE LINE.</h1>
 <p>Deterministic observation · append-only evidence · signed succession · no unverified finality. This report records the qualification status observed on 12 December 2026. It is static; GitHub Actions may have changed since that observation.</p>
 <div class="grid">
- <div class="card"><div class="label">Latest fully verified</div><span class="big">v41 · PASS</span><div>679/679 tests on both Node runtimes; immutable report readback completed.</div></div>
- <div class="card"><div class="label">Newest implementation</div><span class="big">v45 · COMMITTED</span><div>Two Ed25519 issuers authenticate exact v44 originals, SQLite tip, epoch, and caller challenges.</div></div>
- <div class="card"><div class="label">Historical v42–v45 CI</div><span class="big warn">PENDING</span><div>Queued when this report was authored. Never promote queued jobs to PASS.</div></div>
+ <div class="card"><div class="label">Latest fully verified</div><span class="big">v42 · PASS</span><div>692/692 tests on both Node runtimes; immutable report readback completed.</div></div>
+ <div class="card"><div class="label">Newest implementation</div><span class="big">v46 · COMMITTED</span><div>Atomically consumes two v45 signed challenges using SQLite WAL/FULL and a caller-retained registry tip.</div></div>
+ <div class="card"><div class="label">Historical v43–v46 CI</div><span class="big warn">PENDING</span><div>Queued when this report was authored. Never promote queued jobs to PASS.</div></div>
  <div class="card"><div class="label">External finality</div><span class="big warn">HOLD</span><div>Independent administrators and physical cold-restart recovery remain unverified.</div></div>
 </div>
 <h2>Verification chain</h2>
@@ -36,30 +36,30 @@ ul{padding-left:22px}li{margin:8px 0}footer{border-top:1px solid var(--line);fon
  }}
     v41  SIGNED SUCCESSION       PASS (historical CI)
        ↓
-    v42  SQLITE RETAINED TIP     PENDING
+    v42  SQLITE RETAINED TIP     PASS (historical CI)
        ↓
     v43  READ-ONLY REOPEN        PENDING
        ↓
     v44  TWO HTTPS TIP CLAIMS    PENDING
        ↓
-    v45  TWO Ed25519 ISSUERS     PENDING
+    v45  TWO Ed25519 ISSUERS     PENDING\n       ↓\n    v46  DURABLE NONCE CONSUME  PENDING
        ↓
     EXTERNAL FINALITY           HOLD</pre>
 <h2>Qualification links</h2>
 <table><thead><tr><th>Stage</th><th>Expected tests per runtime</th><th>GitHub Actions</th></tr></thead><tbody>
 <tr><td>v41</td><td>679</td><td><a href="https://github.com/DavidWise01/convergence/actions/runs/49009567431">Verified PASS</a></td></tr>
-<tr><td>v42</td><td>692</td><td><a href="https://github.com/DavidWise01/convergence/actions/runs/49010196931">Check current status</a></td></tr>
+<tr><td>v42</td><td>692</td><td><a href="https://github.com/DavidWise01/convergence/actions/runs/49010196931">Verified PASS</a></td></tr>
 <tr><td>v43</td><td>704</td><td><a href="https://github.com/DavidWise01/convergence/actions/runs/49010696070">Check current status</a></td></tr>
 <tr><td>v44</td><td>717</td><td><a href="https://github.com/DavidWise01/convergence/actions/runs/49011732053">Check current status</a></td></tr>
 <tr><td>v45</td><td>736</td><td><a href="https://github.com/DavidWise01/convergence/actions/runs/49012409359">Check current status</a></td></tr>
-</tbody></table>
-<h2>What v45 verifies, and what it does not</h2>
+<tr><td>v46</td><td>751</td><td><a href="https://github.com/DavidWise01/convergence/actions/runs/49014219555">Check current status</a></td></tr>\n</tbody></table>
+<h2>What v45–v46 verify, and what they do not</h2>
 <ul>
 <li>Source A and Source B are required to have distinct caller-pinned public Ed25519 keys and published signed originals.</li>
 <li>Both signatures bind the exact previously pinned v44 origin URL/SHA, retained tip, epoch, predecessor, and fresh caller challenge.</li>
 <li>SQLite history is inspected read-only through the v43 verifier; the executable does not modify local records.</li>
-<li>A matching signature does <strong>not</strong> establish independent operators, custody ownership, physical power loss, or durable one-use nonce consumption.</li>
+<li>v46 atomically consumes both signer challenges using SQLite compare-and-swap; any future admission requires the exact caller-retained registry tip.</li>\n<li>Neither a valid signature nor local challenge consumption establishes independent operators, off-host registry retention, or physical power-loss recovery.</li>
 <li>Missing or inconsistent evidence stops at <code>{{ why? [[ d i d (( u stop )) ]] }}</code>.</li>
 </ul>
-<p><a href="https://github.com/DavidWise01/convergence/blob/main/research/brace/BRACE-V45-SIGNED-CROSSHOST.md">Read exact v45 specification</a> · <a href="https://github.com/DavidWise01/convergence/blob/main/research/brace/brace-signed-crosshost-v45.cli.mjs">Inspect the read-only CLI</a></p>
+<p><a href="https://github.com/DavidWise01/convergence/blob/main/research/brace/BRACE-V46-ONE-USE-CHALLENGES.md">Read exact v46 specification</a> · <a href="https://github.com/DavidWise01/convergence/blob/main/research/brace/brace-challenge-consume-v46.mjs">Inspect challenge consumer</a></p>
 </main><footer>HEGEMONIC · DIODIC · TEMPORAL<br>Static publication: source commit does not certify live hosted deployment or independent witness custody.</footer></body></html>
