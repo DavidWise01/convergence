@@ -19,13 +19,13 @@ ul{padding-left:22px}li{margin:8px 0}footer{border-top:1px solid var(--line);fon
 </style></head><body>
 <header><a href="./index.html">◈ CONVERGENCE / ROOT0</a><span class="eyebrow">BRACE / SIGNED CUSTODY / PUBLIC REPORT</span><a href="https://github.com/DavidWise01/convergence/tree/main/research/brace">SOURCE</a></header>
 <main>
-<div class="eyebrow">VERSION 47 · SOURCE-LEVEL IMPLEMENTATION</div>
+<div class="eyebrow">VERSION 48 · SOURCE-LEVEL IMPLEMENTATION</div>
 <h1>THE LAST WITNESS<br>HOLDS THE LINE.</h1>
 <p>Deterministic observation · append-only evidence · signed succession · no unverified finality. This report records the qualification status observed on 12 December 2026. It is static; GitHub Actions may have changed since that observation.</p>
 <div class="grid">
  <div class="card"><div class="label">Latest fully verified</div><span class="big">v42 · PASS</span><div>692/692 tests on both Node runtimes; immutable report readback completed.</div></div>
- <div class="card"><div class="label">Newest implementation</div><span class="big">v47 · COMMITTED</span><div>Read-only fresh-process recovery validates the entire v46 one-use challenge registry against a caller-retained tip.</div></div>
- <div class="card"><div class="label">Historical v43–v47 CI</div><span class="big warn">PENDING</span><div>Queued when this report was authored. Never promote queued jobs to PASS.</div></div>
+ <div class="card"><div class="label">Newest implementation</div><span class="big">v48 · COMMITTED</span><div>Two Ed25519-signed, separately pinned publisher originals must match the caller's read-only v47 registry highwater.</div></div>
+ <div class="card"><div class="label">Historical v43–v48 CI</div><span class="big warn">PENDING</span><div>Queued when this report was authored. Never promote queued jobs to PASS.</div></div>
  <div class="card"><div class="label">External finality</div><span class="big warn">HOLD</span><div>Independent administrators and physical cold-restart recovery remain unverified.</div></div>
 </div>
 <h2>Verification chain</h2>
@@ -42,7 +42,7 @@ ul{padding-left:22px}li{margin:8px 0}footer{border-top:1px solid var(--line);fon
        ↓
     v44  TWO HTTPS TIP CLAIMS    PENDING
        ↓
-    v45  TWO Ed25519 ISSUERS     PENDING\n       ↓\n    v46  DURABLE NONCE CONSUME  PENDING\n       ↓\n    v47  READ-ONLY REGISTRY     PENDING
+    v45  TWO Ed25519 ISSUERS     PENDING\n       ↓\n    v46  DURABLE NONCE CONSUME  PENDING\n       ↓\n    v47  READ-ONLY REGISTRY     PENDING\n       ↓\n    v48  TWO SIGNED ROOTS       PENDING
        ↓
     EXTERNAL FINALITY           HOLD</pre>
 <h2>Qualification links</h2>
@@ -52,14 +52,14 @@ ul{padding-left:22px}li{margin:8px 0}footer{border-top:1px solid var(--line);fon
 <tr><td>v43</td><td>704</td><td><a href="https://github.com/DavidWise01/convergence/actions/runs/49010696070">Check current status</a></td></tr>
 <tr><td>v44</td><td>717</td><td><a href="https://github.com/DavidWise01/convergence/actions/runs/49011732053">Check current status</a></td></tr>
 <tr><td>v45</td><td>736</td><td><a href="https://github.com/DavidWise01/convergence/actions/runs/49012409359">Check current status</a></td></tr>
-<tr><td>v46</td><td>751</td><td><a href="https://github.com/DavidWise01/convergence/actions/runs/49014219555">Check current status</a></td></tr>\n<tr><td>v47</td><td>763</td><td><a href="https://github.com/DavidWise01/convergence/actions/runs/49014814715">Check current status</a></td></tr>\n</tbody></table>
-<h2>What v45–v47 verify, and what they do not</h2>
+<tr><td>v46</td><td>751</td><td><a href="https://github.com/DavidWise01/convergence/actions/runs/49014219555">Check current status</a></td></tr>\n<tr><td>v47</td><td>763</td><td><a href="https://github.com/DavidWise01/convergence/actions/runs/49014814715">Check current status</a></td></tr>\n<tr><td>v48</td><td>779</td><td><a href="https://github.com/DavidWise01/convergence/actions/runs/49015143543">Check current status</a></td></tr>\n</tbody></table>
+<h2>What v45–v48 verify, and what they do not</h2>
 <ul>
 <li>Source A and Source B are required to have distinct caller-pinned public Ed25519 keys and published signed originals.</li>
 <li>Both signatures bind the exact previously pinned v44 origin URL/SHA, retained tip, epoch, predecessor, and fresh caller challenge.</li>
 <li>SQLite history is inspected read-only through the v43 verifier; the executable does not modify local records.</li>
-<li>v46 atomically consumes both signer challenges using SQLite compare-and-swap; any future admission requires the exact caller-retained registry tip.</li>\n<li>v47 reopens the complete consumed-challenge registry in a separate read-only process and refuses rollback relative to a caller-held tip.</li>\n<li>Neither a valid signature nor local recovery establishes independent operators, off-host registry retention, or physical power-loss recovery.</li>
+<li>v46 atomically consumes both signer challenges using SQLite compare-and-swap; any future admission requires the exact caller-retained registry tip.</li>\n<li>v47 reopens the complete consumed-challenge registry in a separate read-only process and refuses rollback relative to a caller-held tip.</li>\n<li>v48 verifies two externally published signed registry checkpoints against a caller-held read-only local tip and separate source pins.</li>\n<li>Neither two valid signatures nor local recovery establishes independent operators, off-host registry retention, or physical power-loss recovery.</li>
 <li>Missing or inconsistent evidence stops at <code>{{ why? [[ d i d (( u stop )) ]] }}</code>.</li>
 </ul>
-<p><a href="https://github.com/DavidWise01/convergence/blob/main/research/brace/BRACE-V47-REGISTRY-READBACK.md">Read exact v47 specification</a> · <a href="https://github.com/DavidWise01/convergence/blob/main/research/brace/brace-registry-recovery-v47.mjs">Inspect recovery verifier</a></p>
+<p><a href="https://github.com/DavidWise01/convergence/blob/main/research/brace/BRACE-V48-SIGNED-REGISTRY.md">Read exact v48 specification</a> · <a href="https://github.com/DavidWise01/convergence/blob/main/research/brace/brace-signed-registry-v48.mjs">Inspect signed checkpoint verifier</a></p>
 </main><footer>HEGEMONIC · DIODIC · TEMPORAL<br>Static publication: source commit does not certify live hosted deployment or independent witness custody.</footer></body></html>
