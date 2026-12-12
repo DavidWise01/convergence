@@ -410,7 +410,7 @@ async function governanceFixture(){
   governanceHosts,fetchImpls:governanceFetchImpls};
  const make=(changes={})=>new OperatorEvidenceV34({...config,...changes});
  return {...f,make,governanceConfig:config,governanceRoots,governanceHosts,
-  governanceOriginals,governanceFetchImpls,govOriginals,authorities};
+  governanceOriginals,governanceFetchImpls,govOriginals,authorities,governanceKeys:keys};
 }
 async function withGovernance(fn){const f=await governanceFixture();try{await fn(f);}finally{f.close();}}
 test("two governance signatures bind v33 checkpoint origin, digest and source highwater",()=>withGovernance(async f=>{
