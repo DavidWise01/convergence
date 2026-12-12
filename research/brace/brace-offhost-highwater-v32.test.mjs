@@ -357,7 +357,7 @@ async function offhostFixture(){
   }
   return out;
  }
- return {...f,make,pair,config,offhostDb,anchors,sites,operators,originals};
+ return {...f,make,pair,config,offhostDb,anchors,sites,operators,offhostOriginals:originals};
 }
 async function withOffhost(fn){const f=await offhostFixture();try{await fn(f);}finally{f.close();}}
 test("two signed offhost highwaters bind source and peer key",()=>withOffhost(async f=>{
@@ -418,7 +418,7 @@ test("same transport adapter prohibited",()=>withOffhost(async f=>{
 }));
 test("altered signed original rejected after pinned restart",()=>withOffhost(async f=>{
  const p=await f.pair(),r=await f.make().attest(p);
- f.originals["anchor-b"].set(p["anchor-b"].url,new TextEncoder().encode("tampered"));
+ f.offhostOriginals["anchor-b"].set(p["anchor-b"].url,new TextEncoder().encode("tampered"));
  await assert.rejects(f.make({trustedTip:r.hash}).status(),BraceHold);
 }));
 test("altered upstream v31 original prevents qualification",()=>withOffhost(async f=>{
