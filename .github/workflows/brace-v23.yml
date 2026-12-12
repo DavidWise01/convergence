@@ -44,7 +44,7 @@ jobs:
         run: |
           python - <<'PY'
           import hashlib,os,urllib.request
-          path="research/brace/BRACE-V23-WITNESS-HIGHWATER.md"
+          path="research/brace/BRACE-V23-CROSS-ORIGIN-READBACK.md"
           original=open(path,"rb").read()
           url=f"https://raw.githubusercontent.com/DavidWise01/convergence/{os.environ['SHA']}/{path}"
           a=urllib.request.urlopen(url,timeout=20).read(1048577)
