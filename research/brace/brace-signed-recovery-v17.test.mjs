@@ -67,7 +67,7 @@ test("missing signed original rejected",()=>withFixture(async f=>{
  await assert.rejects(verifySignedRecovery({...f.options,pinPath:join(f.root,"missing.json")}),BraceHold);
 }));
 test("noncanonical original rejected",()=>withFixture(async f=>{
- writeFileSync(f.pin,JSON.stringify({signature:JSON.parse(f.original).signature,statement:JSON.parse(f.original).statement}));
+ writeFileSync(f.pin,JSON.stringify({statement:JSON.parse(f.original).statement,signature:JSON.parse(f.original).signature}));
  await assert.rejects(verifySignedRecovery({...f.options,expectedOriginalSha:await sha256(readFileSync(f.pin,"utf8"))}),BraceHold);
 }));
 test("extra original field rejected",()=>withFixture(async f=>{
