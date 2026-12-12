@@ -1,0 +1,56 @@
+name: BRACE v49 signed custody candidate screening
+on:
+  push:
+    paths:
+      - 'research/brace/**'
+      - '.github/workflows/brace-v49.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  signed-candidate:
+    name: BRACE v49 Node ${{ matrix.node }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: ['22','24']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Test signed custody evidence adversarial screening
+        run: node --test research/brace/brace-custody-admission-v49.test.mjs
+      - name: Keep physical finality fail-closed
+        run: |
+          echo 'candidate_evidence=SCREENING_ONLY'
+          echo 'independent_custody=UNVERIFIED'
+          echo 'physical_cold_recovery=UNVERIFIED'
+          echo 'external_finality=HOLD'
+  immutable-source:
+    name: Commit-pinned v49 source readback
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Double-read immutable GitHub HTTPS originals
+        env:
+          SHA: ${{ github.sha }}
+        run: |
+          python - <<'PY'
+          import hashlib,os,urllib.request
+          for path in (
+            'research/brace/BRACE-V49-INDEPENDENT-CUSTODY.md',
+            'research/brace/brace-custody-admission-v49.mjs',
+            'research/brace/brace-custody-admission-v49.test.mjs'):
+              expected=open(path,'rb').read()
+              url=f"https://raw.githubusercontent.com/DavidWise01/convergence/{os.environ['SHA']}/{path}"
+              a=urllib.request.urlopen(url,timeout=20).read(1048577)
+              b=urllib.request.urlopen(url,timeout=20).read(1048577)
+              assert len(a)<=1048576 and a==b==expected
+              print(path,hashlib.sha256(a).hexdigest())
+          print('external_finality=HOLD')
+          PY
