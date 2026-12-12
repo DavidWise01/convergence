@@ -1,0 +1,54 @@
+name: BRACE v56 offline recovery artifact screening
+on:
+  push:
+    paths:
+      - 'research/brace/**'
+      - '.github/workflows/brace-v56.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  offline-originals:
+    name: BRACE v56 Node ${{ matrix.node }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: ['22','24']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Verify offline recovery original fixture rejection
+        run: node --test research/brace/brace-offline-recovery-v56.test.mjs
+      - name: Finality HOLD
+        run: |
+          echo 'independent_operator=UNVERIFIED'
+          echo 'physical_power_cycle=UNVERIFIED'
+          echo 'external_finality=HOLD'
+  immutable-report:
+    name: Commit-pinned source and report double-read
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Compare exact GitHub HTTPS source twice
+        env:
+          SHA: ${{ github.sha }}
+        run: |
+          python - <<'PY'
+          import hashlib,os,urllib.request
+          for path in ('research/brace/BRACE-V56-OFFLINE-RECOVERY.md',
+                       'research/brace/brace-offline-recovery-v56.mjs',
+                       'research/brace/brace-offline-recovery-v56.test.mjs'):
+              original=open(path,'rb').read()
+              url=f"https://raw.githubusercontent.com/DavidWise01/convergence/{os.environ['SHA']}/{path}"
+              a=urllib.request.urlopen(url,timeout=20).read(1048577)
+              b=urllib.request.urlopen(url,timeout=20).read(1048577)
+              assert len(a)<=1048576 and a==b==original
+              print(path,hashlib.sha256(a).hexdigest())
+          print('external_finality=HOLD')
+          PY
