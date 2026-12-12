@@ -12,13 +12,15 @@ const ck=(x,m)=>{if(!x)stop(m);};
 const parse=s=>{let v;try{v=JSON.parse(s);}catch{stop("invalid retained auditor receipt");}
  ck(canonical(v)===s,"noncanonical retained auditor receipt");return v;};
 export class RetainedAuditorHighwaterV42{
- constructor({databasePath,trustedStoredTip,sourceArgs,sourceVerifier=verifyAuditorSuccessionV41}){
+ constructor({databasePath,trustedStoredTip,sourceArgs,sourceVerifier=verifyAuditorSuccessionV41,allowInjectedVerifier=false}){
   ck(typeof databasePath==="string"&&databasePath.endsWith(".sqlite"),
     "durable SQLite path required");
   ck(trustedStoredTip===null||H.test(trustedStoredTip),
     "caller-pinned retained database tip invalid");
   ck(sourceArgs&&typeof sourceArgs==="object"&&typeof sourceVerifier==="function",
     "signed source verification missing");
+  ck(sourceVerifier===verifyAuditorSuccessionV41||allowInjectedVerifier===true,
+    "injected verifier requires explicit test mode");
   this.store=sqliteCASStore(databasePath);
   this.trustedStoredTip=trustedStoredTip;
   this.sourceArgs=sourceArgs;this.sourceVerifier=sourceVerifier;
