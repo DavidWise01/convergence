@@ -1,0 +1,55 @@
+name: BRACE v58 external evidence intake and immutable readback
+on:
+  push:
+    paths:
+      - 'research/brace/**'
+      - '.github/workflows/brace-v58.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  evidence-originals:
+    name: BRACE v58 Python ${{ matrix.python }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.12','3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Qualify canonical offline evidence files and pin fail-closed rules
+        run: python -m unittest discover -s research/brace -p test_brace_evidence_intake_v58.py -v
+      - name: Preserve independent physical finality HOLD
+        run: |
+          echo 'genuine_external_custodians=NOT_ENROLLED'
+          echo 'physical_cold_restart=UNVERIFIED'
+          echo 'external_finality=HOLD'
+  public-report:
+    name: Commit-pinned source and report readback
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Double-read immutable report and original verifier source
+        env:
+          SHA: ${{ github.sha }}
+        run: |
+          python - <<'PY'
+          import hashlib,os,urllib.request
+          for path in (
+            'research/brace/BRACE-V58-EXTERNAL-EVIDENCE-HANDOFF.md',
+            'research/brace/brace_evidence_intake_v58.py',
+            'research/brace/test_brace_evidence_intake_v58.py'):
+              expected=open(path,'rb').read()
+              url=f"https://raw.githubusercontent.com/DavidWise01/convergence/{os.environ['SHA']}/{path}"
+              a=urllib.request.urlopen(url,timeout=20).read(1048577)
+              b=urllib.request.urlopen(url,timeout=20).read(1048577)
+              assert len(a)<=1048576 and a==b==expected
+              print(path,hashlib.sha256(a).hexdigest())
+          print('external_finality=HOLD')
+          PY
