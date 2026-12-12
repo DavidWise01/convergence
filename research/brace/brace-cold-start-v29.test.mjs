@@ -201,7 +201,7 @@ async function escrowFixture(){
   }
   return entries;
  }
- return {...f,make,pair,config,v27Tip,escrowDatabase,escrowKeys,escrowHosts,escrowOperators};
+ return {...f,make,pair,config,v27Tip,escrowDatabase,escrowKeys,escrowHosts,escrowOperators,keys};
 }
 async function withEscrow(fn){const f=await escrowFixture();try{await fn(f);}finally{f.close();}}
 
