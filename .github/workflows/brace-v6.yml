@@ -1,0 +1,29 @@
+name: BRACE v6 witness custody succession qualification
+on:
+  push:
+    paths:
+      - 'research/brace/**'
+      - '.github/workflows/brace-v6.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  witness:
+    name: BRACE v6 Node ${{ matrix.node }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: ['22','24']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Requalify v1-v6
+        run: |
+          node --test research/brace/brace-ledger.test.mjs research/brace/brace-mirror-v2.test.mjs research/brace/brace-shadow-v3.test.mjs research/brace/brace-reconciliation-v4.test.mjs research/brace/brace-published-v5.test.mjs research/brace/brace-custody-v6.test.mjs
+      - name: No independent custody promotion
+        run: |
+          echo 'Witness identities and Ed25519 keys are synthetic test fixtures.'
+          echo 'independent_administration=UNVERIFIED external_finality=HOLD'
