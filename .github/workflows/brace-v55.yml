@@ -1,0 +1,58 @@
+name: BRACE v55 process-separated snapshot and replay qualification
+on:
+  push:
+    paths:
+      - 'research/brace/**'
+      - '.github/workflows/brace-v55.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  recovery:
+    name: BRACE v55 Python ${{ matrix.python }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.12','3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Qualify v51 and v55 local process-separated recovery
+        run: |
+          python -m unittest research/brace/test_sqlite_durable_v51.py -v
+          python -m unittest research/brace/test_brace_local_ceremony_v55.py -v
+      - name: Keep independent external and physical finality HOLD
+        run: |
+          echo 'local_restart=TEST_ONLY'
+          echo 'independent_custodian=UNVERIFIED'
+          echo 'physical_power_cycle=UNVERIFIED'
+          echo 'external_finality=HOLD'
+  immutable-readback:
+    name: Commit-pinned v55 original readback
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Double-read the exact GitHub HTTPS originals
+        env:
+          SHA: ${{ github.sha }}
+        run: |
+          python - <<'PY'
+          import hashlib,os,urllib.request
+          for path in (
+           'research/brace/brace_local_ceremony_v55.py',
+           'research/brace/test_brace_local_ceremony_v55.py',
+           'research/brace/BRACE-V55-LOCAL-RESTORE-CEREMONY.md'):
+              original=open(path,'rb').read()
+              url=f"https://raw.githubusercontent.com/DavidWise01/convergence/{os.environ['SHA']}/{path}"
+              a=urllib.request.urlopen(url,timeout=20).read(1048577)
+              b=urllib.request.urlopen(url,timeout=20).read(1048577)
+              assert len(a)<=1048576 and a==b==original
+              print(path,hashlib.sha256(a).hexdigest())
+          print('external_finality=HOLD')
+          PY
