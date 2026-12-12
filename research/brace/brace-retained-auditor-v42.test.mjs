@@ -19,7 +19,7 @@ function fixture(){
   predecessorVerified:true,signedSuccessorOriginals:2,syntheticTestMode:true
  }:{status:"HOLD",externalFinality:"HOLD"};
  const make=(more={})=>new RetainedAuditorHighwaterV42({
-  databasePath,trustedStoredTip:null,sourceArgs,sourceVerifier,...more});
+  databasePath,trustedStoredTip:null,sourceArgs,sourceVerifier,allowInjectedVerifier:true,...more});
  return {dir,databasePath,sourceArgs,sourceVerifier,make,
   denySource:()=>{admitted=false;},close:()=>rmSync(dir,{recursive:true,force:true})};
 }
