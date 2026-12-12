@@ -28,7 +28,7 @@ export async function crossCheckAuditorRootV40({
   strictWitnessUrl(p.url,p.host);
   ck(H.test(p.sha),"caller-pinned root SHA missing");
  }
- ck(a.url!==b.url&&a.host!==b.host&&a.sha!==b.sha,
+ ck(a.url!==b.url&&a.host!==b.host,
   "distinct pinned source originals required");
  ck(allowInjectedTransport===true||fetchImpl===fetch,
   "test transport disallowed in production");
