@@ -70,7 +70,7 @@ test("pin cannot silently follow altered disk highwater",()=>{
 });
 test("noncanonical pin and injected extra keys refused",()=>{
  const d=dir();try{
-  writeFileSync(d.pin,JSON.stringify({sourceTip:SRC,trustedTip:TIP,version:1}));
+  writeFileSync(d.pin,JSON.stringify({version:1,trustedTip:TIP,sourceTip:SRC}));
   assert.throws(()=>recoveryPin(d.pin),BraceHold);
   writeFileSync(d.pin,canonical({sourceTip:SRC,trustedTip:TIP,version:1,approved:true}));
   assert.throws(()=>recoveryPin(d.pin),BraceHold);
