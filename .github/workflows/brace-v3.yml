@@ -1,0 +1,29 @@
+name: BRACE v3 Jungian Shadow qualification
+on:
+  push:
+    paths:
+      - 'research/brace/**'
+      - '.github/workflows/brace-v3.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  shadow:
+    name: BRACE Shadow Node ${{ matrix.node }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: ['22','24']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Requalify v1, v2 and shadow v3
+        run: |
+          node --test research/brace/brace-ledger.test.mjs research/brace/brace-mirror-v2.test.mjs research/brace/brace-shadow-v3.test.mjs
+      - name: Preserve operational HOLD
+        run: |
+          echo 'Shadow verdicts are internally authored hypothetical claims.'
+          echo 'independent_custody=UNVERIFIED autonomous_modification=DISABLED'
