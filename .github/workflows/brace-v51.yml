@@ -1,0 +1,55 @@
+name: BRACE v51 local durable challenge recovery qualification
+on:
+  push:
+    paths:
+      - 'research/brace/**'
+      - '.github/workflows/brace-v51.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  local-recovery:
+    name: BRACE v51 Python ${{ matrix.python }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.12','3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Execute 12 local SQLite cross-process tests
+        run: python -m unittest research/brace/test_sqlite_durable_v51.py -v
+      - name: Explicit HOLD
+        run: |
+          echo 'local_cross_process_durability=TEST_SCOPE_ONLY'
+          echo 'independent_custody=UNVERIFIED'
+          echo 'external_finality=HOLD'
+  immutable-readback:
+    name: BRACE v51 immutable GitHub source readback
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Exact commit-pinned HTTPS double read
+        env:
+          SHA: ${{ github.sha }}
+        run: |
+          python - <<'PY'
+          import os,urllib.request,hashlib
+          for path in (
+            'research/brace/sqlite_durable_v51.py',
+            'research/brace/test_sqlite_durable_v51.py',
+            'research/brace/BRACE-V51-LOCAL-DURABLE-RECOVERY.md'):
+              local=open(path,'rb').read()
+              url=f"https://raw.githubusercontent.com/DavidWise01/convergence/{os.environ['SHA']}/{path}"
+              a=urllib.request.urlopen(url,timeout=20).read(1048577)
+              b=urllib.request.urlopen(url,timeout=20).read(1048577)
+              assert len(a)<=1048576 and a==b==local
+              print(path,hashlib.sha256(a).hexdigest())
+          print('external_finality=HOLD')
+          PY
