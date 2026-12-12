@@ -57,7 +57,7 @@ test("source requalification required",async()=>{
 test("same signing key twice denied",async()=>{
  const f=await fixture(),anchors=structuredClone(f.anchors);
  anchors["witness-b"].publicHex=anchors["witness-a"].publicHex;
- await assert.rejects(f.make({anchors}).status(),BraceHold);
+ assert.throws(()=>f.make({anchors}),BraceHold);
 });
 test("wrong enrolled fingerprint denied",async()=>{
  const f=await fixture(),anchors=structuredClone(f.anchors);
