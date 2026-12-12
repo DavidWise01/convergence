@@ -83,6 +83,7 @@ export class PublishedEvaluationV5 {
      check(HEX.test(sourceReceipt),"missing source receipt");
      const found=v4.records.find(r=>r.hash===sourceReceipt);
      check(found,"original signed evaluation unavailable");
+     check(!ledger.records.some(r=>r.evidence.includes(sourceReceipt)),"duplicate published original");
      const original=await originalReadback(url,originalSha,this.fetchBytes);
      check(original===canonical({receipt:found}),"publication must contain exact v4 signed receipt wrapper");
      const event=decode(found);
