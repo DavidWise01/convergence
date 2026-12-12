@@ -1,0 +1,29 @@
+name: BRACE v4 signer-pinned reconciliation qualification
+on:
+  push:
+    paths:
+      - 'research/brace/**'
+      - '.github/workflows/brace-v4.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reconcile:
+    name: BRACE v4 Node ${{ matrix.node }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: ['22','24']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Requalify v1 through v4
+        run: |
+          node --test research/brace/brace-ledger.test.mjs research/brace/brace-mirror-v2.test.mjs research/brace/brace-shadow-v3.test.mjs research/brace/brace-reconciliation-v4.test.mjs
+      - name: Preserve independent custody HOLD
+        run: |
+          echo 'CI-created evaluation signing keys are synthetic.'
+          echo 'independent_administration=UNVERIFIED external_finality=HOLD deployment=HOLD'
