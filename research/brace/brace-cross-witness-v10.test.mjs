@@ -86,8 +86,7 @@ test("substituted signing key denied",async()=>{
 });
 test("stale source tip cannot requalify v9",async()=>{
  const f=await fixture(),p=await f.packet();await f.left.admit(p);await f.right.admit(p);
- const x=f.maker({right:{...f.opts,store:f.storeR,trustedTip:null}});
- await assert.rejects(x.status(),BraceHold);
+ assert.throws(()=>f.maker({right:{...f.opts,store:f.storeR,trustedTip:null}}),BraceHold);
 });
 test("audit receipt corruption denied after restart",async()=>{
  const f=await fixture(),p=await f.packet();await f.left.admit(p);await f.right.admit(p);
