@@ -35,7 +35,7 @@ async function fixture(){
 }
 test("same empty histories cannot count as verified finality",async()=>{
  const f=await fixture();
- await assert.rejects(f.maker().status(),BraceHold);
+ assert.throws(()=>f.maker(),BraceHold);
 });
 test("two signed equal histories compare exactly",async()=>{
  const f=await fixture(),p=await f.packet();await f.left.admit(p);await f.right.admit(p);
@@ -48,8 +48,9 @@ test("equal signed original may have different publication URLs",async()=>{
  assert.equal((await f.maker().status()).common,1);
 });
 test("unilateral view remains incomplete",async()=>{
- const f=await fixture(),p=await f.packet();await f.left.admit(p);
- await assert.rejects(f.maker().status(),BraceHold);
+ const f=await fixture(),p=await f.packet();await f.left.admit(p);await f.right.admit(p);
+ await f.left.admit(await f.packet("operator-b",1,null,"unique-b-second-00001"));
+ const s=await f.maker().status();assert.equal(s.common,1);assert.equal(s.unilateral,1);assert.equal(s.fullyMatched,false);
 });
 test("equivocation for same operator epoch is refused",async()=>{
  const f=await fixture();
