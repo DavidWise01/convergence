@@ -1,0 +1,55 @@
+name: BRACE v16 cross-process CAS pinned recovery qualification
+on:
+  push:
+    paths:
+      - 'research/brace/**'
+      - '.github/workflows/brace-v16.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  disk-processes:
+    name: BRACE v16 Node ${{ matrix.node }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: ['22','24']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Qualify v1-v16 including process CAS races and hard exits
+        run: |
+          node --test research/brace/brace-ledger.test.mjs research/brace/brace-mirror-v2.test.mjs research/brace/brace-shadow-v3.test.mjs research/brace/brace-reconciliation-v4.test.mjs research/brace/brace-published-v5.test.mjs research/brace/brace-custody-v6.test.mjs research/brace/brace-external-v7.test.mjs research/brace/brace-provenance-v8.test.mjs research/brace/brace-epoch-v9.test.mjs research/brace/brace-cross-witness-v10.test.mjs research/brace/brace-highwater-v11.test.mjs research/brace/brace-custody-readback-v12.test.mjs research/brace/brace-challenge-v13.test.mjs research/brace/brace-atomic-v14.test.mjs research/brace/brace-sqlite-v15.test.mjs research/brace/brace-recovery-v16.test.mjs
+      - name: Keep independent custody HOLD
+        run: |
+          echo 'Local process races and caller-created test pins are not independent custody.'
+          echo 'independent_custody=HOLD external_finality=HOLD'
+  report:
+    name: Actual pinned GitHub report readback
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Original report twice over HTTPS
+        env:
+          SHA: ${{ github.sha }}
+        run: |
+          python - <<'PY'
+          import os,hashlib,urllib.request
+          path="research/brace/BRACE-V16-CROSS-PROCESS-RECOVERY.md"
+          original=open(path,"rb").read()
+          url=f"https://raw.githubusercontent.com/DavidWise01/convergence/{os.environ['SHA']}/{path}"
+          a=urllib.request.urlopen(url,timeout=20).read(1048577)
+          b=urllib.request.urlopen(url,timeout=20).read(1048577)
+          assert len(a)<=1048576 and a==b==original
+          print("BRACE v16 immutable report",hashlib.sha256(a).hexdigest())
+          print("external_finality=HOLD")
+          PY
