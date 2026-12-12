@@ -1,0 +1,52 @@
+name: BRACE v9 signed epoch succession qualification
+on:
+  push:
+    paths:
+      - 'research/brace/**'
+      - '.github/workflows/brace-v9.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  epoch:
+    name: BRACE v9 Node ${{ matrix.node }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: ['22','24']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Requalify BRACE versions 1-9
+        run: |
+          node --test research/brace/brace-ledger.test.mjs research/brace/brace-mirror-v2.test.mjs research/brace/brace-shadow-v3.test.mjs research/brace/brace-reconciliation-v4.test.mjs research/brace/brace-published-v5.test.mjs research/brace/brace-custody-v6.test.mjs research/brace/brace-external-v7.test.mjs research/brace/brace-provenance-v8.test.mjs research/brace/brace-epoch-v9.test.mjs
+      - name: Preserve independent custody HOLD
+        run: |
+          echo 'Synthetic keys, synthetic fetch, and memory-only journal.'
+          echo 'independent_administration=UNVERIFIED external_finality=HOLD'
+  immutable-report:
+    name: Live pinned GitHub report original
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Twice retrieve original exact bytes
+        env:
+          SHA: ${{ github.sha }}
+        run: |
+          python - <<'PY'
+          import hashlib, os, urllib.request
+          path="research/brace/BRACE-V9-EPOCH-SUCCESSION.md"
+          orig=open(path,"rb").read()
+          url=f"https://raw.githubusercontent.com/DavidWise01/convergence/{os.environ['SHA']}/{path}"
+          a=urllib.request.urlopen(url,timeout=15).read(1048577)
+          b=urllib.request.urlopen(url,timeout=15).read(1048577)
+          assert len(a)<=1048576 and a==b==orig
+          print("BRACE v9 live publication SHA256",hashlib.sha256(a).hexdigest())
+          print("external_finality=HOLD")
+          PY
