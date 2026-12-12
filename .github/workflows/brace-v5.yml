@@ -1,0 +1,53 @@
+name: BRACE v5 published signed-original qualification
+on:
+  push:
+    paths:
+      - 'research/brace/**'
+      - '.github/workflows/brace-v5.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  signed-original:
+    name: BRACE v5 Node ${{ matrix.node }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: ['22','24']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Requalify BRACE v1 through v5
+        run: |
+          node --test research/brace/brace-ledger.test.mjs research/brace/brace-mirror-v2.test.mjs research/brace/brace-shadow-v3.test.mjs research/brace/brace-reconciliation-v4.test.mjs research/brace/brace-published-v5.test.mjs
+      - name: Preserve no independent-custody promotion
+        run: |
+          echo 'Test evaluator keys and remote readbacks are locally administered fixtures.'
+          echo 'independent_administration=UNVERIFIED external_finality=HOLD'
+  immutable-publication:
+    name: Real GitHub immutable HTTPS original
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Twice verify original published v5 report against commit
+        env:
+          ORIGINAL_COMMIT: ${{ github.sha }}
+        run: |
+          python - <<'PY'
+          import hashlib,os,urllib.request
+          path="research/brace/BRACE-V5-PUBLISHED-ORIGINAL.md"
+          original=open(path,"rb").read()
+          url=f"https://raw.githubusercontent.com/DavidWise01/convergence/{os.environ['ORIGINAL_COMMIT']}/{path}"
+          first=urllib.request.urlopen(url,timeout=15).read(1048577)
+          second=urllib.request.urlopen(url,timeout=15).read(1048577)
+          assert len(first)<=1048576 and first==second==original
+          assert hashlib.sha256(first).digest()==hashlib.sha256(original).digest()
+          print("BRACE v5 GitHub original-byte dual HTTPS readback PASS")
+          print("independent_administration=UNVERIFIED external_finality=HOLD")
+          PY
