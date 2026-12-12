@@ -89,6 +89,7 @@ export class CustodyV6{
   const {ledger,keys,ordinal,heads}=await this.reopen();
   try{
    check(witness in keys,"unknown witness");
+   check(!ledger.records.some(r=>{const e=parse(r);const signed=JSON.parse(e.statement);return signed.nonce===nonce;}),"one-use nonce replay");
    const statement=checkpointStatement({witness,nonce,sourceTip:this.sourceTip,
      ordinal:ordinal[witness]+1,previous:heads[witness]});
    await verifySig(keys[witness],statement,signature);
