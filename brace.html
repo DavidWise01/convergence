@@ -45,6 +45,13 @@ ul{padding-left:22px}li{margin:8px 0}footer{border-top:1px solid var(--line);fon
     v45  TWO Ed25519 ISSUERS     PENDING\n       ↓\n    v46  DURABLE NONCE CONSUME  PENDING\n       ↓\n    v47  READ-ONLY REGISTRY     PENDING\n       ↓\n    v48  TWO SIGNED ROOTS       PENDING
        ↓
     EXTERNAL FINALITY           HOLD</pre>
+<h2>v49 — Independent custody admission gate (SPECIFICATION)</h2>
+<p>The signed v48 checkpoint verifier does not demonstrate independent administrator control, off-host retention, or physical recovery. The v49 evidence contract requires separately established custodians, immutable storage receipts, an externally observed cold restart, fresh durable one-use challenge consumption and pinned independent witness signatures. None of that physical evidence is currently enrolled.</p>
+<table><tbody><tr><th>v49 specification</th><td>COMMITTED · NOT QUALIFIED</td></tr>
+<tr><th>External custody</th><td>UNVERIFIED</td></tr>
+<tr><th>Physical cold recovery</th><td>UNVERIFIED</td></tr>
+<tr><th>External finality</th><td>HOLD</td></tr></tbody></table>
+<p><a href="https://github.com/DavidWise01/convergence/blob/main/research/brace/BRACE-V49-INDEPENDENT-CUSTODY.md">Inspect exact v49 admission contract</a></p>
 <h2>Qualification links</h2>
 <table><thead><tr><th>Stage</th><th>Expected tests per runtime</th><th>GitHub Actions</th></tr></thead><tbody>
 <tr><td>v41</td><td>679</td><td><a href="https://github.com/DavidWise01/convergence/actions/runs/49009567431">Verified PASS</a></td></tr>
