@@ -1,0 +1,56 @@
+name: BRACE v53 signed custodian authority candidate qualification
+on:
+  push:
+    paths:
+      - 'research/brace/**'
+      - '.github/workflows/brace-v53.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  candidate-attestations:
+    name: BRACE v53 Node ${{ matrix.node }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: ['22','24']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Screen v53 adversarial operator and authority evidence
+        run: node --test research/brace/brace-custodian-independence-v53.test.mjs
+      - name: Preserve external finality HOLD
+        run: |
+          echo 'candidate_attestations=SCREENING_ONLY'
+          echo 'independent_operator_control=UNVERIFIED'
+          echo 'physical_cold_recovery=UNVERIFIED'
+          echo 'external_finality=HOLD'
+  source-readback:
+    name: BRACE v53 commit-pinned immutable source original
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Double-read commit-pinned source and report
+        env:
+          SHA: ${{ github.sha }}
+        run: |
+          python - <<'PY'
+          import hashlib,os,urllib.request
+          for path in (
+            'research/brace/brace-custodian-independence-v53.mjs',
+            'research/brace/brace-custodian-independence-v53.test.mjs',
+            'research/brace/BRACE-V53-CUSTODIAN-INDEPENDENCE.md'):
+              original=open(path,'rb').read()
+              url=f"https://raw.githubusercontent.com/DavidWise01/convergence/{os.environ['SHA']}/{path}"
+              a=urllib.request.urlopen(url,timeout=20).read(1048577)
+              b=urllib.request.urlopen(url,timeout=20).read(1048577)
+              assert len(a)<=1048576 and a==b==original
+              print(path,hashlib.sha256(a).hexdigest())
+          print('external_finality=HOLD')
+          PY
