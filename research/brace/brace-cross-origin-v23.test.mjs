@@ -12,7 +12,7 @@ const TIP="a".repeat(64),SNAP="b".repeat(64),hosts={"witness-a":"witness-a.examp
 const hex=b=>Buffer.from(b).toString("hex");
 async function fixture(){
  const root=mkdtempSync(join(tmpdir(),"brace-v23-")),databasePath=join(root,"witness.sqlite"),
- anchors={},keys={},published=new Map(),expectedSha={};
+ anchors={},keys={},published=new Map(),expectedSha={"witness-a":"0".repeat(64),"witness-b":"0".repeat(64)};
  for(const role of ["witness-a","witness-b"]){
   keys[role]=await crypto.subtle.generateKey("Ed25519",true,["sign","verify"]);
   const publicHex=hex(await crypto.subtle.exportKey("raw",keys[role].publicKey));
