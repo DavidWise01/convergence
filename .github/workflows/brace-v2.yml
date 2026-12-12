@@ -1,0 +1,29 @@
+name: BRACE v2 reflection and retained-readback qualification
+on:
+  push:
+    paths:
+      - 'research/brace/**'
+      - '.github/workflows/brace-v2.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  brace-v2:
+    name: BRACE v2 Node ${{ matrix.node }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: ['22','24']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Requalify BRACE v1 and v2
+        run: |
+          node --test research/brace/brace-ledger.test.mjs research/brace/brace-mirror-v2.test.mjs
+      - name: Preserve custody HOLD
+        run: |
+          echo 'Local synthetic mirror and storage tests only.'
+          echo 'Independent custody UNVERIFIED; autonomous improvement DISABLED.'
