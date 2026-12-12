@@ -1,0 +1,28 @@
+name: BRACE i-id-sid receipt qualification
+on:
+  push:
+    paths:
+      - 'research/brace/**'
+      - '.github/workflows/brace-receipts.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  receipt-qualification:
+    name: Browser-compatible receipt ledger Node ${{ matrix.node }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: ['22', '24']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Run append-only receipt adversarial tests
+        run: node --test research/brace/brace-ledger.test.mjs
+      - name: No external custody claim
+        run: |
+          echo 'BRACE hash receipts are local integrity evidence, not signed external custody.'
+          echo 'deployment=HOLD independent_custody=UNVERIFIED'
