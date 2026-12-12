@@ -481,7 +481,8 @@ test("mutating original between two reads is detected",()=>withLive(async f=>{
  await assert.rejects(f.make({fetchImpls}).qualify(),BraceHold);
 }));
 test("freshly constructed verifier still requires exact externally pinned original",()=>withLive(async f=>{
- const p=await f.pair(2,"f".repeat(64)),expectedOriginals=p;
+ const expectedOriginals=structuredClone(f.pair);
+ expectedOriginals["anchor-a"].url="https://highwater-a.example.org/highwater/alternate-original.json";
  await assert.rejects(f.make({expectedOriginals}).qualify(),BraceHold);
 }));
 test("strict transport simulated success does not assert independent custody",()=>withLive(async f=>{
