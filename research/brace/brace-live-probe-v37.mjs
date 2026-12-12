@@ -4,6 +4,7 @@
  * A URL, digest, or signature alone cannot prove independent administration.
  */
 import {BraceHold,sha256} from "./brace-ledger.mjs";
+import {createHash} from "node:crypto";
 import {inspectWitnessManifest} from "./brace-real-witness-onboarding-v36.mjs";
 import {strictLiveOriginal} from "./brace-live-readback-v33.mjs";
 const ROLES=["anchor-a","anchor-b"];
@@ -33,7 +34,7 @@ export async function probeLiveWitnessManifest(manifest,{fetchImpl=fetch,allowIn
   const a=await strictLiveOriginal(r.url,r.host,{fetchImpl});
   const b=await strictLiveOriginal(r.url,r.host,{fetchImpl});
   ck(Buffer.from(a).equals(Buffer.from(b)),"readback equivocation "+r.role+"/"+r.kind);
-  ck(await sha256(a)===r.sha,"caller-pinned source SHA mismatch "+r.role+"/"+r.kind);
+  ck(createHash('sha256').update(a).digest('hex')===r.sha,"caller-pinned source SHA mismatch "+r.role+"/"+r.kind);
   verified.push({role:r.role,kind:r.kind,sha:r.sha,url:r.url});
  }
  for(const role of ROLES){
