@@ -53,6 +53,14 @@ ul{padding-left:22px}li{margin:8px 0}footer{border-top:1px solid var(--line);fon
 <tr><th>External finality</th><td>HOLD</td></tr></tbody></table>
 <p><a href="https://github.com/DavidWise01/convergence/blob/main/research/brace/BRACE-V49-INDEPENDENT-CUSTODY.md">Inspect exact v49 admission contract</a></p>
 <p>v49 includes a read-only signed candidate-evidence verifier and 12 adversarial tests. The verifier checks exact caller-held registry highwater, signed witness identities, nonduplicated receipts and immutable source pins. It returns FINALITY HOLD even on valid simulated inputs. No genuine administrator enrollment or physical cold restart is certified. <a href="https://github.com/DavidWise01/convergence/actions/workflows/brace-v49.yml">Track v49 Node 22/24 qualification</a>.</p>
+<h2>v50 — Signed challenge succession (SCREENING ONLY)</h2>
+<p>v50 adds a read-only signed successor candidate verifier, 12 adversarial tests, and Node 22/24 qualification. Two successor statements must bind independently pinned predecessor digests, caller-held registry highwater, a new challenge, and a new epoch. Neither a valid signature nor synthetic recovery demonstrates durable, independently hosted challenge consumption. Physical cold recovery and external finality remain unverified.</p>
+<table><tbody><tr><th>v50 source and tests</th><td>COMMITTED · CI PENDING</td></tr>
+<tr><th>Independent durable consumption</th><td>UNVERIFIED</td></tr>
+<tr><th>Physical power-loss recovery</th><td>UNVERIFIED</td></tr>
+<tr><th>External finality</th><td>HOLD</td></tr></tbody></table>
+<p><a href="https://github.com/DavidWise01/convergence/blob/main/research/brace/BRACE-V50-SIGNED-SUCCESSION.md">v50 specification</a> ·
+<a href="https://github.com/DavidWise01/convergence/actions/workflows/brace-v50.yml">v50 CI workflow</a></p>
 <h2>Qualification links</h2>
 <table><thead><tr><th>Stage</th><th>Expected tests per runtime</th><th>GitHub Actions</th></tr></thead><tbody>
 <tr><td>v41</td><td>679</td><td><a href="https://github.com/DavidWise01/convergence/actions/runs/49009567431">Verified PASS</a></td></tr>
