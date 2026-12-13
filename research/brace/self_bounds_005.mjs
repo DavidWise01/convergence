@@ -99,7 +99,7 @@ export function unproject(world,projection,templateAddress){
  const sphereRaw=(radius-projection.baseRadius)/projection.radialStep;
  const sphere=Math.round(sphereRaw);
  if(sphere< -5||sphere>5||!tolerance(sphereRaw,sphere))fail('world point not on a permitted sphere');
- return validateSelfAddress({...a,sphere,angular:angleFromInt(normalized)});
+ return validateSelfAddress({...a,sphere:sphere===0?0:sphere,angular:angleFromInt(normalized)});
 }
 export function measurementReceipt(prior,projection){
  if(!prior||typeof prior.entityId!=='string'||!Number.isSafeInteger(prior.ordinal)||
