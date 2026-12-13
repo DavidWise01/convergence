@@ -284,6 +284,26 @@ ARCSECOND ±1 : 360-degree modular carry / borrow
 HISTORY      : append-only receipts; same identity
 EXTERNAL FINALITY: HOLD</pre>
 <p><a href="https://github.com/DavidWise01/convergence/blob/main/research/brace/SELF-BOUND-003.md">SELF-BOUND-003 technical report</a> · <a href="https://github.com/DavidWise01/convergence/actions/workflows/self-bound-003.yml">Hosted 26-test CI</a>. <a href="https://github.com/DavidWise01/convergence/actions/runs/49137986407">Node 22/24 26/26 tests each SUCCESS</a>; immutable source/report readback SUCCESS.</p>
+<h2>SELF-BOUND-004 — Unified any-order transitions and one immutable identity</h2>
+<p>SELF-BOUND-004 unifies ten typed one-unit operators in a single append-only SHA-256 receipt chain. <strong>SPHERE</strong> moves only between adjacent bounded offsets (&minus;5 to +5, no wrap); <strong>YEAR, MONTH, DAY</strong> follow valid Gregorian dates; <strong>HOUR, MINUTE, SECOND</strong> carry and borrow through date boundaries; and <strong>DEGREE, ARCMINUTE, ARCSECOND</strong> wrap modulo 360 degrees. Operator sequences can be composed in any valid order, while immutable identity, cosmic references and predecessor history are preserved. A calendar step that would truncate a date is explicitly refused. Different orders may give the same coordinate but different historical receipt hashes.</p>
+<pre>{{ SELF (i)
+   [[ COSMIC   galaxy | universe | sun | planet | moon
+      {{ SPHERE [-5 ... +5]
+         [[ DATE  year | day | month
+            [[ CLOCK hour | minute | second
+               (( ANGLE degree | arcminute | arcsecond ))
+            ]]
+         ]]
+      }}
+   ]]
+}}
+OPERATORS: SPHERE YEAR MONTH DAY HOUR MINUTE SECOND
+           DEGREE ARCMINUTE ARCSECOND
+DELTA:     {-1, +1}; ORDER: EXPLICIT
+HISTORY:   H[n+1] = SHA256(receipt[n+1] includes H[n])
+IDENTITY:  i[n+1] = i[n]
+EXTERNAL FINALITY: HOLD</pre>
+<p><a href="https://github.com/DavidWise01/convergence/blob/main/research/brace/SELF-BOUND-004.md">SELF-BOUND-004 formal specification</a> · <a href="https://github.com/DavidWise01/convergence/actions/workflows/self-bound-004.yml">36-test Node 22/24 qualification</a>. Hosted qualification pending; symbolic coordinates do not prove physical placement.</p>
 <h2>Qualification links</h2>
 <table><thead><tr><th>Stage</th><th>Expected tests per runtime</th><th>GitHub Actions</th></tr></thead><tbody>
 <tr><td>v41</td><td>679</td><td><a href="https://github.com/DavidWise01/convergence/actions/runs/49009567431">Verified PASS</a></td></tr>
