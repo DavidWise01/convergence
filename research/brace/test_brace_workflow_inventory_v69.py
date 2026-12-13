@@ -89,8 +89,8 @@ class InventoryTests(unittest.TestCase):
         t,r,w,s=fixture()
         try:
             (w/"other.yml").write_text(
-                "name: Other\\non:\\n  push:\\n    paths:\\n"
-                "      - research/other/**\\n  workflow_dispatch:\\njobs:\\n  noop:\\n")
+                "name: Other\non:\n  push:\n    paths:\n"
+                "      - research/other/**\n  workflow_dispatch:\njobs:\n  noop:\n")
             result=audit(r)
             self.assertEqual(result["braceTriggerFaults"],[])
             self.assertEqual(result["externalFinality"],"HOLD")
