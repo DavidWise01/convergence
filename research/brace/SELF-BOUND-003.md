@@ -19,7 +19,7 @@ Every transition appends `SELF-BOUND-003-RECEIPT` with its exact predecessor SHA
 
 ## Qualification
 
-26 adversarial tests include leap day, month/year rollover, midnight borrowing, 360-degree arcsecond wrap, bound rejection, inherited cosmic/sphere invariants, identity preservation, replay and altered predecessor rejection. GitHub Actions tests both Node 22 and Node 24 and performs source/report double-read at the exact commit. Until observed SUCCESS, qualification remains pending.
+26 adversarial tests include leap day, month/year rollover, midnight borrowing, 360-degree arcsecond wrap, bound rejection, inherited cosmic/sphere invariants, identity preservation, replay and altered predecessor rejection. GitHub Actions tests both Node 22 and Node 24 and performs source/report double-read at the exact commit. [GitHub Actions run 49137986407](https://github.com/DavidWise01/convergence/actions/runs/49137986407) completed SUCCESS: 26/26 adversarial tests passed on Node 22 and Node 24, and immutable source/report HTTPS double-read passed.
 
 Physical calibration: UNVERIFIED. External finality: HOLD.
 
