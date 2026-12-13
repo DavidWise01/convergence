@@ -2,7 +2,10 @@ name: BRACE v56 offline recovery artifact screening
 on:
   push:
     paths:
-      - 'research/brace/**'
+      - 'research/brace/brace-offline-recovery-v56.mjs'
+      - 'research/brace/brace-offline-recovery-v56.test.mjs'
+      - 'research/brace/brace-ledger.mjs'
+      - 'research/brace/BRACE-V56-OFFLINE-RECOVERY.md'
       - '.github/workflows/brace-v56.yml'
   workflow_dispatch:
 permissions:
