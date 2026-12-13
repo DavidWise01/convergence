@@ -1,0 +1,63 @@
+name: BRACE v77 offline external recovery evidence intake and finality HOLD
+on:
+  push:
+    paths:
+      - 'research/brace/brace_offline_evidence_v77.mjs'
+      - 'research/brace/brace_offline_evidence_v77.test.mjs'
+      - 'research/brace/brace_offline_intake_v77.mjs'
+      - 'research/brace/brace_v75_external_inventory.json'
+      - 'research/brace/BRACE-V77-OFFLINE-EVIDENCE-INTAKE.md'
+      - '.github/workflows/brace-v77.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  offline-intake:
+    name: BRACE v77 Node ${{ matrix.node }} external input screening
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: ['22','24']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Fifteen adversarial recovery evidence tests
+        run: node --test research/brace/brace_offline_evidence_v77.test.mjs
+      - name: Test live absence of external independent evidence
+        run: node research/brace/brace_offline_intake_v77.mjs --inventory research/brace/brace_v75_external_inventory.json
+      - name: Preserve unresolved external finality
+        run: |
+          echo 'offrepo_source=UNVERIFIED'
+          echo 'signed_external_receipt=NOT_PRESENT'
+          echo 'physical_cold_recovery=UNVERIFIED'
+          echo 'external_finality=HOLD'
+  immutable-original:
+    name: BRACE v77 commit-pinned GitHub source double-read
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Exact source/report readback
+        env:
+          SHA: ${{ github.sha }}
+        run: |
+          python - <<'PY'
+          import hashlib,os,urllib.request
+          for path in (
+           'research/brace/brace_offline_evidence_v77.mjs',
+           'research/brace/brace_offline_evidence_v77.test.mjs',
+           'research/brace/brace_offline_intake_v77.mjs',
+           'research/brace/BRACE-V77-OFFLINE-EVIDENCE-INTAKE.md'):
+              original=open(path,'rb').read()
+              url=f"https://raw.githubusercontent.com/DavidWise01/convergence/{os.environ['SHA']}/{path}"
+              a=urllib.request.urlopen(url,timeout=25).read(1048577)
+              b=urllib.request.urlopen(url,timeout=25).read(1048577)
+              assert len(a)<=1048576 and a==b==original
+              print(path,hashlib.sha256(a).hexdigest())
+          print('external_finality=HOLD')
+          PY
