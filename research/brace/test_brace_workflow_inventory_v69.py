@@ -85,6 +85,16 @@ class InventoryTests(unittest.TestCase):
             (w/"brace-v2.yml").write_text((w/"brace-receipts.yml").read_text().replace("name: BRACE base","name: BRACE v2"))
             self.assertEqual(audit(r)["braceWorkflows"],2)
         finally:t.cleanup()
+    def test_11_nonbrace_nonliteral_path_remains_review_only(self):
+        t,r,w,s=fixture()
+        try:
+            (w/"other.yml").write_text(
+                "name: Other\\non:\\n  push:\\n    paths:\\n"
+                "      - research/other/**\\n  workflow_dispatch:\\njobs:\\n  noop:\\n")
+            result=audit(r)
+            self.assertEqual(result["braceTriggerFaults"],[])
+            self.assertEqual(result["externalFinality"],"HOLD")
+        finally:t.cleanup()
     def test_10_no_promotion_from_read_only_scan(self):
         t,r,w,s=fixture()
         try:
