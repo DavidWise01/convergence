@@ -37,7 +37,11 @@ Parent/child transforms have mathematical inverses. The angle/radius mapping is 
 `measurementReceipt(original, frameModel)` generates a SHA-256 record binding the original immutable entity ID, historical receipt hash and ordinal, coordinate key, frame-model digest, and projected Cartesian point. A measurement is an observation record, **not** a new v004 transition or cryptographic physical-location attestation.
 
 ## Adversarial coverage
-26 tests cover all eleven sphere radii, near-zero and near-360-degree angle round trips, parent/child forward/inverse consistency, frame translation and rotation, polar singularity refusal, off-lattice points, malformed reference frames, invalid source identity, and measurement receipt changes under frame/history mutation.
+27 tests cover all eleven sphere radii, near-zero and near-360-degree angle round trips, parent/child forward/inverse consistency, frame translation and rotation, polar singularity refusal, off-lattice points, malformed reference frames, invalid source identity, and measurement receipt changes under frame/history mutation.
+
+## Error and correction
+
+The original hosted qualification [49139090934](https://github.com/DavidWise01/convergence/actions/runs/49139090934) FAILED on both Node versions: inverse floating-point rotation yielded IEEE-754 negative zero for the sphere-zero index. The source now explicitly normalizes \`−0\` to canonical integer \`0\`, and a new adversarial regression tests the distinction. All earlier failed jobs remain in history; replacement qualification must pass separately.
 
 ## Qualification
 Node 22, Node 24, and immutable GitHub HTTPS commit-pinned source readback must all report SUCCESS before v005 software qualification.
