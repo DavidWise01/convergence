@@ -30,6 +30,21 @@ The source file existed. Its omission was a workflow-trigger dependency, not pro
 
 The v71 workflow itself now monitors these corrected workflow files and both known Python subprocess scripts. Its replacement run needs independent completion/readback before v71 may be marked SUCCESS. The original failed run is retained as immutable diagnostic history.
 
+## Corrected v71 hosted qualification — PASS
+
+GitHub Actions run [49120686028](https://github.com/DavidWise01/convergence/actions/runs/49120686028) completed **SUCCESS**: Python 3.12, Python 3.13 and immutable source double-read all passed. The Python 3.12 job log reports:
+
+- 127 current workflow definitions; 71 BRACE workflows.
+- Zero BRACE trigger faults.
+- 48 unrelated non-BRACE workflows with broad path patterns, retained for independent project-specific review.
+- v52: 15 static source modules; detected triggers for both `sqlite_durable_v51.py` and `sqlite_cas_v15.py`.
+- v54: 15 static source modules; detected trigger for `sqlite_cas_v15.py`.
+- v60 and v61: three static source modules each.
+- No nonliteral dynamic-import candidates within these four audited path inventories.
+- `dynamicResolutionProven: false`, `fullPythonImportClosureProven: false`, `externalFinality: HOLD`.
+
+The earlier failed run [49120607640](https://github.com/DavidWise01/convergence/actions/runs/49120607640) is preserved. The static and subprocess trigger regression was repaired before the successful qualification.
+
 ## Next
 Resolve any actual v71 CI error first. Then a separate dynamic-import/independent provenance qualification can be designed using pinned external evidence rather than synthetic fixture success.
 
