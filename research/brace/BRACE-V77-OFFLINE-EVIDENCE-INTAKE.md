@@ -10,6 +10,14 @@ BRACE v76 completed SUCCESS in GitHub Actions run 49127286955. The latest v76 Pa
 
 The trust-anchor input has an explicit `OPERATOR_OUT_OF_BAND_UNVERIFIED` label. It cannot be promoted to independently verified custody by modifying the local manifest. A valid synthetic signature remains an unadmitted, untrusted observation.
 
+## Hosted qualification — December 13, 2026
+
+[BRACE v77 Actions run 49128389902](https://github.com/DavidWise01/convergence/actions/runs/49128389902) completed **SUCCESS** on Node 22 and Node 24; the separate commit-pinned source double-read also completed SUCCESS. The Node 22 job logged **15 tests passed, 0 failed**. The live, empty evidence-inventory command returned:
+
+`NO_INDEPENDENT_EVIDENCE_SCREENABLE`
+
+It explicitly reported `independentWitnessAdmitted:false`, `physicalColdRecoveryProven:false`, `externalFinality:HOLD` and seven missing external evidence fields. This is a software gate PASS with correct admission refusal, not a successful outside-custodian admission. No independent trust anchor, witness original or physical cold-recovery evidence was provided.
+
 ## Tests and gates
 Fifteen Node tests examine signature verification, key substitution, fingerprint mismatch, retained byte mutation, checkpoint substitution, time bounds, unexpected schemas, path traversal, symlink rejection and missing live evidence. GitHub CI executes Node 22 and 24 plus pinned original-source HTTPS double-read. The real empty witness inventory is evaluated separately from synthetic signatures.
 
