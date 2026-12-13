@@ -39,3 +39,9 @@ test('23 measurement receipt binds changed frame',()=>{const g=genesis('self.roo
 test('24 measurement binds successor highwater',()=>{const g=genesis('self.root-0',base()),n=apply(g,'SPHERE',1),p=setting();assert.notEqual(measurementReceipt(g,p).measurementSha256,measurementReceipt(n,p).measurementSha256);});
 test('25 observation never asserts physical proof',()=>{const r=measurementReceipt(genesis('self.root-0',base()),setting());assert.equal(r.independentPhysicalWitness,false);assert.equal(r.externalFinality,'HOLD');});
 test('26 invalid original highwater rejected',()=>denied(()=>measurementReceipt({entityId:'self',ordinal:0,receiptSha256:'bad',address:base()},setting())));
+test('27 inverse projection canonicalizes signed sphere zero',()=>{
+ const p=setting(),a=base();p.childFrame.rotationDeg=[-180,-90,60];
+ const result=unproject(project(a,p).world,p,a);
+ assert.ok(!Object.is(result.sphere,-0));
+ assert.deepEqual(result,a);
+});
