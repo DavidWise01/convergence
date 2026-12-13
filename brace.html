@@ -267,6 +267,23 @@ IDENTITY:   id(n+1) = id(n)
 HISTORY:    receipt(n+1).prev = SHA256(receipt(n))
 EXTERNAL FINALITY: HOLD</pre>
 <p><a href="https://github.com/DavidWise01/convergence/blob/main/research/brace/SELF-BOUND-002.md">SELF-BOUND-002 definitions and invariants</a> · <a href="https://github.com/DavidWise01/convergence/actions/workflows/self-bound-002.yml">26-test hosted CI</a>. <a href="https://github.com/DavidWise01/convergence/actions/runs/49137065111">Node 22/24 SUCCESS (26/26 each), immutable source readback SUCCESS</a>; physical and astronomical correspondence unverified.</p>
+<h2>SELF-BOUND-003 — Temporal and angular rollovers</h2>
+<p>SELF-BOUND-003 adds deterministic <code>DAY ±1</code>, <code>SECOND ±1</code>, and <code>ARCSECOND ±1</code> operators to the five inherited SELF bounds. Calendar dates use actual Gregorian month lengths and leap-year rules; clock seconds carry and borrow at midnight; angular arcseconds wrap at 360 degrees. Sphere, cosmic referents and entity ID are preserved. Every change adds a SHA-256 predecessor-bound historical receipt, validated with 26 adversarial tests. The time zone and physical coordinate frame remain unspecified.</p>
+<pre>{{ SELF (i)
+   [[ COSMIC | SPHERE (-5 ... +5)
+      {{ CALENDAR year | day | month
+         [[ CLOCK hour | minute | second
+            (( ANGULAR degree | arcminute | arcsecond ))
+         ]]
+      }}
+   ]]
+}}
+DAY ±1       : Gregorian carry / borrow
+SECOND ±1    : midnight carry / borrow
+ARCSECOND ±1 : 360-degree modular carry / borrow
+HISTORY      : append-only receipts; same identity
+EXTERNAL FINALITY: HOLD</pre>
+<p><a href="https://github.com/DavidWise01/convergence/blob/main/research/brace/SELF-BOUND-003.md">SELF-BOUND-003 technical report</a> · <a href="https://github.com/DavidWise01/convergence/actions/workflows/self-bound-003.yml">Hosted 26-test CI</a>. Qualification pending.</p>
 <h2>Qualification links</h2>
 <table><thead><tr><th>Stage</th><th>Expected tests per runtime</th><th>GitHub Actions</th></tr></thead><tbody>
 <tr><td>v41</td><td>679</td><td><a href="https://github.com/DavidWise01/convergence/actions/runs/49009567431">Verified PASS</a></td></tr>
