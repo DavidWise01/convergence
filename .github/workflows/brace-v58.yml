@@ -2,7 +2,9 @@ name: BRACE v58 external evidence intake and immutable readback
 on:
   push:
     paths:
-      - 'research/brace/**'
+      - 'research/brace/brace_evidence_intake_v58.py'
+      - 'research/brace/test_brace_evidence_intake_v58.py'
+      - 'research/brace/BRACE-V58-EXTERNAL-EVIDENCE-HANDOFF.md'
       - '.github/workflows/brace-v58.yml'
   workflow_dispatch:
 permissions:
