@@ -2,7 +2,12 @@ name: BRACE v54 immutable signed recovery originals qualification
 on:
   push:
     paths:
-      - 'research/brace/**'
+      - 'research/brace/brace-recovery-originals-v54.mjs'
+      - 'research/brace/brace-recovery-originals-v54.test.mjs'
+      - 'research/brace/brace-live-readback-v33.mjs'
+      - 'research/brace/brace-cross-origin-v23.mjs'
+      - 'research/brace/brace-ledger.mjs'
+      - 'research/brace/BRACE-V54-IMMUTABLE-RECOVERY-ORIGINALS.md'
       - '.github/workflows/brace-v54.yml'
   workflow_dispatch:
 permissions:
