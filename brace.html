@@ -143,6 +143,10 @@ ul{padding-left:22px}li{margin:8px 0}footer{border-top:1px solid var(--line);fon
 <tr><th>Independent custody / physical recovery</th><td>UNVERIFIED</td></tr>
 <tr><th>External finality</th><td>HOLD</td></tr></tbody></table>
 <p><a href="https://github.com/DavidWise01/convergence/blob/main/research/brace/BRACE-V68-EARLIEST-TRIGGER-REPAIR.md">v68 early workflow audit</a> · <a href="https://github.com/DavidWise01/convergence/actions/workflows/brace-v68.yml">v68 GitHub Actions</a></p>
+<h2>v69 — Repository-wide workflow inventory</h2>
+<p>BRACE v69 audits every current GitHub Actions YAML workflow, classifies BRACE and non-BRACE trigger paths, checks original BRACE test paths and directly referenced module imports, and reports missing dependency triggers without claiming full transitive closure. It retains project-specific non-BRACE directory globs for human review rather than silently rewriting unrelated workflows. Ten adversarial test cases and Python 3.12/3.13 CI are committed. The predecessor v68 CI and Pages deployment both completed SUCCESS.</p>
+<table><tbody><tr><th>v69 audit and tests</th><td>COMMITTED · CI PENDING</td></tr><tr><th>Original BRACE workflow trigger repairs</th><td>COMMITTED</td></tr><tr><th>Other repository workflow patterns</th><td>REVIEW INVENTORY</td></tr><tr><th>Complete dependency closure</th><td>UNVERIFIED</td></tr><tr><th>Independent custody / physical cold recovery</th><td>UNVERIFIED</td></tr><tr><th>External finality</th><td>HOLD</td></tr></tbody></table>
+<p><a href="https://github.com/DavidWise01/convergence/blob/main/research/brace/BRACE-V69-WORKFLOW-INVENTORY.md">v69 inventory protocol</a> · <a href="https://github.com/DavidWise01/convergence/actions/workflows/brace-v69.yml">v69 Actions qualification</a></p>
 <h2>Qualification links</h2>
 <table><thead><tr><th>Stage</th><th>Expected tests per runtime</th><th>GitHub Actions</th></tr></thead><tbody>
 <tr><td>v41</td><td>679</td><td><a href="https://github.com/DavidWise01/convergence/actions/runs/49009567431">Verified PASS</a></td></tr>
