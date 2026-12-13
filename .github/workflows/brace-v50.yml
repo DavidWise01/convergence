@@ -2,7 +2,12 @@ name: BRACE v50 signed challenge succession candidate qualification
 on:
   push:
     paths:
-      - 'research/brace/**'
+      - 'research/brace/brace-succession-v50.mjs'
+      - 'research/brace/brace-succession-v50.test.mjs'
+      - 'research/brace/brace-custody-admission-v49.mjs'
+      - 'research/brace/brace-custody-admission-v49.test.mjs'
+      - 'research/brace/brace-ledger.mjs'
+      - 'research/brace/BRACE-V50-SIGNED-SUCCESSION.md'
       - '.github/workflows/brace-v50.yml'
   workflow_dispatch:
 permissions:
