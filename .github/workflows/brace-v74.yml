@@ -26,12 +26,59 @@ jobs:
           python-version: ${{ matrix.python }}
       - name: Fifteen fail-closed highwater adversarial tests
         run: python -m unittest discover -s research/brace -p test_brace_crossrun_highwater_v74.py -v
-      - name: Download six immutable artifact ZIPs and reconcile separate historic runs
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
+      - name: Read historical run 49122370057 brace-v73-observation-a via artifact download action
+        uses: actions/download-artifact@v4
+        with:
+          name: brace-v73-observation-a
+          repository: DavidWise01/convergence
+          run-id: 49122370057
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/v74/49122370057/brace-v73-observation-a
+      - name: Read historical run 49122370057 brace-v73-observation-b via artifact download action
+        uses: actions/download-artifact@v4
+        with:
+          name: brace-v73-observation-b
+          repository: DavidWise01/convergence
+          run-id: 49122370057
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/v74/49122370057/brace-v73-observation-b
+      - name: Read historical run 49122370057 brace-v73-two-job-comparison via artifact download action
+        uses: actions/download-artifact@v4
+        with:
+          name: brace-v73-two-job-comparison
+          repository: DavidWise01/convergence
+          run-id: 49122370057
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/v74/49122370057/brace-v73-two-job-comparison
+      - name: Read historical run 49122430094 brace-v73-observation-a via artifact download action
+        uses: actions/download-artifact@v4
+        with:
+          name: brace-v73-observation-a
+          repository: DavidWise01/convergence
+          run-id: 49122430094
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/v74/49122430094/brace-v73-observation-a
+      - name: Read historical run 49122430094 brace-v73-observation-b via artifact download action
+        uses: actions/download-artifact@v4
+        with:
+          name: brace-v73-observation-b
+          repository: DavidWise01/convergence
+          run-id: 49122430094
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/v74/49122430094/brace-v73-observation-b
+      - name: Read historical run 49122430094 brace-v73-two-job-comparison via artifact download action
+        uses: actions/download-artifact@v4
+        with:
+          name: brace-v73-two-job-comparison
+          repository: DavidWise01/convergence
+          run-id: 49122430094
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/v74/49122430094/brace-v73-two-job-comparison
+      - name: Compare six extracted historical receipts and retain provisional highwater
         run: |
           python research/brace/brace_crossrun_highwater_v74.py \
             --manifest research/brace/brace_v74_pinned_artifacts.json \
+            --extracted-root "$RUNNER_TEMP/v74" \
             --output "$RUNNER_TEMP/brace-v74-provisional-highwater.json"
       - uses: actions/upload-artifact@v4
         with:
