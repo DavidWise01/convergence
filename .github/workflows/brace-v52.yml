@@ -2,7 +2,14 @@ name: BRACE v52 two signed external highwater originals
 on:
   push:
     paths:
-      - 'research/brace/**'
+      - 'research/brace/brace-external-highwater-v52.mjs'
+      - 'research/brace/brace-external-highwater-v52.test.mjs'
+      - 'research/brace/sqlite_durable_v51.py'
+      - 'research/brace/test_sqlite_durable_v51.py'
+      - 'research/brace/brace-live-readback-v33.mjs'
+      - 'research/brace/brace-cross-origin-v23.mjs'
+      - 'research/brace/brace-ledger.mjs'
+      - 'research/brace/BRACE-V52-DUAL-EXTERNAL-HIGHWATER.md'
       - '.github/workflows/brace-v52.yml'
   workflow_dispatch:
 permissions:
