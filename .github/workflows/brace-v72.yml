@@ -1,0 +1,89 @@
+name: BRACE v72 commit-pinned runtime test execution receipts
+on:
+  push:
+    paths:
+      - 'research/brace/brace_runtime_receipt_v72.py'
+      - 'research/brace/test_brace_runtime_receipt_v72.py'
+      - 'research/brace/BRACE-V72-RUNTIME-EXECUTION-RECEIPT.md'
+      - 'research/brace/brace-external-highwater-v52.test.mjs'
+      - 'research/brace/brace-recovery-originals-v54.test.mjs'
+      - 'research/brace/brace-ci-admission-v60.test.mjs'
+      - 'research/brace/brace-ci-diagnostics-v61.test.mjs'
+      - '.github/workflows/brace-v72.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  runtime-receipt:
+    name: BRACE v72 actual Node test subprocesses and receipt
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Fifteen adversarial receipt tests
+        run: python -m unittest discover -s research/brace -p test_brace_runtime_receipt_v72.py -v
+      - name: Execute four original Node tests and capture exact hashed observation
+        env:
+          SOURCE_COMMIT: ${{ github.sha }}
+          RUN_ID: ${{ github.run_id }}
+          RUN_ATTEMPT: ${{ github.run_attempt }}
+        run: |
+          python research/brace/brace_runtime_receipt_v72.py \
+            --repo . --commit "$SOURCE_COMMIT" --run-id "$RUN_ID" \
+            --attempt "$RUN_ATTEMPT" --output "$RUNNER_TEMP/brace-v72-runtime-receipt.json"
+      - name: Read back and independently validate saved receipt
+        env:
+          RECEIPT: ${{ runner.temp }}/brace-v72-runtime-receipt.json
+        run: |
+          python - <<'PY'
+          import json,os,sys
+          sys.path.insert(0,"research/brace")
+          from brace_runtime_receipt_v72 import validate
+          receipt=json.load(open(os.environ["RECEIPT"]))
+          assert validate(receipt,__import__("pathlib").Path(".").resolve())
+          print("verified_receipt_sha256=",receipt["receiptSha256"])
+          print("observed_test_processes=",len(receipt["executions"]))
+          print("external_finality=HOLD")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: brace-v72-runtime-receipt
+          path: ${{ runner.temp }}/brace-v72-runtime-receipt.json
+          if-no-files-found: error
+      - name: No independent custody promotion
+        run: |
+          echo 'observed_ci_subprocesses=FOUR'
+          echo 'independent_custody=UNVERIFIED'
+          echo 'physical_cold_recovery=UNVERIFIED'
+          echo 'external_finality=HOLD'
+  immutable-readback:
+    name: BRACE v72 source/report commit-pinned HTTPS double-read
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Exact original source double readback
+        env:
+          SHA: ${{ github.sha }}
+        run: |
+          python - <<'PY'
+          import hashlib,os,urllib.request
+          for path in (
+            'research/brace/brace_runtime_receipt_v72.py',
+            'research/brace/test_brace_runtime_receipt_v72.py',
+            'research/brace/BRACE-V72-RUNTIME-EXECUTION-RECEIPT.md'):
+              local=open(path,'rb').read()
+              url=f"https://raw.githubusercontent.com/DavidWise01/convergence/{os.environ['SHA']}/{path}"
+              a=urllib.request.urlopen(url,timeout=20).read(1048577)
+              b=urllib.request.urlopen(url,timeout=20).read(1048577)
+              assert len(a)<=1048576 and a==b==local
+              print(path,hashlib.sha256(a).hexdigest())
+          print('external_finality=HOLD')
+          PY
