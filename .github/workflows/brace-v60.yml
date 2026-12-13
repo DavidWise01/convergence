@@ -1,0 +1,56 @@
+name: BRACE v60 pinned historical CI admission qualification
+on:
+  push:
+    paths:
+      - 'research/brace/**'
+      - '.github/workflows/brace-v60.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  admission-tests:
+    name: BRACE v60 Node ${{ matrix.node }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: ['22','24']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Test seventeen-run fail-closed admission model
+        run: node --test research/brace/brace-ci-admission-v60.test.mjs
+      - name: Do not promote synthetic tests to independent physical evidence
+        run: |
+          echo 'historical_ci=REQUIRES_LIVE_INDEPENDENTLY_PINNED_RUNS'
+          echo 'custodian_independence=UNVERIFIED'
+          echo 'physical_cold_recovery=UNVERIFIED'
+          echo 'external_finality=HOLD'
+  source-readback:
+    name: BRACE v60 immutable GitHub source double readback
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Exact commit-pinned HTTPS originals
+        env:
+          SHA: ${{ github.sha }}
+        run: |
+          python - <<'PY'
+          import hashlib,os,urllib.request
+          for path in (
+           'research/brace/BRACE-V60-HISTORICAL-CI-ADMISSION.md',
+           'research/brace/brace-ci-admission-v60.mjs',
+           'research/brace/brace-ci-admission-v60.test.mjs'):
+              original=open(path,'rb').read()
+              url=f"https://raw.githubusercontent.com/DavidWise01/convergence/{os.environ['SHA']}/{path}"
+              a=urllib.request.urlopen(url,timeout=20).read(1048577)
+              b=urllib.request.urlopen(url,timeout=20).read(1048577)
+              assert len(a)<=1048576 and a==b==original
+              print(path,hashlib.sha256(a).hexdigest())
+          print('external_finality=HOLD')
+          PY
