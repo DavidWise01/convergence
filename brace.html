@@ -158,6 +158,16 @@ ul{padding-left:22px}li{margin:8px 0}footer{border-top:1px solid var(--line);fon
 <p>BRACE v71 cross-checks the repository-wide Actions inventory and the four repaired static dependency closures (v52, v54, v60, v61). It screens nonliteral JavaScript dynamic imports and Python subprocess scripts referenced by supported source patterns, requiring exact file triggers and parsable Python scripts. The checks do not prove arbitrary dynamic module loading, off-host custody, or physical cold recovery. Eight adversarial tests and Python 3.12/3.13 CI are committed. The previous v70 CI, v63 reconciliation and latest prior Pages deployment completed SUCCESS.</p>
 <table><tbody><tr><th>v71 runtime screen and tests</th><td>COMMITTED · CI QUALIFICATION PENDING</td></tr><tr><th>v70 source closure</th><td>SUCCESS</td></tr><tr><th>v63 reconciled workflow</th><td>SUCCESS</td></tr><tr><th>Dynamic resolution / independent custody</th><td>UNVERIFIED</td></tr><tr><th>External finality</th><td>HOLD</td></tr></tbody></table>
 <p><a href="https://github.com/DavidWise01/convergence/blob/main/research/brace/BRACE-V71-RUNTIME-RECONCILIATION.md">v71 scope and limits</a> · <a href="https://github.com/DavidWise01/convergence/actions/workflows/brace-v71.yml">v71 qualification</a></p>
+<h2>v71 — Hosted runtime dependency qualification results</h2>
+<p>The first v71 qualification <a href="https://github.com/DavidWise01/convergence/actions/runs/49120607640">FAILED</a> after correctly identifying a missing Python subprocess trigger for <code>sqlite_cas_v15.py</code>. Both impacted workflows v52 and v54 were repaired and requalified successfully, and the historical v63 exact-path manifest was reconciled. The corrected v71 <a href="https://github.com/DavidWise01/convergence/actions/runs/49120686028">qualification completed SUCCESS</a> on Python 3.12 and 3.13, including exact immutable source readback. Its inventory observed 127 workflows, 71 BRACE workflows, zero BRACE trigger faults, 48 non-BRACE broad trigger patterns and correct explicit subprocess script coverage. No nonliteral dynamic import candidates were observed within the four targeted workflows. Full dynamic and Python dependency closure is not proven.</p>
+<table><tbody><tr><th>Original v71 runtime qualification</th><td>FAILED · PRESERVED</td></tr>
+<tr><th>Corrected v71 Python 3.12 and 3.13</th><td>SUCCESS</td></tr>
+<tr><th>v52 and v54 Python subprocess triggers</th><td>REPAIRED · SUCCESS</td></tr>
+<tr><th>v63 exact-path manifest reconciliation</th><td>SUCCESS</td></tr>
+<tr><th>Dynamic resolution and full Python closure</th><td>UNVERIFIED</td></tr>
+<tr><th>Independent off-host custody and cold recovery</th><td>UNVERIFIED</td></tr>
+<tr><th>External finality</th><td>HOLD</td></tr></tbody></table>
+<p><a href="https://github.com/DavidWise01/convergence/blob/main/research/brace/BRACE-V71-RUNTIME-RECONCILIATION.md">v71 diagnostic and audited evidence</a></p>
 <h2>Qualification links</h2>
 <table><thead><tr><th>Stage</th><th>Expected tests per runtime</th><th>GitHub Actions</th></tr></thead><tbody>
 <tr><td>v41</td><td>679</td><td><a href="https://github.com/DavidWise01/convergence/actions/runs/49009567431">Verified PASS</a></td></tr>
