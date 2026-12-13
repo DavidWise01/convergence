@@ -2,7 +2,9 @@ name: BRACE v51 local durable challenge recovery qualification
 on:
   push:
     paths:
-      - 'research/brace/**'
+      - 'research/brace/sqlite_durable_v51.py'
+      - 'research/brace/test_sqlite_durable_v51.py'
+      - 'research/brace/BRACE-V51-LOCAL-DURABLE-RECOVERY.md'
       - '.github/workflows/brace-v51.yml'
   workflow_dispatch:
 permissions:
