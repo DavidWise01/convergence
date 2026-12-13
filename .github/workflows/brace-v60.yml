@@ -2,7 +2,9 @@ name: BRACE v60 pinned historical CI admission qualification
 on:
   push:
     paths:
-      - 'research/brace/**'
+      - 'research/brace/brace-ci-admission-v60.mjs'
+      - 'research/brace/brace-ci-admission-v60.test.mjs'
+      - 'research/brace/BRACE-V60-HISTORICAL-CI-ADMISSION.md'
       - '.github/workflows/brace-v60.yml'
   workflow_dispatch:
 permissions:
