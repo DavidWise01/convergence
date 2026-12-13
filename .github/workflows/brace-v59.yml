@@ -2,7 +2,10 @@ name: BRACE v59 independently pinned provenance reconciliation
 on:
   push:
     paths:
-      - 'research/brace/**'
+      - 'research/brace/brace_provenance_v59.py'
+      - 'research/brace/test_brace_provenance_v59.py'
+      - 'research/brace/brace_evidence_intake_v58.py'
+      - 'research/brace/BRACE-V59-PROVENANCE-RECONCILIATION.md'
       - '.github/workflows/brace-v59.yml'
   workflow_dispatch:
 permissions:
