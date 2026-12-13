@@ -22,6 +22,14 @@ Eight adversarial regression cases check the scope, missing path, missing subpro
 - Physical power-loss recovery: UNVERIFIED.
 - External finality: HOLD.
 
+## Observed first-run error and repair (December 13, 2026)
+
+The initial v71 run **49120607640 FAILED** after all eight adversarial fixture tests passed. Its real-checkout audit found the previously unlisted Python subprocess dependency `research/brace/sqlite_cas_v15.py`, reached through `brace-sqlite-v15.mjs`, which is imported transitively by v52 and v54.
+
+The source file existed. Its omission was a workflow-trigger dependency, not proof of missing physical custody. Explicit source triggers were added to v52 (commit `bfe7322d4b2416c1cbbdb308b58bfa640b563478`) and v54 (commit `ad4a3a97aa713396299200100452bb20b959dbe4`). Their individual GitHub Actions runs **49120653886** and **49120657790** completed SUCCESS. The older v63 exact-path manifest was reconciled in commit `0588ecc2da2c00422941a8259352699b86dd87e2`; run **49120667492** completed SUCCESS on Python 3.12 and 3.13.
+
+The v71 workflow itself now monitors these corrected workflow files and both known Python subprocess scripts. Its replacement run needs independent completion/readback before v71 may be marked SUCCESS. The original failed run is retained as immutable diagnostic history.
+
 ## Next
 Resolve any actual v71 CI error first. Then a separate dynamic-import/independent provenance qualification can be designed using pinned external evidence rather than synthetic fixture success.
 
