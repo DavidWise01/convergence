@@ -2,7 +2,10 @@ name: BRACE v55 process-separated snapshot and replay qualification
 on:
   push:
     paths:
-      - 'research/brace/**'
+      - 'research/brace/brace_local_ceremony_v55.py'
+      - 'research/brace/test_brace_local_ceremony_v55.py'
+      - 'research/brace/sqlite_durable_v51.py'
+      - 'research/brace/BRACE-V55-LOCAL-RESTORE-CEREMONY.md'
       - '.github/workflows/brace-v55.yml'
   workflow_dispatch:
 permissions:
