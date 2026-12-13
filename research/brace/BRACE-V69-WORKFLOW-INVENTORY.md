@@ -20,6 +20,19 @@ The report explicitly makes **no** claim of complete transitive/dynamic dependen
 ## Existing verified examples
 The non-BRACE workflows `recursive071.yml` and `shadows039.yml` have project-scoped wildcard triggers. Those may be deliberate because they follow their own source directories; they are recorded without assuming a defect.
 
+## Hosted qualification readback (December 13, 2026)
+The initial v69 workflow run 49118367707 failed after all ten unit tests passed: a **non-BRACE workflow with nonliteral path syntax** caused a parser-wide stop. The parser was corrected to remain strict for BRACE paths while treating unsupported non-BRACE syntax as review material. Regression coverage was added.
+
+Corrected run 49118448098 completed SUCCESS. The preceding corrected run 49118431581 also completed SUCCESS. Its Python 3.12 job log recorded:
+
+- 125 repository Actions workflows scanned.
+- 69 BRACE workflows, with **zero BRACE trigger faults**.
+- 48 non-BRACE workflows containing broad path filters. These are review candidates, not automatically defective.
+- Four BRACE workflow dependency-review items: `brace-v52.yml`, `brace-v54.yml`, `brace-v60.yml`, and `brace-v61.yml`.
+- `externalFinality: HOLD`; direct import screening is not full transitive dependency closure.
+
+The initial failed run remains part of the immutable CI history; it is not retroactively a PASS.
+
 ## Finality
 BRACE source-level CI: qualification pending for this v69 commit.
 Independent operator control: UNVERIFIED.
