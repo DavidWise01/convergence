@@ -1,0 +1,74 @@
+name: BRACE v69 repository-wide workflow inventory qualification
+on:
+  push:
+    paths:
+      - 'research/brace/brace_workflow_inventory_v69.py'
+      - 'research/brace/test_brace_workflow_inventory_v69.py'
+      - 'research/brace/BRACE-V69-WORKFLOW-INVENTORY.md'
+      - '.github/workflows/brace-v69.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inventory:
+    name: BRACE v69 Python ${{ matrix.python }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.12','3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Execute fail-closed workflow inventory tests
+        run: |
+          python -m unittest discover -s research/brace -p test_brace_workflow_inventory_v69.py -v
+          python research/brace/brace_workflow_inventory_v69.py . > /tmp/brace-v69-inventory.json
+          python - <<'PY'
+          import json
+          r=json.load(open("/tmp/brace-v69-inventory.json"))
+          print("workflows=",r["workflowCount"])
+          print("brace_workflows=",r["braceWorkflows"])
+          print("nonbrace_broad=",len(r["nonBraceBroadWorkflowNames"]))
+          print("brace_scope_faults=",r["braceTriggerFaults"])
+          print("dependency_review=",r["braceDependencyReview"])
+          print("external_finality=",r["externalFinality"])
+          PY
+      - name: Upload audit manifest
+        uses: actions/upload-artifact@v4
+        with:
+          name: brace-v69-inventory-python-${{ matrix.python }}
+          path: /tmp/brace-v69-inventory.json
+      - name: Preserve finality distinction
+        run: |
+          echo 'transitive_dependency_closure=UNVERIFIED'
+          echo 'physical_cold_recovery=UNVERIFIED'
+          echo 'external_finality=HOLD'
+  source-readback:
+    name: BRACE v69 immutable report and code readback
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Double-read immutable code originals
+        env:
+          SHA: ${{ github.sha }}
+        run: |
+          python - <<'PY'
+          import hashlib,os,urllib.request
+          for path in (
+           'research/brace/brace_workflow_inventory_v69.py',
+           'research/brace/test_brace_workflow_inventory_v69.py',
+           'research/brace/BRACE-V69-WORKFLOW-INVENTORY.md'):
+              local=open(path,'rb').read()
+              url=f"https://raw.githubusercontent.com/DavidWise01/convergence/{os.environ['SHA']}/{path}"
+              a=urllib.request.urlopen(url,timeout=20).read(1048577)
+              b=urllib.request.urlopen(url,timeout=20).read(1048577)
+              assert len(a)<=1048576 and a==b==local
+              print(path,hashlib.sha256(a).hexdigest())
+          print("external_finality=HOLD")
+          PY
