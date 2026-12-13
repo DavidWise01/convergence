@@ -1,0 +1,60 @@
+name: SELF BOUND 002 inherited coordinates and adjacent sphere transition qualification
+on:
+  push:
+    paths:
+      - 'research/brace/self_bounds_001.mjs'
+      - 'research/brace/self_bounds_002.mjs'
+      - 'research/brace/self_bounds_002.test.mjs'
+      - 'research/brace/SELF-BOUND-002.md'
+      - '.github/workflows/self-bound-002.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sphere-chain:
+    name: SELF BOUND 002 Node ${{ matrix.node }} lineage qualification
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: ['22','24']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Run 26 adversarial sphere and chain tests
+        run: node --test research/brace/self_bounds_002.test.mjs
+      - name: Maintain nonphysical, unsigned model boundary
+        run: |
+          echo 'entity_identity=SYMBOLIC'
+          echo 'sphere_changes=DETERMINISTIC'
+          echo 'actual_physical_identity=UNVERIFIED'
+          echo 'external_finality=HOLD'
+  original-readback:
+    name: SELF BOUND 002 immutable source HTTPS double-read
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Verify exact SHA-pinned files
+        env:
+          SHA: ${{ github.sha }}
+        run: |
+          python - <<'PY'
+          import hashlib,os,urllib.request
+          for p in (
+            'research/brace/self_bounds_001.mjs',
+            'research/brace/self_bounds_002.mjs',
+            'research/brace/self_bounds_002.test.mjs',
+            'research/brace/SELF-BOUND-002.md'):
+              content=open(p,'rb').read()
+              url=f"https://raw.githubusercontent.com/DavidWise01/convergence/{os.environ['SHA']}/{p}"
+              a=urllib.request.urlopen(url,timeout=25).read(1048577)
+              b=urllib.request.urlopen(url,timeout=25).read(1048577)
+              assert len(a)<=1048576 and content==a==b
+              print(p,hashlib.sha256(a).hexdigest())
+          print('external_finality=HOLD')
+          PY
