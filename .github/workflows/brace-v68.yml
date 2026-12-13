@@ -1,0 +1,68 @@
+name: BRACE v68 earliest workflow trigger-scope qualification
+on:
+  push:
+    paths:
+      - 'research/brace/brace_ci_scope_v68.py'
+      - 'research/brace/test_brace_ci_scope_v68.py'
+      - 'research/brace/BRACE-V68-EARLIEST-TRIGGER-REPAIR.md'
+      - '.github/workflows/brace-v68.yml'
+      - '.github/workflows/brace-receipts.yml'
+      - '.github/workflows/brace-v2.yml'
+      - '.github/workflows/brace-v3.yml'
+      - '.github/workflows/brace-v4.yml'
+      - '.github/workflows/brace-v5.yml'
+      - '.github/workflows/brace-v6.yml'
+      - '.github/workflows/brace-v7.yml'
+      - '.github/workflows/brace-v8.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  earliest-scope:
+    name: BRACE v68 Python ${{ matrix.python }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.12','3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Verify eight earliest cumulative workflow trigger scopes
+        run: |
+          python -m unittest discover -s research/brace -p test_brace_ci_scope_v68.py -v
+          python research/brace/brace_ci_scope_v68.py .
+      - name: Retain external finality HOLD
+        run: |
+          echo 'historical_scope=SOURCE_LEVEL_CHECK'
+          echo 'independent_custody=UNVERIFIED'
+          echo 'physical_cold_recovery=UNVERIFIED'
+          echo 'external_finality=HOLD'
+  source-readback:
+    name: BRACE v68 immutable source double readback
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Exact commit pinned public-source verification
+        env:
+          SHA: ${{ github.sha }}
+        run: |
+          python - <<'PY'
+          import hashlib,os,urllib.request
+          for path in (
+           'research/brace/BRACE-V68-EARLIEST-TRIGGER-REPAIR.md',
+           'research/brace/brace_ci_scope_v68.py',
+           'research/brace/test_brace_ci_scope_v68.py'):
+              expected=open(path,'rb').read()
+              url=f"https://raw.githubusercontent.com/DavidWise01/convergence/{os.environ['SHA']}/{path}"
+              a=urllib.request.urlopen(url,timeout=20).read(1048577)
+              b=urllib.request.urlopen(url,timeout=20).read(1048577)
+              assert len(a)<=1048576 and a==b==expected
+              print(path,hashlib.sha256(a).hexdigest())
+          print('external_finality=HOLD')
+          PY
