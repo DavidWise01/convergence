@@ -2,7 +2,8 @@ name: BRACE i-id-sid receipt qualification
 on:
   push:
     paths:
-      - 'research/brace/**'
+      - 'research/brace/brace-ledger.mjs'
+      - 'research/brace/brace-ledger.test.mjs'
       - '.github/workflows/brace-receipts.yml'
   workflow_dispatch:
 permissions:
