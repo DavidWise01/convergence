@@ -5,6 +5,7 @@ on:
       - 'research/brace/brace-ci-admission-v60.mjs'
       - 'research/brace/brace-ci-admission-v60.test.mjs'
       - 'research/brace/BRACE-V60-HISTORICAL-CI-ADMISSION.md'
+      - 'research/brace/brace-ledger.mjs'
       - '.github/workflows/brace-v60.yml'
   workflow_dispatch:
 permissions:
