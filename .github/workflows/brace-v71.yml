@@ -7,6 +7,13 @@ on:
       - 'research/brace/brace_import_closure_v70.py'
       - 'research/brace/brace_workflow_inventory_v69.py'
       - 'research/brace/BRACE-V71-RUNTIME-RECONCILIATION.md'
+      - '.github/workflows/brace-v52.yml'
+      - '.github/workflows/brace-v54.yml'
+      - '.github/workflows/brace-v60.yml'
+      - '.github/workflows/brace-v61.yml'
+      - '.github/workflows/brace-v63.yml'
+      - 'research/brace/sqlite_cas_v15.py'
+      - 'research/brace/sqlite_durable_v51.py'
       - '.github/workflows/brace-v71.yml'
   workflow_dispatch:
 permissions:
