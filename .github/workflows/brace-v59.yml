@@ -1,0 +1,58 @@
+name: BRACE v59 independently pinned provenance reconciliation
+on:
+  push:
+    paths:
+      - 'research/brace/**'
+      - '.github/workflows/brace-v59.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  provenance:
+    name: BRACE v59 Python ${{ matrix.python }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.12','3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Check v58 intake and v59 dual provenance regression
+        run: |
+          python -m unittest discover -s research/brace -p test_brace_evidence_intake_v58.py -v
+          python -m unittest discover -s research/brace -p test_brace_provenance_v59.py -v
+      - name: Preserve independent custody HOLD
+        run: |
+          echo 'two_pinned_ledgers=TEST_SCOPE_ONLY'
+          echo 'external_operator_independence=UNVERIFIED'
+          echo 'physical_cold_recovery=UNVERIFIED'
+          echo 'external_finality=HOLD'
+  immutable-readback:
+    name: Commit-pinned immutable v59 source readback
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Exact double HTTPS original readback
+        env:
+          SHA: ${{ github.sha }}
+        run: |
+          python - <<'PY'
+          import hashlib,os,urllib.request
+          for path in (
+           'research/brace/brace_provenance_v59.py',
+           'research/brace/test_brace_provenance_v59.py',
+           'research/brace/BRACE-V59-PROVENANCE-RECONCILIATION.md'):
+              original=open(path,'rb').read()
+              url=f"https://raw.githubusercontent.com/DavidWise01/convergence/{os.environ['SHA']}/{path}"
+              a=urllib.request.urlopen(url,timeout=20).read(1048577)
+              b=urllib.request.urlopen(url,timeout=20).read(1048577)
+              assert len(a)<=1048576 and a==b==original
+              print(path,hashlib.sha256(a).hexdigest())
+          print('external_finality=HOLD')
+          PY
