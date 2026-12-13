@@ -160,17 +160,37 @@ def fetch_pins(manifest,token):
     "comparison":payloads["brace-v73-two-job-comparison"]})
  return records
 
+def from_extracted(manifest,root):
+ """Cross-run artifact reads through actions/download-artifact; ZIP integrity is action-managed."""
+ records=[]
+ for run in validate_manifest(manifest):
+  rid=run["runId"];commit=run["commit"]
+  directory=Path(root)/str(rid)
+  payload={}
+  for name in ARTIFACTS:
+   sub=directory/name
+   check(sub.is_dir(),"expected downloaded artifact directory missing "+str(sub))
+   files=[p for p in sub.iterdir() if p.is_file()]
+   check(len(files)==1 and files[0].suffix==".json","unexpected extracted artifact contents "+name)
+   check(files[0].stat().st_size<2_000_000,"oversized extracted receipt")
+   payload[name]=json.loads(files[0].read_text(encoding="utf-8"))
+  records.append({"runId":rid,"commit":commit,"artifacts":run["artifacts"],
+    "receipts":{role:payload["brace-v73-observation-"+role] for role in ROLES},
+    "comparison":payload["brace-v73-two-job-comparison"]})
+ return records
+
 def main():
  p=argparse.ArgumentParser();p.add_argument("--manifest",required=True)
- p.add_argument("--output",required=True);p.add_argument("--token-env",default="GITHUB_TOKEN")
+ p.add_argument("--output",required=True);p.add_argument("--token-env",default="GITHUB_TOKEN");p.add_argument("--extracted-root")
  a=p.parse_args()
  manifest=json.loads(Path(a.manifest).read_text())
- records=fetch_pins(manifest,os.environ.get(a.token_env,""))
+ records=from_extracted(manifest,a.extracted_root) if a.extracted_root else fetch_pins(manifest,os.environ.get(a.token_env,""))
  result=checkpoint(records)
  dest=Path(a.output);check(dest.parent.is_dir(),"checkpoint output parent missing")
  dest.write_bytes(canonical(result)+b"\n")
  check(json.loads(dest.read_text())==result,"readback mismatch")
  print(json.dumps({"status":"TWO_HISTORICAL_RUNS_RECONCILED_PROVISIONAL_HIGHWATER_HOLD",
+   "retrievalMode":"ACTION_EXTRACTED_RECEIPTS_ZIP_DIGEST_NOT_REVALIDATED" if a.extracted_root else "EXACT_ZIP_BYTES_VERIFIED",
    "highwaterRunId":result["highwaterRunId"],"checkpointSha256":result["checkpointSha256"],
    "suites":result["moduleContinuity"],"externalFinality":"HOLD"},sort_keys=True))
 if __name__=="__main__":
