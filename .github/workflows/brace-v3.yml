@@ -2,7 +2,12 @@ name: BRACE v3 Jungian Shadow qualification
 on:
   push:
     paths:
-      - 'research/brace/**'
+      - 'research/brace/brace-ledger.mjs'
+      - 'research/brace/brace-ledger.test.mjs'
+      - 'research/brace/brace-mirror-v2.mjs'
+      - 'research/brace/brace-mirror-v2.test.mjs'
+      - 'research/brace/brace-shadow-v3.mjs'
+      - 'research/brace/brace-shadow-v3.test.mjs'
       - '.github/workflows/brace-v3.yml'
   workflow_dispatch:
 permissions:
