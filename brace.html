@@ -249,6 +249,24 @@ ul{padding-left:22px}li{margin:8px 0}footer{border-top:1px solid var(--line);fon
 }}
 PAST READS | PRESENT LIVES | FUTURE WRITES</pre>
 <p><a href="https://github.com/DavidWise01/convergence/blob/main/research/brace/SELF-BOUND-001.md">Nested SELF bounds design</a> · <a href="https://github.com/DavidWise01/convergence/actions/workflows/self-bound-001.yml">SELF bounds CI</a>. <a href="https://github.com/DavidWise01/convergence/actions/runs/49136737485">Node 22 and 24 CI SUCCESS</a> (19/19 tests each) with pinned source readback SUCCESS; external finality remains HOLD.</p>
+<h2>SELF-BOUND-002 — Inherited spheres and deterministic succession</h2>
+<p>SELF-BOUND-002 keeps the immutable identity of <code>SELF (i)</code> while moving the relative sphere index by exactly +1 or &minus;1, from &minus;5 through +5. The cosmic names, Gregorian year/day/month, hour/minute/second and degree/arcminute/arcsecond are inherited unchanged on each adjacent transition. Endpoints do not wrap. Every transition creates a new SHA-256 chained receipt with an increased ordinal and verified predecessor, so returning to a prior coordinate does not erase history. Twenty-six adversarial tests and Node 22/24 qualification guard against skipped spheres, mutated inherited coordinates, forged entity IDs and replay.</p>
+<pre>{{ SELF (i)
+   [[ COSMOS     galaxy | universe | sun | planet | moon
+      {{ SPHERE  -5 ... -1 | 0 | +1 ... +5
+         [[ TIME   year | day | month
+            [[ CLOCK  hour | minute | second
+               (( ANGLE degree | arcminute | arcsecond ))
+            ]]
+         ]]
+      }}
+   ]]
+}}
+TRANSITION: sigma(n+1) = sigma(n) + delta, delta in {-1,+1}
+IDENTITY:   id(n+1) = id(n)
+HISTORY:    receipt(n+1).prev = SHA256(receipt(n))
+EXTERNAL FINALITY: HOLD</pre>
+<p><a href="https://github.com/DavidWise01/convergence/blob/main/research/brace/SELF-BOUND-002.md">SELF-BOUND-002 definitions and invariants</a> · <a href="https://github.com/DavidWise01/convergence/actions/workflows/self-bound-002.yml">26-test hosted CI</a>. Hosted qualification pending; physical and astronomical correspondence unverified.</p>
 <h2>Qualification links</h2>
 <table><thead><tr><th>Stage</th><th>Expected tests per runtime</th><th>GitHub Actions</th></tr></thead><tbody>
 <tr><td>v41</td><td>679</td><td><a href="https://github.com/DavidWise01/convergence/actions/runs/49009567431">Verified PASS</a></td></tr>
