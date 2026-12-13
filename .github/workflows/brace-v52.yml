@@ -20,6 +20,7 @@ on:
       - 'research/brace/brace-external-custody-v30.mjs'
       - 'research/brace/brace-administrator-v31.mjs'
       - 'research/brace/brace-offhost-highwater-v32.mjs'
+      - 'research/brace/sqlite_cas_v15.py'
       - '.github/workflows/brace-v52.yml'
   workflow_dispatch:
 permissions:
