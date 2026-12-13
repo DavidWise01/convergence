@@ -2,7 +2,9 @@ name: BRACE v61 pinned CI job and step diagnostics
 on:
   push:
     paths:
-      - 'research/brace/**'
+      - 'research/brace/brace-ci-diagnostics-v61.mjs'
+      - 'research/brace/brace-ci-diagnostics-v61.test.mjs'
+      - 'research/brace/BRACE-V61-JOB-DIAGNOSTICS.md'
       - '.github/workflows/brace-v61.yml'
   workflow_dispatch:
 permissions:
