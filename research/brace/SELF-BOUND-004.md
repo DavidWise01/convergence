@@ -35,7 +35,7 @@ The transition engine is **deterministic and ordered**, not generally order-inde
 
 ## Qualification
 
-36 regression tests cover ten operator inverses, mixed compositions, order-dependent receipts, Gregorian leap/rollover rules, angle wraps, sphere endpoints, identity persistence and history replay/forgery rejection. CI executes Node 22 and 24 with an exact commit-pinned source/report HTTPS double-read.
+36 regression tests cover ten operator inverses, mixed compositions, order-dependent receipts, Gregorian leap/rollover rules, angle wraps, sphere endpoints, identity persistence and history replay/forgery rejection. CI executes Node 22 and 24 with an exact commit-pinned source/report HTTPS double-read. [GitHub Actions run 49138488241](https://github.com/DavidWise01/convergence/actions/runs/49138488241) completed SUCCESS on Node 22 and Node 24 (36/36 tests passing on both), and exact commit-pinned source/report HTTPS double-read completed SUCCESS.
 
 **External finality: HOLD.**
 
