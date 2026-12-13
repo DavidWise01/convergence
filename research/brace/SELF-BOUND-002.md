@@ -33,7 +33,7 @@ Returning from sphere +1 to 0 restores the same coordinate address but **does no
 The state slot product 5 × 11 × 3 × 3 × 3 = 1,485 remains **symbolic**. The model does not measure the universe, make astronomical claims, prove actual physical identity, or establish independent off-host finality.
 
 ## Qualification
-26 adversarial tests cover all eleven sphere slots, both endpoints, invariant inheritance, replay, alteration, identity substitution and hash-chain mutation. Node 22 and Node 24 CI plus pinned immutable GitHub HTTPS double-read will determine software qualification.
+26 adversarial tests cover all eleven sphere slots, both endpoints, invariant inheritance, replay, alteration, identity substitution and hash-chain mutation. [GitHub Actions run 49137065111](https://github.com/DavidWise01/convergence/actions/runs/49137065111) completed SUCCESS: Node 22 and Node 24 each passed all 26 tests and the SHA-pinned immutable source HTTPS double-read passed.
 
 Physical correspondence: UNVERIFIED. External finality: HOLD.
 
