@@ -221,13 +221,14 @@ ul{padding-left:22px}li{margin:8px 0}footer{border-top:1px solid var(--line);fon
 <p><strong>v77 hosted readback:</strong> Node 22 and Node 24 passed all fifteen adversarial screening tests, and source/report HTTPS double-read completed SUCCESS. The real inventory command returned <code>NO_INDEPENDENT_EVIDENCE_SCREENABLE</code> with <code>independentWitnessAdmitted=false</code> and <code>externalFinality=HOLD</code>. No independent witness or physical recovery is claimed.</p>
 <h2>v78 — Signed pre/post cold-recovery transcript screening</h2>
 <p>BRACE v78 adds a fail-closed screening gate for Ed25519-signed pre-shutdown and post-restart records. It checks source checkpoint and retained-byte continuity, distinct boot and one-use challenge IDs, signed predecessor digest, freshness and monotone highwater. Fifteen adversarial software tests exercise rollback, altered signatures, replay and false key provenance. The actual outside-custody inventory remains empty; authentic power interruption and independent checkpoint readback have not occurred. The v77 CI and final Pages deployment both completed SUCCESS.</p>
-<table><tbody><tr><th>v78 recovery transcript tests</th><td>COMMITTED · CI PENDING</td></tr>
+<table><tbody><tr><th>v78 recovery transcript tests</th><td>NODE 22 + NODE 24 SUCCESS · <a href="https://github.com/DavidWise01/convergence/actions/runs/49128727340">RUN 49128727340</a></td></tr>
 <tr><th>Trust-anchor independence</th><td>NOT ESTABLISHED</td></tr>
 <tr><th>Physical power-loss observation</th><td>NOT PRESENT</td></tr>
 <tr><th>Externally retained recovery original</th><td>UNVERIFIED</td></tr>
 <tr><th>Real one-use challenge consumption</th><td>NOT PRESENT</td></tr>
 <tr><th>External finality</th><td>HOLD</td></tr></tbody></table>
 <p><a href="https://github.com/DavidWise01/convergence/blob/main/research/brace/BRACE-V78-COLD-RECOVERY-EVIDENCE.md">v78 custody and recovery evidence report</a> · <a href="https://github.com/DavidWise01/convergence/actions/workflows/brace-v78.yml">v78 GitHub Actions</a></p>
+<p><strong>v78 hosted readback:</strong> Both Node test jobs and immutable source readback completed SUCCESS. Node 22 recorded 15/15 passing adversarial tests. The actual external-evidence inventory returned <code>COLD_RECOVERY_EXTERNAL_EVIDENCE_ABSENT_ADMISSION_HOLD</code>, with <code>verifiedColdBoot=false</code>, <code>independentExternalCustodian=false</code>, and <code>externalFinality=HOLD</code>. No physical power interruption was independently observed.</p>
 <h2>Qualification links</h2>
 <table><thead><tr><th>Stage</th><th>Expected tests per runtime</th><th>GitHub Actions</th></tr></thead><tbody>
 <tr><td>v41</td><td>679</td><td><a href="https://github.com/DavidWise01/convergence/actions/runs/49009567431">Verified PASS</a></td></tr>
