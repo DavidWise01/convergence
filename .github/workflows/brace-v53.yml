@@ -2,7 +2,10 @@ name: BRACE v53 signed custodian authority candidate qualification
 on:
   push:
     paths:
-      - 'research/brace/**'
+      - 'research/brace/brace-custodian-independence-v53.mjs'
+      - 'research/brace/brace-custodian-independence-v53.test.mjs'
+      - 'research/brace/brace-ledger.mjs'
+      - 'research/brace/BRACE-V53-CUSTODIAN-INDEPENDENCE.md'
       - '.github/workflows/brace-v53.yml'
   workflow_dispatch:
 permissions:
