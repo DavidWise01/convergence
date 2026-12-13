@@ -17,6 +17,20 @@ The `brace_v75_external_inventory.json` file pins the v74 SHA-256 and declares a
 
 Fifteen adversarial Node tests create synthetic keys only within temporary test fixtures, cover substitution, expiry, replay, invalid signatures, mismatch, local persistence and false external finality. Passing tests establish *software* behavior, not any independent witness's actual participation.
 
+## Hosted verification — December 13, 2026
+
+[BRACE v75 GitHub Actions run 49126236793](https://github.com/DavidWise01/convergence/actions/runs/49126236793) completed **SUCCESS**, including both Node 22 and Node 24 adversarial-test jobs and commit-pinned source/report readback. Node 22 logged 15 tests, 15 passed and 0 failed; Node 24 job also concluded SUCCESS.
+
+The real-deployment, read-only admission inventory returned:
+- `independentCustodianAdmitted: false`
+- `challengeConsumedExternally: false`
+- `physicalColdRecoveryProven: false`
+- `externalFinality: HOLD`
+- External trust-anchor, enrollment receipt, signed challenge receipt, witness signature, retained checkpoint readback and durable external one-use evidence: all absent.
+- Canonical source inventory SHA-256: `64ec9d6a38eccd046ba8ed38cd14d5882b60196a9b51b6ea5387c91e5102ce20`.
+
+This qualifies the *software candidate gate and local replay defense only*, not independent witness enrollment or external physical custody.
+
 ## Qualification
 - Source commits: published.
 - CI tests and readback: pending actual execution.
