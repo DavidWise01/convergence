@@ -1,0 +1,61 @@
+name: SELF BOUND 003 temporal angular rollover and mixed ledger qualification
+on:
+  push:
+    paths:
+      - 'research/brace/self_bounds_001.mjs'
+      - 'research/brace/self_bounds_002.mjs'
+      - 'research/brace/self_bounds_003.mjs'
+      - 'research/brace/self_bounds_003.test.mjs'
+      - 'research/brace/SELF-BOUND-003.md'
+      - '.github/workflows/self-bound-003.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  transitions:
+    name: SELF BOUND 003 Node ${{ matrix.node }} temporal/angular
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: ['22','24']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Execute 26 rollover and receipt tests
+        run: node --test research/brace/self_bounds_003.test.mjs
+      - name: Keep mathematical calibration explicit
+        run: |
+          echo 'timezone=UNSPECIFIED'
+          echo 'physical_coordinate_calibration=UNVERIFIED'
+          echo 'external_finality=HOLD'
+  immutable-original:
+    name: SELF BOUND 003 exact GitHub source double-read
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Compare committed source to pinned HTTPS originals
+        env:
+          SHA: ${{ github.sha }}
+        run: |
+          python - <<'PY'
+          import hashlib,os,urllib.request
+          for path in (
+            'research/brace/self_bounds_001.mjs',
+            'research/brace/self_bounds_002.mjs',
+            'research/brace/self_bounds_003.mjs',
+            'research/brace/self_bounds_003.test.mjs',
+            'research/brace/SELF-BOUND-003.md'):
+              local=open(path,'rb').read()
+              url=f"https://raw.githubusercontent.com/DavidWise01/convergence/{os.environ['SHA']}/{path}"
+              a=urllib.request.urlopen(url,timeout=25).read(1048577)
+              b=urllib.request.urlopen(url,timeout=25).read(1048577)
+              assert len(a)<=1048576 and local==a==b
+              print(path,hashlib.sha256(a).hexdigest())
+          print('external_finality=HOLD')
+          PY
