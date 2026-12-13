@@ -1,0 +1,75 @@
+name: BRACE v74 cross-run artifact highwater and external witness HOLD
+on:
+  push:
+    paths:
+      - 'research/brace/brace_crossrun_highwater_v74.py'
+      - 'research/brace/test_brace_crossrun_highwater_v74.py'
+      - 'research/brace/brace_v74_pinned_artifacts.json'
+      - 'research/brace/BRACE-V74-CROSS-RUN-HIGHWATER.md'
+      - '.github/workflows/brace-v74.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  cross-run:
+    name: BRACE v74 Python ${{ matrix.python }} exact GitHub artifact readback
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.12','3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Fifteen fail-closed highwater adversarial tests
+        run: python -m unittest discover -s research/brace -p test_brace_crossrun_highwater_v74.py -v
+      - name: Download six immutable artifact ZIPs and reconcile separate historic runs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          python research/brace/brace_crossrun_highwater_v74.py \
+            --manifest research/brace/brace_v74_pinned_artifacts.json \
+            --output "$RUNNER_TEMP/brace-v74-provisional-highwater.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: brace-v74-provisional-highwater-python-${{ matrix.python }}
+          path: ${{ runner.temp }}/brace-v74-provisional-highwater.json
+          if-no-files-found: error
+      - name: Do not promote independent custody or external finality
+        run: |
+          echo 'cross_run=GITHUB_ONLY'
+          echo 'external_signature=NOT_PRESENT'
+          echo 'one_use_challenge=NOT_CONSUMED'
+          echo 'offhost_retained_checkpoint=UNVERIFIED'
+          echo 'physical_cold_recovery=UNVERIFIED'
+          echo 'external_finality=HOLD'
+  pinned-original:
+    name: BRACE v74 immutable source/manifest/report HTTPS readback
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Verify original committed files over GitHub HTTPS
+        env:
+          SHA: ${{ github.sha }}
+        run: |
+          python - <<'PY'
+          import hashlib,os,urllib.request
+          for name in ('brace_crossrun_highwater_v74.py',
+                       'test_brace_crossrun_highwater_v74.py',
+                       'brace_v74_pinned_artifacts.json',
+                       'BRACE-V74-CROSS-RUN-HIGHWATER.md'):
+              path='research/brace/'+name
+              original=open(path,'rb').read()
+              url=f"https://raw.githubusercontent.com/DavidWise01/convergence/{os.environ['SHA']}/{path}"
+              a=urllib.request.urlopen(url,timeout=25).read(1048577)
+              b=urllib.request.urlopen(url,timeout=25).read(1048577)
+              assert len(a)<=1048576 and original==a==b
+              print(path,hashlib.sha256(original).hexdigest())
+          print('external_finality=HOLD')
+          PY
