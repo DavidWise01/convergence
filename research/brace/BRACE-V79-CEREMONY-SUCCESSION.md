@@ -14,6 +14,14 @@ Fifteen adversarial tests cover invalid witness fingerprints, false claimed phys
 ## Production evidence
 The read-only real evidence inventory contains no independently verified witness signature, outside retained checkpoint, durable external one-use consumption or independently witnessed physical power interruption. The production gate must return `BRACE_V79_EXTERNAL_CEREMONY_EVIDENCE_ABSENT` and `externalFinality:HOLD`. No new physical result may be inferred from a successful CI job.
 
+## Actual hosted qualification — December 13, 2026
+
+[BRACE v79 GitHub Actions run 49129557196](https://github.com/DavidWise01/convergence/actions/runs/49129557196) completed SUCCESS. The Node 22 and Node 24 ceremony and succession tests and a separately executed immutable source/report GitHub HTTPS double-read all completed SUCCESS. Node 22 recorded fifteen tests, fifteen passing, zero failing.
+
+The real production inventory emitted `BRACE_V79_EXTERNAL_CEREMONY_EVIDENCE_ABSENT` with `independentWitnessAdmitted:false`, `physicalColdRecoveryVerified:false`, and `externalFinality:HOLD`.
+
+No independent witness took part and no actual power interruption or recovered off-host retained checkpoint was verified. These results qualify synthetic cryptographic screening only, not physical recovery.
+
 ## Hosted qualification
 Implementation committed; Node 22 and Node 24 matrix, live empty evidence readback and immutable HTTPS source verification must all finish SUCCESS before software screening qualification. An earlier unsuccessful test run, if any, remains part of historical evidence.
 
