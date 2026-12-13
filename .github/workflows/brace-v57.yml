@@ -2,7 +2,10 @@ name: BRACE v57 independent custodian enrollment intake
 on:
   push:
     paths:
-      - 'research/brace/**'
+      - 'research/brace/brace-enrollment-v57.mjs'
+      - 'research/brace/brace-enrollment-v57.test.mjs'
+      - 'research/brace/brace-ledger.mjs'
+      - 'research/brace/BRACE-V57-INDEPENDENT-ENROLLMENT.md'
       - '.github/workflows/brace-v57.yml'
   workflow_dispatch:
 permissions:
