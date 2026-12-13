@@ -14,6 +14,14 @@ The production `brace_cold_recovery_inventory_v78.mjs` reads the existing v75 ex
 ## Adversarial tests
 Fifteen synthetic fixture tests challenge incorrect Ed25519 trust fingerprints, altered signatures, duplicate boot IDs, reused challenge IDs, substituted recovered bytes, changed source checkpoint, stale signed predecessor links, highwater rollback, future clock values, and invented physical recovery. These validate the screening logic only.
 
+## Hosted qualification — December 13, 2026
+
+[BRACE v78 GitHub Actions run 49128727340](https://github.com/DavidWise01/convergence/actions/runs/49128727340) completed **SUCCESS**. The Node 22 and Node 24 test jobs and a separate commit-pinned GitHub HTTPS source/report double-read job all passed. Node 22 logged **15 tests, 15 passed, 0 failed**.
+
+The real source inventory returned `COLD_RECOVERY_EXTERNAL_EVIDENCE_ABSENT_ADMISSION_HOLD` with `verifiedColdBoot:false`, `independentExternalCustodian:false`, and `externalFinality:HOLD`; all seven independent evidence fields remain absent.
+
+The tests used synthetic keys and synthetic boot records. **This is software screening qualification only. It neither demonstrates actual power interruption nor establishes independent off-host custody.**
+
 ## Admission and finality
 A physical recovery qualification needs externally witnessed power interruption, independent operator/key verification, a separately retained and authenticated original checkpoint, a fresh one-use challenge, and evidence of durable consumption and post-restart readback under independent administrative control. None of those real-world conditions has been established.
 
