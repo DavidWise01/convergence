@@ -44,7 +44,7 @@ Parent/child transforms have mathematical inverses. The angle/radius mapping is 
 The original hosted qualification [49139090934](https://github.com/DavidWise01/convergence/actions/runs/49139090934) FAILED on both Node versions: inverse floating-point rotation yielded IEEE-754 negative zero for the sphere-zero index. The source now explicitly normalizes \`−0\` to canonical integer \`0\`, and a new adversarial regression tests the distinction. All earlier failed jobs remain in history; replacement qualification must pass separately.
 
 ## Qualification
-Node 22, Node 24, and immutable GitHub HTTPS commit-pinned source readback must all report SUCCESS before v005 software qualification.
+[GitHub Actions run 49139230661](https://github.com/DavidWise01/convergence/actions/runs/49139230661) completed SUCCESS: Node 22 and Node 24 each passed 27/27 tests, including the signed-zero regression, and immutable GitHub HTTPS commit-pinned source readback succeeded. The prior failed run 49139090934 remains part of the audit record.
 
 Physical reference-frame calibration: UNVERIFIED.
 Independent external finality: HOLD.
