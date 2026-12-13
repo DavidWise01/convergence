@@ -27,11 +27,11 @@ test('12 a valid chain accepts signed direction history',()=>{const g=genesisRec
 test('13 replayed receipt rejected',()=>denied(chain=>chain.push(chain[1])));
 test('14 changed entity ID rejected',()=>denied(chain=>chain[1].entityId='self.other'));
 test('15 changed prior digest rejected',()=>denied(chain=>chain[1].priorReceiptSha256='f'.repeat(64)));
-test('16 changed calendar denied',()=>denied(chain=>chain[1].address.calendar.day=14));
-test('17 changed clock denied',()=>denied(chain=>chain[1].address.clock.second=1));
-test('18 changed angle denied',()=>denied(chain=>chain[1].address.angular.degree=46));
-test('19 altered cosmic label denied',()=>denied(chain=>chain[1].address.cosmic.planet='Mars'));
-test('20 overwritten sphere denied',()=>denied(chain=>chain[1].address.sphere=2));
+test('16 changed calendar denied',()=>denied(chain=>chain[1].address={...chain[1].address,calendar:{...chain[1].address.calendar,day:14}}));
+test('17 changed clock denied',()=>denied(chain=>chain[1].address={...chain[1].address,clock:{...chain[1].address.clock,second:1}}));
+test('18 changed angle denied',()=>denied(chain=>chain[1].address={...chain[1].address,angular:{...chain[1].address.angular,degree:46}}));
+test('19 altered cosmic label denied',()=>denied(chain=>chain[1].address={...chain[1].address,cosmic:{...chain[1].address.cosmic,planet:'Mars'}}));
+test('20 overwritten sphere denied',()=>denied(chain=>chain[1].address={...chain[1].address,sphere:2}));
 test('21 noncanonical step denied',()=>denied(chain=>chain[1].step=-1));
 test('22 ordinal skip denied',()=>denied(chain=>chain[1].ordinal=4));
 test('23 forged receipt digest denied',()=>denied(chain=>chain[1].receiptSha256='0'.repeat(64)));
