@@ -202,6 +202,17 @@ ul{padding-left:22px}li{margin:8px 0}footer{border-top:1px solid var(--line);fon
 <tr><th>External finality</th><td>HOLD</td></tr></tbody></table>
 <p><a href="https://github.com/DavidWise01/convergence/blob/main/research/brace/BRACE-V75-WITNESS-CHALLENGE-GATE.md">v75 evidence and trust boundary</a> · <a href="https://github.com/DavidWise01/convergence/actions/workflows/brace-v75.yml">v75 CI qualification</a></p>
 <p><strong>v75 hosted qualification:</strong> Node 22 and Node 24 passed all fifteen synthetic adversarial tests; the exact source readback also passed. The real external witness inventory remains empty, and GitHub logged <code>independentCustodianAdmitted=false</code>, <code>challengeConsumedExternally=false</code> and <code>externalFinality=HOLD</code>. Inventory SHA-256: <code>64ec9d6a38eccd046ba8ed38cd14d5882b60196a9b51b6ea5387c91e5102ce20</code>.</p>
+<h2>v76 — Independent external custodian evidence screening</h2>
+<p>BRACE v76 adds a read-only screening protocol for cryptographically authenticated outside retention and one-use challenge-consumption statements. Fifteen adversarial tests verify wrong-key, altered-checkpoint, replay, false-domain and fabricated-proof rejection. Passing synthetic signatures never proves independent operator control, independently retrieved retained bytes or real power-loss recovery. The live v75 witness inventory still contains no external enrollment evidence, and v76 therefore refuses witness admission. The previous v75 CI and GitHub Pages deployment both completed SUCCESS.</p>
+<table><tbody>
+<tr><th>v76 source and tests</th><td>COMMITTED · HOSTED QUALIFICATION PENDING</td></tr>
+<tr><th>Independent external trust anchor</th><td>NOT VERIFIED</td></tr>
+<tr><th>Witness-signed outside retained readback</th><td>NOT PRESENT</td></tr>
+<tr><th>External one-use consumption</th><td>NOT PRESENT</td></tr>
+<tr><th>Physical cold recovery</th><td>UNVERIFIED</td></tr>
+<tr><th>External finality</th><td>HOLD</td></tr>
+</tbody></table>
+<p><a href="https://github.com/DavidWise01/convergence/blob/main/research/brace/BRACE-V76-EXTERNAL-CUSTODY-SCREEN.md">v76 evidence-screening protocol</a> · <a href="https://github.com/DavidWise01/convergence/actions/workflows/brace-v76.yml">v76 GitHub Actions</a></p>
 <h2>Qualification links</h2>
 <table><thead><tr><th>Stage</th><th>Expected tests per runtime</th><th>GitHub Actions</th></tr></thead><tbody>
 <tr><td>v41</td><td>679</td><td><a href="https://github.com/DavidWise01/convergence/actions/runs/49009567431">Verified PASS</a></td></tr>
