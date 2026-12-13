@@ -1,0 +1,69 @@
+name: BRACE v66 historical cumulative trigger repair qualification
+on:
+  push:
+    paths:
+      - 'research/brace/brace_ci_scope_v66.py'
+      - 'research/brace/test_brace_ci_scope_v66.py'
+      - 'research/brace/BRACE-V66-CUMULATIVE-TRIGGER-REPAIR.md'
+      - '.github/workflows/brace-v66.yml'
+      - '.github/workflows/brace-v19.yml'
+      - '.github/workflows/brace-v20.yml'
+      - '.github/workflows/brace-v21.yml'
+      - '.github/workflows/brace-v22.yml'
+      - '.github/workflows/brace-v23.yml'
+      - '.github/workflows/brace-v24.yml'
+      - '.github/workflows/brace-v25.yml'
+      - '.github/workflows/brace-v26.yml'
+      - '.github/workflows/brace-v27.yml'
+      - '.github/workflows/brace-v28.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  scope:
+    name: BRACE v66 Python ${{ matrix.python }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.12','3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Verify cumulative original test and source triggers
+        run: |
+          python -m unittest discover -s research/brace -p test_brace_ci_scope_v66.py -v
+          python research/brace/brace_ci_scope_v66.py .
+      - name: Preserve custody boundary
+        run: |
+          echo 'scope_repair=SOURCE_LEVEL_ONLY'
+          echo 'physical_cold_recovery=UNVERIFIED'
+          echo 'external_finality=HOLD'
+  pinned-source:
+    name: BRACE v66 immutable source double-read
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Compare exact commit-pinned HTTPS source originals
+        env:
+          SHA: ${{ github.sha }}
+        run: |
+          python - <<'PY'
+          import hashlib,os,urllib.request
+          for path in (
+           'research/brace/BRACE-V66-CUMULATIVE-TRIGGER-REPAIR.md',
+           'research/brace/brace_ci_scope_v66.py',
+           'research/brace/test_brace_ci_scope_v66.py'):
+              expected=open(path,'rb').read()
+              url=f"https://raw.githubusercontent.com/DavidWise01/convergence/{os.environ['SHA']}/{path}"
+              a=urllib.request.urlopen(url,timeout=20).read(1048577)
+              b=urllib.request.urlopen(url,timeout=20).read(1048577)
+              assert len(a)<=1048576 and a==b==expected
+              print(path,hashlib.sha256(a).hexdigest())
+          print('external_finality=HOLD')
+          PY
