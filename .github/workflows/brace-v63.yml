@@ -1,0 +1,69 @@
+name: BRACE v63 historical workflow trigger-scope qualification
+on:
+  push:
+    paths:
+      - 'research/brace/brace_ci_scope_v63.py'
+      - 'research/brace/test_brace_ci_scope_v63.py'
+      - 'research/brace/BRACE-V63-HISTORICAL-TRIGGER-REPAIR.md'
+      - '.github/workflows/brace-v49.yml'
+      - '.github/workflows/brace-v50.yml'
+      - '.github/workflows/brace-v51.yml'
+      - '.github/workflows/brace-v52.yml'
+      - '.github/workflows/brace-v53.yml'
+      - '.github/workflows/brace-v54.yml'
+      - '.github/workflows/brace-v55.yml'
+      - '.github/workflows/brace-v56.yml'
+      - '.github/workflows/brace-v57.yml'
+      - '.github/workflows/brace-v58.yml'
+      - '.github/workflows/brace-v63.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  scoped-triggers:
+    name: BRACE v63 Python ${{ matrix.python }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.12','3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Test historical repair regressions and current YAML
+        run: |
+          python -m unittest discover -s research/brace -p test_brace_ci_scope_v63.py -v
+          python research/brace/brace_ci_scope_v63.py .
+      - name: Preserve external-finality HOLD
+        run: |
+          echo 'scoped_workflows=SOURCE_TEST_ONLY'
+          echo 'existing_ci_runs=REQUIRE_SEPARATE_QUALIFICATION'
+          echo 'external_finality=HOLD'
+  immutable-readback:
+    name: BRACE v63 immutable source/report double readback
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Compare pinned GitHub HTTPS originals twice
+        env:
+          SHA: ${{ github.sha }}
+        run: |
+          python - <<'PY'
+          import hashlib,os,urllib.request
+          for path in (
+           'research/brace/BRACE-V63-HISTORICAL-TRIGGER-REPAIR.md',
+           'research/brace/brace_ci_scope_v63.py',
+           'research/brace/test_brace_ci_scope_v63.py'):
+              local=open(path,'rb').read()
+              url=f"https://raw.githubusercontent.com/DavidWise01/convergence/{os.environ['SHA']}/{path}"
+              a=urllib.request.urlopen(url,timeout=20).read(1048577)
+              b=urllib.request.urlopen(url,timeout=20).read(1048577)
+              assert len(a)<=1048576 and a==b==local
+              print(path,hashlib.sha256(a).hexdigest())
+          print('external_finality=HOLD')
+          PY
