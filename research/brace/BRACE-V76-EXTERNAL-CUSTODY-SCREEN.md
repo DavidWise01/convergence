@@ -10,6 +10,14 @@ BRACE v75 Actions runs 49126236793 and 49126289079 completed SUCCESS; the final 
 
 The real read-only CLI `brace_external_inventory_v76.mjs` consumes the existing v75 inventory, whose external trust fields are all null. A successful CLI output must explicitly say `externalWitnessAdmitted:false` and `externalFinality:HOLD`. Any purported new external evidence in the inventory causes this conservative read-only gate to stop until independently verified intake is implemented.
 
+## Verified hosted CI — December 13, 2026
+
+[BRACE v76 Actions run 49127225530](https://github.com/DavidWise01/convergence/actions/runs/49127225530) completed **SUCCESS** on both Node 22 and Node 24. The commit-pinned independent source/report double-read job also completed SUCCESS. Node 22 logged **15/15 adversarial tests passed**, zero failed.
+
+The real, empty witness-inventory screening emitted `NO_EXTERNAL_CUSTODIAN_EVIDENCE_ADMISSION_REFUSED` with `externalWitnessAdmitted:false`, `physicalColdRecoveryProven:false`, and `externalFinality:HOLD`. Byte-level SHA-256 of the inventory file as read in the hosted job: `7fd693d38b1218d3d1658ebc5f21433fa568a5a36f386eba39a4b79091bd7bd8`.
+
+**The successful workflow establishes screening behavior and an honest admission refusal.** It does not provide a signed or independently retained external checkpoint, independent network retrieval, external one-use challenge consumption or a physical cold-restart receipt.
+
 ## Qualification
 Fifteen synthetic adversarial Node tests target wrong key fingerprints, signature substitution, external-domain mismatch, challenge replay, altered retention/consumption, missing highwater, expiry and fabricated finality. CI runs Node 22 and Node 24 and an independent commit-pinned HTTPS double-read of source, tests, inventory-gate implementation and this report.
 
