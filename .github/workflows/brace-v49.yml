@@ -2,7 +2,10 @@ name: BRACE v49 signed custody candidate screening
 on:
   push:
     paths:
-      - 'research/brace/**'
+      - 'research/brace/brace-custody-admission-v49.mjs'
+      - 'research/brace/brace-custody-admission-v49.test.mjs'
+      - 'research/brace/BRACE-V49-INDEPENDENT-CUSTODY.md'
+      - 'research/brace/brace-ledger.mjs'
       - '.github/workflows/brace-v49.yml'
   workflow_dispatch:
 permissions:
