@@ -205,7 +205,7 @@ ul{padding-left:22px}li{margin:8px 0}footer{border-top:1px solid var(--line);fon
 <h2>v76 — Independent external custodian evidence screening</h2>
 <p>BRACE v76 adds a read-only screening protocol for cryptographically authenticated outside retention and one-use challenge-consumption statements. Fifteen adversarial tests verify wrong-key, altered-checkpoint, replay, false-domain and fabricated-proof rejection. Passing synthetic signatures never proves independent operator control, independently retrieved retained bytes or real power-loss recovery. The live v75 witness inventory still contains no external enrollment evidence, and v76 therefore refuses witness admission. The previous v75 CI and GitHub Pages deployment both completed SUCCESS.</p>
 <table><tbody>
-<tr><th>v76 source and tests</th><td>COMMITTED · HOSTED QUALIFICATION PENDING</td></tr>
+<tr><th>v76 source and tests</th><td>NODE 22 AND 24 SUCCESS · <a href="https://github.com/DavidWise01/convergence/actions/runs/49127225530">RUN 49127225530</a></td></tr>
 <tr><th>Independent external trust anchor</th><td>NOT VERIFIED</td></tr>
 <tr><th>Witness-signed outside retained readback</th><td>NOT PRESENT</td></tr>
 <tr><th>External one-use consumption</th><td>NOT PRESENT</td></tr>
@@ -213,6 +213,7 @@ ul{padding-left:22px}li{margin:8px 0}footer{border-top:1px solid var(--line);fon
 <tr><th>External finality</th><td>HOLD</td></tr>
 </tbody></table>
 <p><a href="https://github.com/DavidWise01/convergence/blob/main/research/brace/BRACE-V76-EXTERNAL-CUSTODY-SCREEN.md">v76 evidence-screening protocol</a> · <a href="https://github.com/DavidWise01/convergence/actions/workflows/brace-v76.yml">v76 GitHub Actions</a></p>
+<p><strong>v76 hosted result:</strong> Node 22 and Node 24 completed SUCCESS; Node 22 recorded fifteen passing tests and no failures. The exact immutable source readback also passed. The live source-inventory audit returned <code>NO_EXTERNAL_CUSTODIAN_EVIDENCE_ADMISSION_REFUSED</code>, with <code>externalWitnessAdmitted=false</code> and <code>externalFinality=HOLD</code>. File SHA-256: <code>7fd693d38b1218d3d1658ebc5f21433fa568a5a36f386eba39a4b79091bd7bd8</code>. Cryptographic fixture validity does not independently authenticate witness identity or outside retention.</p>
 <h2>Qualification links</h2>
 <table><thead><tr><th>Stage</th><th>Expected tests per runtime</th><th>GitHub Actions</th></tr></thead><tbody>
 <tr><td>v41</td><td>679</td><td><a href="https://github.com/DavidWise01/convergence/actions/runs/49009567431">Verified PASS</a></td></tr>
