@@ -20,6 +20,15 @@ A successful static import scan **does not** prove dynamic module resolution, Py
 - GitHub Pages is published only after the actual Pages deployment completes.
 - External finality is HOLD.
 
+## Actual hosted results — December 13, 2026
+The repaired v60 workflow run 49119243838, v61 run 49119248913, v52 run 49119267993, and v54 run 49119271515 all completed with GitHub Actions conclusion SUCCESS.
+
+The v70 static import closure workflow run 49119323638 completed SUCCESS on both Python 3.12 and 3.13, and its immutable-source readback job completed SUCCESS.
+
+The source changes to v52 and v54 caused the older v63 exact-path manifest to reject their newly added, valid dependency triggers. Runs 49119268009 and 49119271495 therefore FAILED, even though their 12 regression fixtures individually passed. The v63 source manifest has now been updated in commit bd8588a2e95aaea4a8a11f6d90fefc02ba9f36cc; its replacement qualification result must be checked separately. Failed historical runs remain failed, not retrospectively cleared.
+
+**Software static import closure: PASS for this v70 job.** Independent custody and physical recovery: UNVERIFIED. External finality: HOLD.
+
 ## Next
 BRACE v71 should reconcile the entire BRACE workflow inventory after v70 closure repairs and compare the four corrected workflow revisions with their actual Actions job outcomes. Review broader non-BRACE workflows separately.
 
