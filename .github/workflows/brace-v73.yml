@@ -1,0 +1,104 @@
+name: BRACE v73 dual CI job V8 module observation and receipt reconciliation
+on:
+  push:
+    paths:
+      - 'research/brace/brace_v8_modules_v73.py'
+      - 'research/brace/test_brace_v8_modules_v73.py'
+      - 'research/brace/BRACE-V73-V8-MODULE-RECONCILIATION.md'
+      - '.github/workflows/brace-v73.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  observed-execution:
+    name: BRACE v73 observed execution role ${{ matrix.role }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        role: [a, b]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Fifteen adversarial receipt and cross-job tests
+        run: python -m unittest discover -s research/brace -p test_brace_v8_modules_v73.py -v
+      - name: Execute four actual Node tests with V8 runtime coverage
+        env:
+          COMMIT: ${{ github.sha }}
+          RUN_ID: ${{ github.run_id }}
+          ATTEMPT: ${{ github.run_attempt }}
+          ROLE: ${{ matrix.role }}
+        run: |
+          python research/brace/brace_v8_modules_v73.py capture \
+            --root . --commit "$COMMIT" --run-id "$RUN_ID" \
+            --attempt "$ATTEMPT" --role "$ROLE" \
+            --out "$RUNNER_TEMP/brace-v73-observation-$ROLE.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: brace-v73-observation-${{ matrix.role }}
+          path: ${{ runner.temp }}/brace-v73-observation-${{ matrix.role }}.json
+          if-no-files-found: error
+  compare:
+    name: BRACE v73 independent-job receipt comparison
+    runs-on: ubuntu-latest
+    needs: observed-execution
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - uses: actions/download-artifact@v4
+        with:
+          name: brace-v73-observation-a
+          path: ${{ runner.temp }}/observe-a
+      - uses: actions/download-artifact@v4
+        with:
+          name: brace-v73-observation-b
+          path: ${{ runner.temp }}/observe-b
+      - name: Fail-closed compare two runner receipts and original module bytes
+        run: |
+          python research/brace/brace_v8_modules_v73.py compare \
+            --root . \
+            --a "$RUNNER_TEMP/observe-a/brace-v73-observation-a.json" \
+            --b "$RUNNER_TEMP/observe-b/brace-v73-observation-b.json" \
+            --out "$RUNNER_TEMP/brace-v73-comparison.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: brace-v73-two-job-comparison
+          path: ${{ runner.temp }}/brace-v73-comparison.json
+          if-no-files-found: error
+      - name: Preserve trust boundary
+        run: |
+          echo 'two_github_jobs=OBSERVED'
+          echo 'independent_external_witness=UNVERIFIED'
+          echo 'physical_cold_recovery=UNVERIFIED'
+          echo 'external_finality=HOLD'
+  pinned-original:
+    name: BRACE v73 source and report exact HTTPS double-read
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Verify commit-pinned source and report
+        env:
+          COMMIT: ${{ github.sha }}
+        run: |
+          python - <<'PY'
+          import hashlib,os,urllib.request
+          for name in ('brace_v8_modules_v73.py','test_brace_v8_modules_v73.py','BRACE-V73-V8-MODULE-RECONCILIATION.md'):
+              path='research/brace/'+name
+              local=open(path,'rb').read()
+              url=f"https://raw.githubusercontent.com/DavidWise01/convergence/{os.environ['COMMIT']}/{path}"
+              a=urllib.request.urlopen(url,timeout=20).read(1048577)
+              b=urllib.request.urlopen(url,timeout=20).read(1048577)
+              assert len(a)<=1048576 and a==b==local
+              print(path,hashlib.sha256(local).hexdigest())
+          print('external_finality=HOLD')
+          PY
