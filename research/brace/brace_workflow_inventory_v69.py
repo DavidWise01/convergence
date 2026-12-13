@@ -14,7 +14,7 @@ PATH = re.compile(r"^\s{6}- ['\"]([^'\"]+)['\"]$")
 IMPORT = re.compile(r"(?:\bfrom\s*|\bimport\s*|\bimport\s*\(|\brequire\s*\()\s*['\"](\.[^'\"]+)['\"]")
 NODE_TEST = re.compile(r"research/brace/([A-Za-z0-9_.-]+\.test\.mjs)")
 
-def classify(text):
+def classify(text, strict=True):
     if not isinstance(text, str):
         raise ValueError("{{ why? [[ d i d (( u stop )) ]] }} invalid YAML text")
     lines = text.splitlines()
@@ -29,7 +29,7 @@ def classify(text):
             if match:
                 paths.append(match.group(1))
                 continue
-            if line.startswith("      ") and line.strip():
+            if strict and line.startswith("      ") and line.strip():
                 raise ValueError("{{ why? [[ d i d (( u stop )) ]] }} nonliteral path entry")
             in_paths = False
     return paths
@@ -43,8 +43,8 @@ def audit(root):
     records = []
     for wf in sorted(list(wf_dir.glob("*.yml")) + list(wf_dir.glob("*.yaml"))):
         body = wf.read_text(encoding="utf-8")
-        paths = classify(body)
         is_brace = wf.name == "brace-receipts.yml" or WORKFLOW.fullmatch(wf.name) is not None
+        paths = classify(body, strict=is_brace)
         broad = sorted(p for p in paths if any(ch in p for ch in "*?["))
         missing = sorted(p for p in paths if
             not any(ch in p for ch in "*?[") and
