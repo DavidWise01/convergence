@@ -168,6 +168,10 @@ ul{padding-left:22px}li{margin:8px 0}footer{border-top:1px solid var(--line);fon
 <tr><th>Independent off-host custody and cold recovery</th><td>UNVERIFIED</td></tr>
 <tr><th>External finality</th><td>HOLD</td></tr></tbody></table>
 <p><a href="https://github.com/DavidWise01/convergence/blob/main/research/brace/BRACE-V71-RUNTIME-RECONCILIATION.md">v71 diagnostic and audited evidence</a></p>
+<h2>v72 — Commit-pinned runtime execution receipts</h2>
+<p>BRACE v72 executes the four actual Node test processes from v52, v54, v60 and v61 and generates a deterministic JSON receipt with source SHA-256 hashes, exact GitHub commit and run identity, command names, process exit codes, durations, stdout/stderr hashes, and a canonical receipt checksum. A second CI step verifies the saved receipt and publishes the JSON as an Actions artifact. Fifteen adversarial integrity tests and separate commit-pinned GitHub HTTPS code readback are required. This is a CI runner observation, not independent attestation of loaded module bytes, physical custody or off-host cold recovery.</p>
+<table><tbody><tr><th>v71 predecessor CI and Pages</th><td>COMPLETED SUCCESS</td></tr><tr><th>v72 source and tests</th><td>COMMITTED</td></tr><tr><th>v72 actual test subprocesses and receipt</th><td>CI PENDING</td></tr><tr><th>Independent custodian signature</th><td>NOT PRESENT</td></tr><tr><th>Physical cold recovery</th><td>UNVERIFIED</td></tr><tr><th>External finality</th><td>HOLD</td></tr></tbody></table>
+<p><a href="https://github.com/DavidWise01/convergence/blob/main/research/brace/BRACE-V72-RUNTIME-EXECUTION-RECEIPT.md">v72 evidence protocol</a> · <a href="https://github.com/DavidWise01/convergence/actions/workflows/brace-v72.yml">v72 CI and receipt artifact</a></p>
 <h2>Qualification links</h2>
 <table><thead><tr><th>Stage</th><th>Expected tests per runtime</th><th>GitHub Actions</th></tr></thead><tbody>
 <tr><td>v41</td><td>679</td><td><a href="https://github.com/DavidWise01/convergence/actions/runs/49009567431">Verified PASS</a></td></tr>
