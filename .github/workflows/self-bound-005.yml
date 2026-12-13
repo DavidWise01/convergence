@@ -25,7 +25,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: ${{ matrix.node }}
-      - name: 26 geometric frame inverse and history provenance tests
+      - name: 27 geometric frame inverse and history provenance tests
         run: node --test research/brace/self_bounds_005.test.mjs
       - name: Preserve coordinate/reference trust boundary
         run: |
