@@ -2,7 +2,17 @@ name: BRACE v5 published signed-original qualification (original report pinned)
 on:
   push:
     paths:
-      - 'research/brace/**'
+      - 'research/brace/BRACE-V5-PUBLISHED-ORIGINAL.md'
+      - 'research/brace/brace-ledger.mjs'
+      - 'research/brace/brace-ledger.test.mjs'
+      - 'research/brace/brace-mirror-v2.mjs'
+      - 'research/brace/brace-mirror-v2.test.mjs'
+      - 'research/brace/brace-published-v5.mjs'
+      - 'research/brace/brace-published-v5.test.mjs'
+      - 'research/brace/brace-reconciliation-v4.mjs'
+      - 'research/brace/brace-reconciliation-v4.test.mjs'
+      - 'research/brace/brace-shadow-v3.mjs'
+      - 'research/brace/brace-shadow-v3.test.mjs'
       - '.github/workflows/brace-v5.yml'
   workflow_dispatch:
 permissions:
