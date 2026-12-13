@@ -10,6 +10,16 @@ on:
       - 'research/brace/brace-cross-origin-v23.mjs'
       - 'research/brace/brace-ledger.mjs'
       - 'research/brace/BRACE-V52-DUAL-EXTERNAL-HIGHWATER.md'
+      - 'research/brace/brace-sqlite-v15.mjs'
+      - 'research/brace/brace-service-enrollment-v24.mjs'
+      - 'research/brace/brace-operator-custody-v25.mjs'
+      - 'research/brace/brace-recovery-challenge-v26.mjs'
+      - 'research/brace/brace-retained-recovery-v27.mjs'
+      - 'research/brace/brace-reciprocal-escrow-v28.mjs'
+      - 'research/brace/brace-cold-start-v29.mjs'
+      - 'research/brace/brace-external-custody-v30.mjs'
+      - 'research/brace/brace-administrator-v31.mjs'
+      - 'research/brace/brace-offhost-highwater-v32.mjs'
       - '.github/workflows/brace-v52.yml'
   workflow_dispatch:
 permissions:
