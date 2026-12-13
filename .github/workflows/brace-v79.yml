@@ -1,0 +1,63 @@
+name: BRACE v79 signed cold recovery ceremony and local succession
+on:
+  push:
+    paths:
+      - 'research/brace/brace_ceremony_succession_v79.mjs'
+      - 'research/brace/brace_ceremony_succession_v79.test.mjs'
+      - 'research/brace/brace_ceremony_inventory_v79.mjs'
+      - 'research/brace/brace_v75_external_inventory.json'
+      - 'research/brace/BRACE-V79-CEREMONY-SUCCESSION.md'
+      - '.github/workflows/brace-v79.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  candidate-ceremony:
+    name: BRACE v79 Node ${{ matrix.node }} ceremony and succession gate
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: ['22','24']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Fifteen adversarial signed ceremony and replay tests
+        run: node --test research/brace/brace_ceremony_succession_v79.test.mjs
+      - name: Verify actual outside witness evidence still absent
+        run: node research/brace/brace_ceremony_inventory_v79.mjs research/brace/brace_v75_external_inventory.json
+      - name: No physical power recovery promotion
+        run: |
+          echo 'signed_ceremony=SOFTWARE_ONLY'
+          echo 'independent_power_loss=NOT_OBSERVED'
+          echo 'offhost_retention=UNVERIFIED'
+          echo 'external_finality=HOLD'
+  original-readback:
+    name: BRACE v79 immutable source and report HTTPS double-read
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Compare repository files to pinned HTTPS originals
+        env:
+          COMMIT: ${{ github.sha }}
+        run: |
+          python - <<'PY'
+          import hashlib,os,urllib.request
+          for p in (
+            'research/brace/brace_ceremony_succession_v79.mjs',
+            'research/brace/brace_ceremony_succession_v79.test.mjs',
+            'research/brace/brace_ceremony_inventory_v79.mjs',
+            'research/brace/BRACE-V79-CEREMONY-SUCCESSION.md'):
+              local=open(p,'rb').read()
+              url=f"https://raw.githubusercontent.com/DavidWise01/convergence/{os.environ['COMMIT']}/{p}"
+              a=urllib.request.urlopen(url,timeout=25).read(1048577)
+              b=urllib.request.urlopen(url,timeout=25).read(1048577)
+              assert len(a)<=1048576 and a==b==local
+              print(p,hashlib.sha256(a).hexdigest())
+          print('external_finality=HOLD')
+          PY
