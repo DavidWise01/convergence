@@ -118,6 +118,10 @@ ul{padding-left:22px}li{margin:8px 0}footer{border-top:1px solid var(--line);fon
 <tr><th>Independent custody / physical cold recovery</th><td>UNVERIFIED</td></tr>
 <tr><th>External finality</th><td>HOLD</td></tr></tbody></table>
 <p><a href="https://github.com/DavidWise01/convergence/blob/main/research/brace/BRACE-V63-HISTORICAL-TRIGGER-REPAIR.md">v63 repair ledger</a> · <a href="https://github.com/DavidWise01/convergence/actions/workflows/brace-v63.yml">v63 CI</a></p>
+<h2>v64 — Cumulative historical workflow trigger repair</h2>
+<p>Ten legacy BRACE Actions workflows (v39–v48) now replace broad <code>research/brace/**</code> push triggers with explicit historical tests, implementation modules, report files and workflow YAML. Their cumulative predecessor test coverage is preserved, as is manual dispatch. v64 adds a static scope auditor and ten adversarial tests. Trigger improvements do not cancel existing queued runs or establish historical CI PASS.</p>
+<table><tbody><tr><th>v39–v48 trigger repair</th><td>COMMITTED — TEN WORKFLOWS</td></tr><tr><th>v64 scope auditor/tests</th><td>COMMITTED · CI PENDING</td></tr><tr><th>Earlier v2–v38 workflows</th><td>REVIEW REQUIRED</td></tr><tr><th>Independent custody / physical recovery</th><td>UNVERIFIED</td></tr><tr><th>External finality</th><td>HOLD</td></tr></tbody></table>
+<p><a href="https://github.com/DavidWise01/convergence/blob/main/research/brace/BRACE-V64-CUMULATIVE-TRIGGER-REPAIR.md">v64 audit and repair report</a> · <a href="https://github.com/DavidWise01/convergence/actions/workflows/brace-v64.yml">v64 CI qualification</a></p>
 <h2>Qualification links</h2>
 <table><thead><tr><th>Stage</th><th>Expected tests per runtime</th><th>GitHub Actions</th></tr></thead><tbody>
 <tr><td>v41</td><td>679</td><td><a href="https://github.com/DavidWise01/convergence/actions/runs/49009567431">Verified PASS</a></td></tr>
