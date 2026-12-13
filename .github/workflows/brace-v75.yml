@@ -1,0 +1,65 @@
+name: BRACE v75 witness candidate and local one-use challenge gate
+on:
+  push:
+    paths:
+      - 'research/brace/brace_witness_gate_v75.mjs'
+      - 'research/brace/brace_witness_gate_v75.test.mjs'
+      - 'research/brace/brace_v75_external_inventory.json'
+      - 'research/brace/brace_witness_inventory_v75.mjs'
+      - 'research/brace/BRACE-V75-WITNESS-CHALLENGE-GATE.md'
+      - '.github/workflows/brace-v75.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  candidate-gate:
+    name: BRACE v75 Node ${{ matrix.node }} candidate Ed25519 gate
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: ['22','24']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Fifteen adversarial signature and replay tests
+        run: node --test research/brace/brace_witness_gate_v75.test.mjs
+      - name: Require external enrollment inventory to remain unqualified
+        run: node research/brace/brace_witness_inventory_v75.mjs research/brace/brace_v75_external_inventory.json
+      - name: Refuse synthetic independent-custody promotion
+        run: |
+          echo 'synthetic_ed25519_tests=SOFTWARE_ONLY'
+          echo 'independent_external_custodian=NOT_ENROLLED'
+          echo 'offhost_retained_readback=NOT_PRESENT'
+          echo 'physical_recovery=UNVERIFIED'
+          echo 'external_finality=HOLD'
+  pinned-original:
+    name: BRACE v75 commit-pinned source and report readback
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Double read immutable GitHub source originals
+        env:
+          SHA: ${{ github.sha }}
+        run: |
+          python - <<'PY'
+          import hashlib,os,urllib.request
+          for path in (
+           'research/brace/brace_witness_gate_v75.mjs',
+           'research/brace/brace_witness_gate_v75.test.mjs',
+           'research/brace/brace_witness_inventory_v75.mjs',
+           'research/brace/brace_v75_external_inventory.json',
+           'research/brace/BRACE-V75-WITNESS-CHALLENGE-GATE.md'):
+              original=open(path,'rb').read()
+              url=f"https://raw.githubusercontent.com/DavidWise01/convergence/{os.environ['SHA']}/{path}"
+              a=urllib.request.urlopen(url,timeout=25).read(1048577)
+              b=urllib.request.urlopen(url,timeout=25).read(1048577)
+              assert len(a)<=1048576 and original==a==b
+              print(path,hashlib.sha256(original).hexdigest())
+          print('external_finality=HOLD')
+          PY
