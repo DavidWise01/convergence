@@ -1,0 +1,20 @@
+name: SELF-BOUND-047 process-termination recovery qualification
+on:
+  push:
+    paths:
+      - 'research/brace/self_bound_047.py'
+      - 'research/brace/SELF-BOUND-047.md'
+      - '.github/workflows/self-bound-047.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  qualify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run process-exit recovery and retained history tests
+        run: python -W error::ResourceWarning -m unittest research/brace/self_bound_047.py -v
