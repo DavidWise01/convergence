@@ -1,0 +1,21 @@
+name: SELF-BOUND-064 Mandelbrot anchor qualification
+on:
+  push:
+    paths:
+      - 'research/brace/self_bound_064.py'
+      - 'research/brace/SELF-BOUND-064.md'
+      - '.github/workflows/self-bound-064.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  qualification:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'cryptography>=43,<50'
+      - name: Mandelbrot recursive anchor tests
+        run: python -W error::ResourceWarning -m unittest research/brace/self_bound_064.py -v
