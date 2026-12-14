@@ -1,0 +1,79 @@
+{
+  "schema": "root0.convergence.source-audit.v1",
+  "date": "2026-12-14",
+  "predecessor": "47028bd7fe88e91c6ca3b891028b1420212e23fa",
+  "inventory": 2128,
+  "bounds": {
+    "2": 24,
+    "3": 15,
+    "5": 10
+  },
+  "results": [
+    {
+      "primes": [
+        2,
+        3
+      ],
+      "count": 360,
+      "above1": 20,
+      "above11": 8,
+      "above12": 2,
+      "best": {
+        "m": 22,
+        "n": 5,
+        "c": 4194547,
+        "radical": 73374,
+        "quality": 1.36114019755646,
+        "factors": {
+          "7": 4,
+          "1747": 1
+        }
+      }
+    },
+    {
+      "primes": [
+        2,
+        5
+      ],
+      "count": 240,
+      "above1": 15,
+      "above11": 7,
+      "above12": 4,
+      "best": {
+        "m": 11,
+        "n": 4,
+        "c": 2673,
+        "radical": 330,
+        "quality": 1.3607226485800983,
+        "factors": {
+          "3": 5,
+          "11": 1
+        }
+      }
+    },
+    {
+      "primes": [
+        3,
+        5
+      ],
+      "count": 150,
+      "above1": 12,
+      "above11": 5,
+      "above12": 3,
+      "best": {
+        "m": 1,
+        "n": 3,
+        "c": 128,
+        "radical": 30,
+        "quality": 1.4265653296335432,
+        "factors": {
+          "2": 7
+        }
+      }
+    }
+  ],
+  "total": 750,
+  "newCases": 390,
+  "method": "Executed local Python trial division and SymPy factorint reconstruction, pairwise gcd assertions and exact integer thresholds. Logarithms for ranking.",
+  "limits": "Finite bounded arithmetic experiment; symbolic tensor analogy only. No new historical source inspection, repository enumeration, theorem equivalence or training overlap."
+}
