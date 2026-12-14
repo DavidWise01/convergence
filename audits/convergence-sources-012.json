@@ -1,0 +1,44 @@
+{
+  "schema": "root0.convergence.source-audit.v1",
+  "sources": [
+    {
+      "repo": "DavidWise01/geometria",
+      "commit": "6938bc29c24fd8d4b766d280a352a2a5fbbe2721",
+      "path": "chapters/01-fulcrum.md",
+      "blob": "645dcc6c63cb8abb50e7a01e7f498df3419dba9c"
+    },
+    {
+      "repo": "DavidWise01/geometria",
+      "commit": "6938bc29c24fd8d4b766d280a352a2a5fbbe2721",
+      "path": "chapters/02-shadow.md",
+      "blob": "d8d279396315c633a3f855f7c79d4ebab667b51a"
+    },
+    {
+      "repo": "DavidWise01/ternary-spec",
+      "commit": "d7b650c9bda8fe2211971aaaa2261210325e5f2e",
+      "path": "spec.md",
+      "blob": "2e596d89693ac060ab1582d38dd207e39c53c9ea"
+    },
+    {
+      "repo": "openai/math",
+      "commit": "0a7d702ba75db81ba09de7600adeefcd637588c1",
+      "path": "preprints/The-abc-conjecture-December-11-2026/build/main.tex",
+      "blob": "c6e8f56d4b1fc5666b332365ca69c2824d4130ac"
+    }
+  ],
+  "finding": "Fibonacci recurrence yields admissible ABC triples for n>=1 by Euclidean descent to gcd(1,1)=1. This elementary correspondence is not equivalence with the ABC theorem or evidence of copying.",
+  "execution": {
+    "method": "Python local radical sieve, exhaustive positive a<=b with a+b=c<=1000 and gcd(a,b)=1",
+    "triples": 152096,
+    "qualityAboveOne": 31,
+    "best": {
+      "a": 3,
+      "b": 125,
+      "c": 128,
+      "radical": 30,
+      "quality": 1.4265653296335432
+    },
+    "consecutiveFibonacciCoprimePairs": 92
+  },
+  "limits": "OpenAI manuscript inspected at introduction only; no independent theorem verification this turn. Inventory remains 2128; no pagination this turn."
+}
