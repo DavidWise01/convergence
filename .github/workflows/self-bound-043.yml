@@ -1,0 +1,20 @@
+name: SELF-BOUND-043 cross-domain HTTP qualification
+on:
+  push:
+    paths:
+      - 'research/brace/self_bound_043.py'
+      - 'research/brace/SELF-BOUND-043.md'
+      - '.github/workflows/self-bound-043.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  qualify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Qualify pinned HTTP evidence acquisition
+        run: python -W error::ResourceWarning -m unittest research/brace/self_bound_043.py -v
