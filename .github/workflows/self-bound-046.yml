@@ -1,0 +1,23 @@
+name: SELF-BOUND-046 custody bridge qualification
+on:
+  push:
+    paths:
+      - 'research/brace/self_bound_045.py'
+      - 'research/brace/self_bound_046.py'
+      - 'research/brace/SELF-BOUND-046.md'
+      - '.github/workflows/self-bound-046.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  qualify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Ed25519 dependency
+        run: python -m pip install 'cryptography>=43,<50'
+      - name: Qualify twenty SQLite custody bridge tests
+        run: cd research/brace && python -W error::ResourceWarning -m unittest self_bound_046.py -v
