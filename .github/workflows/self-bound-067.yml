@@ -1,0 +1,17 @@
+name: SELF-BOUND-067 Hilbert bifurcation qualification
+on:
+  push:
+    paths:
+      - 'research/brace/self_bound_067.py'
+      - '.github/workflows/self-bound-067.yml'
+  workflow_dispatch:
+jobs:
+  qualify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'cryptography>=43,<50'
+      - run: python -W error::ResourceWarning -m unittest research/brace/self_bound_067.py -v
