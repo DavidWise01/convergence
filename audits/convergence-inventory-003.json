@@ -1,0 +1,759 @@
+{
+  "schema": "root0.convergence.inventory.v1",
+  "date": "2026-12-13",
+  "predecessor": "ef47bdb85403d1f480cb69f552fe007ea268be41",
+  "coverage": [
+    {
+      "range": "2026-01-01..2026-03-31",
+      "page": 1,
+      "count": 3
+    },
+    {
+      "range": "2026-04-01..2026-04-30",
+      "page": 1,
+      "count": 9
+    },
+    {
+      "range": "2026-05-01..2026-05-31",
+      "page": 1,
+      "count": 100
+    },
+    {
+      "range": "2026-06-01..2026-06-30",
+      "page": 1,
+      "count": 100
+    },
+    {
+      "range": "2026-07-01..2026-07-31",
+      "page": 1,
+      "count": 100
+    },
+    {
+      "range": "2026-08-01..2026-08-31",
+      "page": 1,
+      "count": 22
+    },
+    {
+      "range": "2026-09-01..2026-09-30",
+      "page": 1,
+      "count": 60
+    }
+  ],
+  "scope": "First page of each date partition; metadata only, not source or chronology qualification",
+  "rows": [
+    {
+      "id": "1215589392",
+      "name": "pocket-universe",
+      "url": "https://github.com/DavidWise01/pocket-universe",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-04-01..2026-04-30"
+    },
+    {
+      "id": "1218505140",
+      "name": "FractalKernel",
+      "url": "https://github.com/DavidWise01/FractalKernel",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-04-01..2026-04-30"
+    },
+    {
+      "id": "1225099479",
+      "name": "lineage",
+      "url": "https://github.com/DavidWise01/lineage",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-04-01..2026-04-30"
+    },
+    {
+      "id": "1251816328",
+      "name": "swarm-os",
+      "url": "https://github.com/DavidWise01/swarm-os",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1253823161",
+      "name": "lumen",
+      "url": "https://github.com/DavidWise01/lumen",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1233148609",
+      "name": "honey-badger",
+      "url": "https://github.com/DavidWise01/honey-badger",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1251912234",
+      "name": "grok-lineage",
+      "url": "https://github.com/DavidWise01/grok-lineage",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1251925384",
+      "name": "root0-registry",
+      "url": "https://github.com/DavidWise01/root0-registry",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1253997610",
+      "name": "physis",
+      "url": "https://github.com/DavidWise01/physis",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1251870020",
+      "name": "eve-tooling",
+      "url": "https://github.com/DavidWise01/eve-tooling",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1254796160",
+      "name": "pop-kit",
+      "url": "https://github.com/DavidWise01/pop-kit",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1251855370",
+      "name": "morpheus",
+      "url": "https://github.com/DavidWise01/morpheus",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1237207912",
+      "name": "merkle-bloom",
+      "url": "https://github.com/DavidWise01/merkle-bloom",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1251893439",
+      "name": "root0-tools",
+      "url": "https://github.com/DavidWise01/root0-tools",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1251886386",
+      "name": "hardware-lab",
+      "url": "https://github.com/DavidWise01/hardware-lab",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1251869495",
+      "name": "root0-essays",
+      "url": "https://github.com/DavidWise01/root0-essays",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1253944283",
+      "name": "triados",
+      "url": "https://github.com/DavidWise01/triados",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1251912272",
+      "name": "prompt-library",
+      "url": "https://github.com/DavidWise01/prompt-library",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1254796188",
+      "name": "kernels",
+      "url": "https://github.com/DavidWise01/kernels",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1251901519",
+      "name": "root0-software",
+      "url": "https://github.com/DavidWise01/root0-software",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1253732590",
+      "name": "solar-jetman",
+      "url": "https://github.com/DavidWise01/solar-jetman",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1251799213",
+      "name": "closure-loop-methodology",
+      "url": "https://github.com/DavidWise01/closure-loop-methodology",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1251928260",
+      "name": "ternary-spec",
+      "url": "https://github.com/DavidWise01/ternary-spec",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1254528568",
+      "name": "nomos",
+      "url": "https://github.com/DavidWise01/nomos",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1254687894",
+      "name": "lineage-proven",
+      "url": "https://github.com/DavidWise01/lineage-proven",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1249664680",
+      "name": "claude-design-akasha",
+      "url": "https://github.com/DavidWise01/claude-design-akasha",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1238205962",
+      "name": "mimzy-core",
+      "url": "https://github.com/DavidWise01/mimzy-core",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1254820465",
+      "name": "t133",
+      "url": "https://github.com/DavidWise01/t133",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1254611400",
+      "name": "language-of-the-machine",
+      "url": "https://github.com/DavidWise01/language-of-the-machine",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1252635346",
+      "name": "tripod-waveform",
+      "url": "https://github.com/DavidWise01/tripod-waveform",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1253718608",
+      "name": "charlottes-web",
+      "url": "https://github.com/DavidWise01/charlottes-web",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1252657023",
+      "name": "tripod-quantum-dots",
+      "url": "https://github.com/DavidWise01/tripod-quantum-dots",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1240343247",
+      "name": "infinite-jest",
+      "url": "https://github.com/DavidWise01/infinite-jest",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1251906680",
+      "name": "ai-ip-audit",
+      "url": "https://github.com/DavidWise01/ai-ip-audit",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1254503818",
+      "name": "alpha40-box",
+      "url": "https://github.com/DavidWise01/alpha40-box",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1254658247",
+      "name": "the-arch",
+      "url": "https://github.com/DavidWise01/the-arch",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1254732263",
+      "name": "oasis",
+      "url": "https://github.com/DavidWise01/oasis",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1254820503",
+      "name": "fusion",
+      "url": "https://github.com/DavidWise01/fusion",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1251893418",
+      "name": "ai-external-audit-toolkit",
+      "url": "https://github.com/DavidWise01/ai-external-audit-toolkit",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1254046802",
+      "name": "cannon",
+      "url": "https://github.com/DavidWise01/cannon",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1255242309",
+      "name": "foundation",
+      "url": "https://github.com/DavidWise01/foundation",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1251854761",
+      "name": "tripod-whitepapers",
+      "url": "https://github.com/DavidWise01/tripod-whitepapers",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1251840589",
+      "name": "terra-prime-kernel",
+      "url": "https://github.com/DavidWise01/terra-prime-kernel",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1239318752",
+      "name": "fission-compression-core",
+      "url": "https://github.com/DavidWise01/fission-compression-core",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1254768111",
+      "name": "persistence-protocol",
+      "url": "https://github.com/DavidWise01/persistence-protocol",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1254756071",
+      "name": "eve-constitution",
+      "url": "https://github.com/DavidWise01/eve-constitution",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1251792435",
+      "name": "toph-sovereign",
+      "url": "https://github.com/DavidWise01/toph-sovereign",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1254796135",
+      "name": "stoicheion-api",
+      "url": "https://github.com/DavidWise01/stoicheion-api",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1254667438",
+      "name": "terminus-doctrine",
+      "url": "https://github.com/DavidWise01/terminus-doctrine",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1254796249",
+      "name": "resonance",
+      "url": "https://github.com/DavidWise01/resonance",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1254820521",
+      "name": "toph-kernel",
+      "url": "https://github.com/DavidWise01/toph-kernel",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1330246060",
+      "name": "the-center-stone",
+      "url": "https://github.com/DavidWise01/the-center-stone",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-08-01..2026-08-31"
+    },
+    {
+      "id": "1320679442",
+      "name": "slaughterhouse5-agent",
+      "url": "https://github.com/DavidWise01/slaughterhouse5-agent",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-08-01..2026-08-31"
+    },
+    {
+      "id": "1320679209",
+      "name": "slaughterhouse5-i4",
+      "url": "https://github.com/DavidWise01/slaughterhouse5-i4",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-08-01..2026-08-31"
+    },
+    {
+      "id": "1320679890",
+      "name": "slaughterhouse5-f3",
+      "url": "https://github.com/DavidWise01/slaughterhouse5-f3",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-08-01..2026-08-31"
+    },
+    {
+      "id": "1320679566",
+      "name": "slaughterhouse5-subagent",
+      "url": "https://github.com/DavidWise01/slaughterhouse5-subagent",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-08-01..2026-08-31"
+    },
+    {
+      "id": "1320679775",
+      "name": "slaughterhouse5-f2",
+      "url": "https://github.com/DavidWise01/slaughterhouse5-f2",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-08-01..2026-08-31"
+    },
+    {
+      "id": "1330269269",
+      "name": "the-hallway",
+      "url": "https://github.com/DavidWise01/the-hallway",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-08-01..2026-08-31"
+    },
+    {
+      "id": "1335461197",
+      "name": "I13-H1.1",
+      "url": "https://github.com/DavidWise01/I13-H1.1",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-08-01..2026-08-31"
+    },
+    {
+      "id": "1337400222",
+      "name": "BridgeBurner-I13",
+      "url": "https://github.com/DavidWise01/BridgeBurner-I13",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-08-01..2026-08-31"
+    },
+    {
+      "id": "1330343256",
+      "name": "first-program",
+      "url": "https://github.com/DavidWise01/first-program",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-08-01..2026-08-31"
+    },
+    {
+      "id": "1320680013",
+      "name": "slaughterhouse5-f4",
+      "url": "https://github.com/DavidWise01/slaughterhouse5-f4",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-08-01..2026-08-31"
+    },
+    {
+      "id": "1363442315",
+      "name": "the-gini-tiny",
+      "url": "https://github.com/DavidWise01/the-gini-tiny",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    },
+    {
+      "id": "1363442248",
+      "name": "the-coverage-n",
+      "url": "https://github.com/DavidWise01/the-coverage-n",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    },
+    {
+      "id": "1363441766",
+      "name": "the-nibble-guard",
+      "url": "https://github.com/DavidWise01/the-nibble-guard",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    },
+    {
+      "id": "1386289586",
+      "name": "v107-uxinf-w1-final",
+      "url": "https://github.com/DavidWise01/v107-uxinf-w1-final",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    },
+    {
+      "id": "1363441675",
+      "name": "the-mod-eleven",
+      "url": "https://github.com/DavidWise01/the-mod-eleven",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    },
+    {
+      "id": "1363442227",
+      "name": "the-log-ratio",
+      "url": "https://github.com/DavidWise01/the-log-ratio",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    },
+    {
+      "id": "1386288949",
+      "name": "four-into-the-zero",
+      "url": "https://github.com/DavidWise01/four-into-the-zero",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    },
+    {
+      "id": "1363442194",
+      "name": "the-wilson-low",
+      "url": "https://github.com/DavidWise01/the-wilson-low",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    },
+    {
+      "id": "1363442059",
+      "name": "the-iqr-span",
+      "url": "https://github.com/DavidWise01/the-iqr-span",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    },
+    {
+      "id": "1363431683",
+      "name": "the-whetstone-seat",
+      "url": "https://github.com/DavidWise01/the-whetstone-seat",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    },
+    {
+      "id": "1381759675",
+      "name": "super-sapphon",
+      "url": "https://github.com/DavidWise01/super-sapphon",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    },
+    {
+      "id": "1363442219",
+      "name": "the-half-life-step",
+      "url": "https://github.com/DavidWise01/the-half-life-step",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    },
+    {
+      "id": "1363441822",
+      "name": "the-excluded-middle",
+      "url": "https://github.com/DavidWise01/the-excluded-middle",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    },
+    {
+      "id": "1386288378",
+      "name": "add-more-pin-nested",
+      "url": "https://github.com/DavidWise01/add-more-pin-nested",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    },
+    {
+      "id": "1363441783",
+      "name": "the-pre-post",
+      "url": "https://github.com/DavidWise01/the-pre-post",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    },
+    {
+      "id": "1363442070",
+      "name": "the-z-live",
+      "url": "https://github.com/DavidWise01/the-z-live",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    },
+    {
+      "id": "1386700618",
+      "name": "v128-full-family-ice",
+      "url": "https://github.com/DavidWise01/v128-full-family-ice",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    },
+    {
+      "id": "1363441932",
+      "name": "the-contrapositive",
+      "url": "https://github.com/DavidWise01/the-contrapositive",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    },
+    {
+      "id": "1363442198",
+      "name": "the-dice-set",
+      "url": "https://github.com/DavidWise01/the-dice-set",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    },
+    {
+      "id": "1363441949",
+      "name": "the-invariant-sum",
+      "url": "https://github.com/DavidWise01/the-invariant-sum",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    },
+    {
+      "id": "1363442111",
+      "name": "the-jaccard-set",
+      "url": "https://github.com/DavidWise01/the-jaccard-set",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    },
+    {
+      "id": "1398841523",
+      "name": "qd-prim-life-ledger",
+      "url": "https://github.com/DavidWise01/qd-prim-life-ledger",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    },
+    {
+      "id": "1363425901",
+      "name": "the-kotelnikov",
+      "url": "https://github.com/DavidWise01/the-kotelnikov",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    },
+    {
+      "id": "1363442236",
+      "name": "the-moving-mean",
+      "url": "https://github.com/DavidWise01/the-moving-mean",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    },
+    {
+      "id": "1363442100",
+      "name": "the-cosine-two",
+      "url": "https://github.com/DavidWise01/the-cosine-two",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    },
+    {
+      "id": "1363441978",
+      "name": "the-checksum-xor16",
+      "url": "https://github.com/DavidWise01/the-checksum-xor16",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    },
+    {
+      "id": "1386290026",
+      "name": "isomorphic-tut-cipher-3",
+      "url": "https://github.com/DavidWise01/isomorphic-tut-cipher-3",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    },
+    {
+      "id": "1363441991",
+      "name": "the-mae",
+      "url": "https://github.com/DavidWise01/the-mae",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    },
+    {
+      "id": "1363442320",
+      "name": "the-l1-l2",
+      "url": "https://github.com/DavidWise01/the-l1-l2",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    },
+    {
+      "id": "1363441696",
+      "name": "the-two-of-three",
+      "url": "https://github.com/DavidWise01/the-two-of-three",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    },
+    {
+      "id": "1374735453",
+      "name": "prairie-birch-civic-topaz",
+      "url": "https://github.com/DavidWise01/prairie-birch-civic-topaz",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    },
+    {
+      "id": "1363441789",
+      "name": "the-round-trip",
+      "url": "https://github.com/DavidWise01/the-round-trip",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    },
+    {
+      "id": "1387408433",
+      "name": "v126-his-brother-kcin",
+      "url": "https://github.com/DavidWise01/v126-his-brother-kcin",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    },
+    {
+      "id": "1363441801",
+      "name": "the-self-inverse",
+      "url": "https://github.com/DavidWise01/the-self-inverse",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    },
+    {
+      "id": "1363425917",
+      "name": "the-balanced-trit",
+      "url": "https://github.com/DavidWise01/the-balanced-trit",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    },
+    {
+      "id": "1363441939",
+      "name": "the-de-morgan-hold",
+      "url": "https://github.com/DavidWise01/the-de-morgan-hold",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    },
+    {
+      "id": "1395956341",
+      "name": "sapph-i-on",
+      "url": "https://github.com/DavidWise01/sapph-i-on",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    },
+    {
+      "id": "1363441775",
+      "name": "the-fencepost",
+      "url": "https://github.com/DavidWise01/the-fencepost",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    },
+    {
+      "id": "1363441656",
+      "name": "the-odd-parity",
+      "url": "https://github.com/DavidWise01/the-odd-parity",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    },
+    {
+      "id": "1363441995",
+      "name": "the-median-three",
+      "url": "https://github.com/DavidWise01/the-median-three",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-09-01..2026-09-30"
+    }
+  ]
+}
