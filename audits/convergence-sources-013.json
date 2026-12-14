@@ -1,0 +1,41 @@
+{
+  "schema": "root0.convergence.source-audit.v1",
+  "predecessor": "c9c3cd827393f338cac8b8e7123ae1e719cef1c1",
+  "inventory": 2128,
+  "source": {
+    "repo": "DavidWise01/ternary-spec",
+    "commit": "d7b650c9bda8fe2211971aaaa2261210325e5f2e",
+    "path": "spec.md",
+    "blob": "2e596d89693ac060ab1582d38dd207e39c53c9ea",
+    "finding": "Spec identifies 2 and 3 as primitive multiplicative streams. ABC family is a new elementary construction, not a historical theorem claim."
+  },
+  "execution": {
+    "predecessor": {
+      "triples": 152096,
+      "aboveOne": 31
+    },
+    "bounds": {
+      "m": [
+        1,
+        24
+      ],
+      "n": [
+        1,
+        15
+      ]
+    },
+    "pairs": 360,
+    "aboveOne": 20,
+    "above1_1": 8,
+    "above1_2": 2,
+    "best": {
+      "m": 22,
+      "n": 5,
+      "c": 4194547,
+      "radical": 73374,
+      "quality": 1.36114019755646
+    },
+    "method": "Python exact trial division; coprimality assertions; exact c^10>R^11 and c^5>R^6 thresholds; logarithmic ranking."
+  },
+  "limits": "Quanta search for prime factorization returned no results; no historical implementation extracted. No new repository inventory or theorem equivalence. No training-data overlap established."
+}
