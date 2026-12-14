@@ -1,0 +1,124 @@
+{
+  "schema": "root0.convergence.source-audit.v1",
+  "date": "2026-12-14",
+  "predecessor": "56dd794eddcdd8957da26d21bacc0ce07bfde284",
+  "inventory": 2128,
+  "bounds": {
+    "2": 24,
+    "3": 15,
+    "5": 10,
+    "7": 8
+  },
+  "results": [
+    {
+      "primes": [
+        2,
+        3
+      ],
+      "count": 360,
+      "above1": 20,
+      "above11": 8,
+      "above12": 2,
+      "best": {
+        "m": 22,
+        "n": 5,
+        "c": 4194547,
+        "radical": 73374,
+        "quality": 1.36114019755646
+      }
+    },
+    {
+      "primes": [
+        2,
+        5
+      ],
+      "count": 240,
+      "above1": 15,
+      "above11": 7,
+      "above12": 4,
+      "best": {
+        "m": 11,
+        "n": 4,
+        "c": 2673,
+        "radical": 330,
+        "quality": 1.3607226485800983
+      }
+    },
+    {
+      "primes": [
+        2,
+        7
+      ],
+      "count": 192,
+      "above1": 8,
+      "above11": 4,
+      "above12": 0,
+      "best": {
+        "m": 5,
+        "n": 2,
+        "c": 81,
+        "radical": 42,
+        "quality": 1.1757189916348774
+      }
+    },
+    {
+      "primes": [
+        3,
+        5
+      ],
+      "count": 150,
+      "above1": 12,
+      "above11": 5,
+      "above12": 3,
+      "best": {
+        "m": 1,
+        "n": 3,
+        "c": 128,
+        "radical": 30,
+        "quality": 1.4265653296335432
+      }
+    },
+    {
+      "primes": [
+        3,
+        7
+      ],
+      "count": 120,
+      "above1": 8,
+      "above11": 3,
+      "above12": 1,
+      "best": {
+        "m": 10,
+        "n": 3,
+        "c": 59392,
+        "radical": 1218,
+        "quality": 1.5470750556320518,
+        "factors": {
+          "2": 11,
+          "29": 1
+        }
+      }
+    },
+    {
+      "primes": [
+        5,
+        7
+      ],
+      "count": 80,
+      "above1": 4,
+      "above11": 1,
+      "above12": 0,
+      "best": {
+        "m": 6,
+        "n": 7,
+        "c": 839168,
+        "radical": 114730,
+        "quality": 1.1707958674155032
+      }
+    }
+  ],
+  "total": 1142,
+  "newCases": 392,
+  "method": "Executed local Python extension of convergence_014.py with 7 exponent ceiling 8; trial division and SymPy factorint reconstruction; pairwise gcd assertions and exact integer thresholds. Logarithms for ranking.",
+  "limits": "Bounded experiment, no additional historical sources or repository enumeration. Tetrahedral representation symbolic. No universal ABC proof or training overlap."
+}
