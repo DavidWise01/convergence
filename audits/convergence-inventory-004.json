@@ -1,0 +1,56 @@
+{
+  "schema": "root0.convergence.inventory.v1",
+  "date": "2026-12-13",
+  "predecessor": "5b45b54327d7a957653961437377588e350327cf",
+  "coverage": [
+    {
+      "range": "2026-05-01..2026-05-31",
+      "page": 2,
+      "count": 3
+    },
+    {
+      "range": "2026-06-01..2026-06-30",
+      "page": 2,
+      "count": 100
+    },
+    {
+      "range": "2026-06-01..2026-06-30",
+      "page": 3,
+      "count": 100
+    },
+    {
+      "range": "2026-07-01..2026-07-31",
+      "page": 2,
+      "count": 100
+    },
+    {
+      "range": "2026-07-01..2026-07-31",
+      "page": 3,
+      "count": 100
+    }
+  ],
+  "scope": "Date partition continuation; metadata only, not mathematical or creation-date qualification",
+  "rows": [
+    {
+      "id": "1251906644",
+      "name": "joint-bill-of-rights",
+      "url": "https://github.com/DavidWise01/joint-bill-of-rights",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1251868242",
+      "name": "root0-philosophy-books",
+      "url": "https://github.com/DavidWise01/root0-philosophy-books",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    },
+    {
+      "id": "1251886275",
+      "name": "unity-tensor",
+      "url": "https://github.com/DavidWise01/unity-tensor",
+      "status": "METADATA_ONLY",
+      "searchWindow": "2026-05-01..2026-05-31"
+    }
+  ]
+}
