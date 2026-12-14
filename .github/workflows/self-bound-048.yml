@@ -1,0 +1,22 @@
+name: SELF-BOUND-048 signed recovery qualification
+on:
+  push:
+    paths:
+      - 'research/brace/self_bound_048.py'
+      - 'research/brace/SELF-BOUND-048.md'
+      - '.github/workflows/self-bound-048.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  qualify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install cryptographic dependency
+        run: python -m pip install 'cryptography>=43,<50'
+      - name: Test independently supplied signed checkpoint versus recovered SQLite state
+        run: python -W error::ResourceWarning -m unittest research/brace/self_bound_048.py -v
