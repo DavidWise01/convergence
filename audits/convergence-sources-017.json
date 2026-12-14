@@ -1,0 +1,339 @@
+{
+  "schema": "root0.convergence.source-audit.v1",
+  "date": "2026-12-14",
+  "predecessor": "777882673a158a727f80240c2508d4394bd6d774",
+  "inventory": 2128,
+  "bounds": {
+    "2": 24,
+    "3": 15,
+    "5": 10,
+    "7": 8,
+    "11": 7,
+    "13": 6
+  },
+  "results": [
+    {
+      "primes": [
+        2,
+        3
+      ],
+      "count": 360,
+      "above1": 20,
+      "above11": 8,
+      "above12": 2,
+      "best": {
+        "m": 22,
+        "n": 5,
+        "c": 4194547,
+        "radical": 73374,
+        "quality": 1.36114019755646,
+        "factors": {
+          "7": 4,
+          "1747": 1
+        }
+      }
+    },
+    {
+      "primes": [
+        2,
+        5
+      ],
+      "count": 240,
+      "above1": 15,
+      "above11": 7,
+      "above12": 4,
+      "best": {
+        "m": 11,
+        "n": 4,
+        "c": 2673,
+        "radical": 330,
+        "quality": 1.3607226485800983,
+        "factors": {
+          "3": 5,
+          "11": 1
+        }
+      }
+    },
+    {
+      "primes": [
+        2,
+        7
+      ],
+      "count": 192,
+      "above1": 8,
+      "above11": 4,
+      "above12": 0,
+      "best": {
+        "m": 5,
+        "n": 2,
+        "c": 81,
+        "radical": 42,
+        "quality": 1.1757189916348774,
+        "factors": {
+          "3": 4
+        }
+      }
+    },
+    {
+      "primes": [
+        2,
+        11
+      ],
+      "count": 168,
+      "above1": 8,
+      "above11": 2,
+      "above12": 0,
+      "best": {
+        "m": 15,
+        "n": 5,
+        "c": 193819,
+        "radical": 42218,
+        "quality": 1.1430978334115347,
+        "factors": {
+          "19": 1,
+          "101": 2
+        }
+      }
+    },
+    {
+      "primes": [
+        2,
+        13
+      ],
+      "count": 144,
+      "above1": 5,
+      "above11": 1,
+      "above12": 1,
+      "best": {
+        "m": 3,
+        "n": 6,
+        "c": 4826817,
+        "radical": 143754,
+        "quality": 1.295880835367112,
+        "factors": {
+          "3": 3,
+          "19": 1,
+          "97": 2
+        }
+      }
+    },
+    {
+      "primes": [
+        3,
+        5
+      ],
+      "count": 150,
+      "above1": 12,
+      "above11": 5,
+      "above12": 3,
+      "best": {
+        "m": 1,
+        "n": 3,
+        "c": 128,
+        "radical": 30,
+        "quality": 1.4265653296335432,
+        "factors": {
+          "2": 7
+        }
+      }
+    },
+    {
+      "primes": [
+        3,
+        7
+      ],
+      "count": 120,
+      "above1": 8,
+      "above11": 3,
+      "above12": 1,
+      "best": {
+        "m": 10,
+        "n": 3,
+        "c": 59392,
+        "radical": 1218,
+        "quality": 1.5470750556320518,
+        "factors": {
+          "2": 11,
+          "29": 1
+        }
+      }
+    },
+    {
+      "primes": [
+        3,
+        11
+      ],
+      "count": 105,
+      "above1": 4,
+      "above11": 2,
+      "above12": 1,
+      "best": {
+        "m": 15,
+        "n": 2,
+        "c": 14349028,
+        "radical": 655842,
+        "quality": 1.2303712412574055,
+        "factors": {
+          "2": 2,
+          "19": 3,
+          "523": 1
+        }
+      }
+    },
+    {
+      "primes": [
+        3,
+        13
+      ],
+      "count": 90,
+      "above1": 2,
+      "above11": 1,
+      "above12": 1,
+      "best": {
+        "m": 5,
+        "n": 1,
+        "c": 256,
+        "radical": 78,
+        "quality": 1.2727904629543532,
+        "factors": {
+          "2": 8
+        }
+      }
+    },
+    {
+      "primes": [
+        5,
+        7
+      ],
+      "count": 80,
+      "above1": 4,
+      "above11": 1,
+      "above12": 0,
+      "best": {
+        "m": 6,
+        "n": 7,
+        "c": 839168,
+        "radical": 114730,
+        "quality": 1.1707958674155032,
+        "factors": {
+          "2": 9,
+          "11": 1,
+          "149": 1
+        }
+      }
+    },
+    {
+      "primes": [
+        5,
+        11
+      ],
+      "count": 70,
+      "above1": 3,
+      "above11": 1,
+      "above12": 1,
+      "best": {
+        "m": 5,
+        "n": 1,
+        "c": 3136,
+        "radical": 770,
+        "quality": 1.2112895508449888,
+        "factors": {
+          "2": 6,
+          "7": 2
+        }
+      }
+    },
+    {
+      "primes": [
+        5,
+        13
+      ],
+      "count": 60,
+      "above1": 1,
+      "above11": 1,
+      "above12": 0,
+      "best": {
+        "m": 1,
+        "n": 4,
+        "c": 28566,
+        "radical": 8970,
+        "quality": 1.127266229143732,
+        "factors": {
+          "2": 1,
+          "3": 3,
+          "23": 2
+        }
+      }
+    },
+    {
+      "primes": [
+        7,
+        11
+      ],
+      "count": 56,
+      "above1": 2,
+      "above11": 1,
+      "above12": 0,
+      "best": {
+        "m": 5,
+        "n": 2,
+        "c": 16928,
+        "radical": 3542,
+        "quality": 1.1914087116240732,
+        "factors": {
+          "2": 5,
+          "23": 2
+        }
+      }
+    },
+    {
+      "primes": [
+        7,
+        13
+      ],
+      "count": 48,
+      "above1": 1,
+      "above11": 1,
+      "above12": 0,
+      "best": {
+        "m": 3,
+        "n": 2,
+        "c": 512,
+        "radical": 182,
+        "quality": 1.198754152359422,
+        "factors": {
+          "2": 9
+        }
+      }
+    },
+    {
+      "primes": [
+        11,
+        13
+      ],
+      "count": 42,
+      "above1": 1,
+      "above11": 0,
+      "above12": 0,
+      "best": {
+        "m": 1,
+        "n": 5,
+        "c": 371304,
+        "radical": 163878,
+        "quality": 1.0681191994885255,
+        "factors": {
+          "2": 3,
+          "3": 5,
+          "191": 1
+        }
+      }
+    }
+  ],
+  "total": 1925,
+  "newCases": 384,
+  "above1": 94,
+  "above11": 38,
+  "above12": 14,
+  "method": "Executed local Python extension of convergence_016.py, trial division and SymPy factorint; gcd and reconstruction assertions passed. All ten prior local JSON summaries exactly reproduced. Exact integer threshold comparisons; logarithms for ranking.",
+  "limits": "Finite arithmetic only. No new repository source inspection or enumeration. No ABC proof or evidence of training overlap."
+}
