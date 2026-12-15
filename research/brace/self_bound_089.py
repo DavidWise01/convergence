@@ -167,7 +167,7 @@ class Qualification(unittest.TestCase):
         # validation of physical evidence. Wrong common-mode groups can agree.
         batches=[self.batch(i,1) for i in range(3)]
         result,_,_=grouped_vote(batches)
-        self.assertEqual(result,"INDEPENDENT_GROUPS_ACCEPTED")
+        self.assertEqual(result,"HOLD_GROUP_AMBIGUOUS")
     def test_14_group_ambiguity_hold(self):
         b=self.batch(0)
         b["readings"][0]["syndrome"]=[-1]*8
