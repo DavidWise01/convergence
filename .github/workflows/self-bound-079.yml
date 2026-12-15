@@ -1,0 +1,17 @@
+name: SELF-BOUND-079 Bell CHSH quantum correlation
+on:
+  push:
+    paths:
+      - 'research/brace/self_bound_079.py'
+      - 'research/brace/SELF-BOUND-079.md'
+      - '.github/workflows/self-bound-079.yml'
+  workflow_dispatch:
+jobs:
+  qualify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -W error::ResourceWarning -m unittest research/brace/self_bound_079.py -v
