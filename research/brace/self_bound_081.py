@@ -127,7 +127,7 @@ class Qualification(unittest.TestCase):
         with self.assertRaises(ValueError):dephase(bell(),.6)
     def test_26_reject_nan_strength(self):
         with self.assertRaises(ValueError):dephase(bell(),float("nan"))
-    def test_27_density_psd(self):self.assertGreaterEqual(float(min(np.linalg.eigvalsh(dephase(bell(),.27))),-1e-10)
+    def test_27_density_psd(self):self.assertGreaterEqual(float(np.min(np.linalg.eigvalsh(dephase(bell(),.27)))),-1e-10)
     def test_28_jhook_cycle(self):
         l=EvolutionLedger()
         for _ in range(5):l.advance()
