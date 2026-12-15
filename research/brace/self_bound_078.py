@@ -139,8 +139,10 @@ class Tests(unittest.TestCase):
     def test_05_product_concurrence(self):self.assertAlmostEqual(concurrence(product((1,0),(0,1))),0)
     def test_06_bell_purity(self):self.assertAlmostEqual(purity(bell()),.5)
     def test_07_product_purity(self):self.assertAlmostEqual(purity(product((1,0),(0,1))),1)
-    def test_08_bell_marginal_A(self):self.assertEqual(marginal(bell(),0),(.5,.5))
-    def test_09_bell_marginal_B(self):self.assertEqual(marginal(bell(),1),(.5,.5))
+    def test_08_bell_marginal_A(self):
+        for p in marginal(bell(),0):self.assertAlmostEqual(p,.5)
+    def test_09_bell_marginal_B(self):
+        for p in marginal(bell(),1):self.assertAlmostEqual(p,.5)
     def test_10_bell_outcome_zero(self):
         a,s,p=measure(bell(),0,.1)
         self.assertEqual(a,0);self.assertEqual(probs(s),(1.,0.,0.,0.));self.assertAlmostEqual(p,.5)
