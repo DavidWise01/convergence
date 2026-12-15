@@ -47,6 +47,10 @@ def grouped_vote(batches,margin=3,min_groups=3):
         raise ValueError("at least three odd independent groups required")
     if not isinstance(batches,(list,tuple)) or not batches:
         return "HOLD_MISSING_GROUPS",None,[]
+    # Detect common provenance before attempting any syndrome decoding.
+    ids=[b["group"] for b in batches]
+    if len(set(ids))!=len(ids):
+        return "HOLD_SHARED_GROUP",None,[]
     groups=[]
     seen=set()
     for batch in batches:
