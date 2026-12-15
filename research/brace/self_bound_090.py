@@ -60,6 +60,16 @@ class Registry:
         except (InvalidSignature,ValueError) as ex:raise ValueError("invalid signature") from ex
         return body
 
+def signed_vote(rows,margin):
+    """Majority/margin only; supported-syndrome validation occurs AFTER consensus."""
+    validate_rows(rows)
+    if type(margin) is not int or margin<1 or margin%2==0 or margin>len(rows):
+        raise ValueError("invalid majority margin")
+    tallies=[sum(r[i] for r in rows) for i in range(8)]
+    signs=tuple(1 if v>0 else -1 for v in tallies)
+    return ("VOTE_ACCEPTED" if min(abs(v) for v in tallies)>=margin
+            else "HOLD_AMBIGUOUS",signs,tallies)
+
 def batch_consensus(receipts,registry,source,session,expected_seq=0,expected_previous="0"*64,margin=3):
     if len(receipts)<3 or len(receipts)%2==0:
         return "HOLD_MISSING_WITNESSES",None,[]
@@ -72,10 +82,10 @@ def batch_consensus(receipts,registry,source,session,expected_seq=0,expected_pre
         return "HOLD_REPLAY_OR_STALE",None,bodies
     per=[]
     for b in bodies:
-        decision,signs,_=vote(b["rows"],margin)
+        decision,signs,_=signed_vote(b["rows"],margin)
         if decision!="VOTE_ACCEPTED":return "HOLD_AMBIGUOUS",None,bodies
         per.append(signs)
-    decision,signs,_=vote(per,margin)
+    decision,signs,_=signed_vote([list(x) for x in per],margin)
     if decision!="VOTE_ACCEPTED":return "HOLD_CONFLICT",None,bodies
     if signs not in CORRECTION:return "HOLD_UNKNOWN_SYNDROME",None,bodies
     return "AUTHENTICATED_CONSENSUS",signs,bodies
