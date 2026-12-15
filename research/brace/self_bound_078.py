@@ -161,7 +161,8 @@ class Tests(unittest.TestCase):
     def test_16_local_phase_preserves_concurrence(self):
         self.assertAlmostEqual(concurrence(local_phase(bell(),.8)),1)
     def test_17_local_phase_preserves_marginal(self):
-        self.assertAlmostEqual(marginal(local_phase(bell(),.8),0)[0],.5)\n        self.assertAlmostEqual(marginal(local_phase(bell(),.8),0)[1],.5)
+        self.assertAlmostEqual(marginal(local_phase(bell(),.8),0)[0],.5)
+        self.assertAlmostEqual(marginal(local_phase(bell(),.8),0)[1],.5)
     def test_18_bad_draw(self):
         with self.assertRaises(ValueError):measure(bell(),0,1.)
     def test_19_bad_subsystem(self):
