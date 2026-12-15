@@ -106,6 +106,7 @@ class RecoveryLedger:
         self.rho=density(self.psi)
         self.environment=None
         self.coupling=None
+        self.accumulated_phase=0.
         self.stage="MANDELBROT"
         self.receipts=[]
         self.tip="0"*64
@@ -125,15 +126,24 @@ class RecoveryLedger:
         self.rho=reduced_system(self.environment)
         return self.append("DEPHASE",{"p":p})
     def local_attempt(self,theta):
-        self.rho=unitary(self.rho,phase(theta))
+        u=phase(theta)
+        if self.environment is not None:
+            self.environment=np.concatenate((u@self.environment[:4],u@self.environment[4:]))
+            self.rho=reduced_system(self.environment)
+            self.accumulated_phase+=theta
+        else:
+            self.rho=unitary(self.rho,u)
         return self.append("LOCAL_UNITARY",{"theta":theta})
     def joint_recovery(self):
         if self.environment is None:raise ValueError("environment inaccessible")
-        recovered=reverse_joint(self.environment,self.coupling)
+        inverse=phase(-self.accumulated_phase)
+        joint=np.concatenate((inverse@self.environment[:4],inverse@self.environment[4:]))
+        recovered=reverse_joint(joint,self.coupling)
         if not np.allclose(recovered[4:],0,atol=1e-10):
             raise ValueError("environment reset failed")
         self.rho=density(recovered[:4])
         self.environment=None
+        self.accumulated_phase=0.
         return self.append("JOINT_RECOVERY",{"access":"system+environment"})
     def advance(self):
         self.stage=PATH[PATH.index(self.stage)+1]
