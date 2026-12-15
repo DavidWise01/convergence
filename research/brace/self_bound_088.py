@@ -12,8 +12,9 @@ import unittest
 
 from research.brace.self_bound_087 import (
     ContinuousMemory, logical, pauli, repair, fidelity, state_digest,
-    syndrome, CORRECTION, PATH, N
+    PATH, N
 )
+from research.brace.self_bound_086 import syndrome, CORRECTION
 
 PROTOCOL="SELF-BOUND-088/NOISY-SYNDROME-1"
 
