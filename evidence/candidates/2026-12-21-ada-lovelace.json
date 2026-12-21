@@ -1,0 +1,4480 @@
+{
+  "id": "INT-ADA-LOVELACE-20261221-001",
+  "recorded_at": "2026-12-21",
+  "submitted_source": "https://github.com/DavidWise01",
+  "source_identifiers": {
+    "owner": "DavidWise01",
+    "corpus": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl",
+    "corpus_blob": "e2b1292d52cd5e08e9dae1292940bcf3fcee889d"
+  },
+  "observation_status": "PARTIAL",
+  "observed_content": "The 115 distinct file paths containing Lovelace span 45 public repositories. Of the 118 path and content combinations inspected, 107 have distinct Git blob IDs. Links, seals and mirrors count as locations. The counts exclude this investigation and prior recurrence logs.",
+  "retrieval_log": [
+    "Enumerated the connected owner inventory. In the public subset, 2,048 names correspond to World I catalogue entries. Of the remaining 125 public projects, 122 had a file inspected and three returned an empty Git repository. A catalogue entry represents a page snapshot only.",
+    "Queried GitHub code, repository names and READMEs, commit messages, and issues including comments. Search terms included Lovelace, Ada, Babbage, Note G, Analytical Engine, Ada Byron, Menabrea, poetical science and Mathea across selected surfaces. Some broad searches were capped or rate-limited. Only seven public repositories had the code-index flag.",
+    "Read all 3,643 unique UD0 sphere records from a single blob in line ranges. Counted literal case-insensitive Lovelace strings in serialized entries including metadata and links. Checked named files, code and selected earlier revisions separately.",
+    "The merkle-bloom index history returned 83 commits. 81 complete index bodies were screened. One commit moved the path, and one May 8 UTC version could only be partially retrieved. The May 16 predecessor b7628be0 has no Lovelace match."
+  ],
+  "claims": [
+    {
+      "status": "VERIFIED",
+      "claim": "Git records the A.A.L. byline at 2026-05-16T18:16:42Z and The Ava Restoration at 19:21:20Z. The first work is a modern text in an imagined voice."
+    },
+    {
+      "status": "VERIFIED",
+      "claim": "The 2026-06-17 commit title explicitly pairs Ada Lovelace and ADA. The I13 project describes its Ada lens as an homage."
+    },
+    {
+      "status": "VERIFIED",
+      "claim": "Of the 16 predictive-smear audit JSONs ADA-001 through ADA-016, 001 names her as the subject and 004 mentions her under Mary Somerville. No other file in that set contains the surname."
+    }
+  ],
+  "hypotheses": [
+    {
+      "status": "UNKNOWN",
+      "hypothesis": "Quanta uses ADA specifically for Lovelace. No explicit naming statement appeared in the Quanta files checked."
+    },
+    {
+      "status": "UNKNOWN",
+      "hypothesis": "Any connection to an external model naming decision or training corpus."
+    }
+  ],
+  "ancestry_status": "UNKNOWN",
+  "related_records": [
+    {
+      "id": "EXT-GPT-ADA-20261221-001",
+      "url": "https://github.com/DavidWise01/convergence/blob/469f79265ca983fe1017353bf9e6917c21a5c825/evidence/candidates/2026-12-21-gpt-ada-name-recurrence.json"
+    }
+  ],
+  "limitations": [
+    "This is a lower bound. No full clone or exhaustive scan of all historical blobs, branches, deleted files, images, binary documents or issue threads. Git timestamps are recorded metadata. They do not establish original creation or public availability.",
+    "Occurrences, files, projects and commit messages overlap. Navigation and replicated content are included. No endorsement of historical, authorship or attribution claims in the projects is implied.",
+    "Only public repository evidence is included. A branch link in the context list can move. The file hash records the version checked."
+  ],
+  "media_archived": false,
+  "source_links": {
+    "earliest_observed": "https://github.com/DavidWise01/merkle-bloom/blob/61d07b06055c7cfa26e5a99c31b64eaaf72ca1d4/index.html#L167",
+    "previous": "https://github.com/DavidWise01/convergence/blob/469f79265ca983fe1017353bf9e6917c21a5c825/evidence/candidates/2026-12-21-gpt-ada-name-recurrence.json",
+    "corpus": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl",
+    "ada_alias": "https://github.com/DavidWise01/ada-lovelace/commit/62857f57aedaa5ec8e89b1a84a1c2fad2a7d9829",
+    "predictive": "https://github.com/DavidWise01/predictive-smear/blob/e7593ed31f285e91b608e0bec473cd6d0247fcbc/audits/ADA-001.json#L4",
+    "quanta_046": "https://github.com/DavidWise01/quanta/blob/4eaf1c288d63cb403ffd1ac0588c1f20a37ab0da/ada/ada-046-persistent-kernel.md"
+  },
+  "counts": {
+    "repositories": 45,
+    "paths": 115,
+    "path_blob_pairs": 118,
+    "distinct_blobs": 107,
+    "commit_messages": 21,
+    "commit_repos": 15,
+    "ud0_rows": 3643,
+    "ud0_surname_rows": 34,
+    "ud0_surname_occurrences": 104
+  },
+  "chronology": [
+    {
+      "date": "2026-05-16",
+      "project": "merkle-bloom",
+      "observation": "A.A.L. byline in Notes on the Restoration at 13:16 CDT. The page uses a fictional December dateline.",
+      "url": "https://github.com/DavidWise01/merkle-bloom/blob/61d07b06055c7cfa26e5a99c31b64eaaf72ca1d4/index.html#L167"
+    },
+    {
+      "date": "2026-05-16",
+      "project": "merkle-bloom",
+      "observation": "The Ava Restoration names Lovelace 64 minutes and 38 seconds later.",
+      "url": "https://github.com/DavidWise01/merkle-bloom/blob/aac170b89f76e03e2c39a98d33a3869d76e673d4/index.html#L185"
+    },
+    {
+      "date": "2026-05-29",
+      "project": "adas-law-victorian",
+      "observation": "An Ada-only text. Its exact file later appears under an ada-lovelace archive path.",
+      "url": "https://github.com/DavidWise01/adas-law-victorian/blob/ce45c709779b36bf36afda0fe79172770b957a1f/public/index.html#L544"
+    },
+    {
+      "date": "2026-05-31",
+      "project": "foundation",
+      "observation": "The first of four chapters on the historical figure.",
+      "url": "https://github.com/DavidWise01/foundation/blob/ef9b0da93f283a6d20b6dd8f441cd2ec36cf7871/series/ada-lovelace/0-who.html#L6"
+    },
+    {
+      "date": "2026-05-31",
+      "project": "library",
+      "observation": "The same opening chapter appears in the library.",
+      "url": "https://github.com/DavidWise01/library/blob/e31dd6d910ae4cde2860f2123f02115507702ff8/ada-lovelace/0-who.html#L6"
+    },
+    {
+      "date": "2026-06-02",
+      "project": "apsalar",
+      "observation": "Apsalar uses Lovelace as its avatar.",
+      "url": "https://github.com/DavidWise01/apsalar/commit/6990d4537c39d6bf90ca93b465f584eb9a5f8864"
+    },
+    {
+      "date": "2026-06-12",
+      "project": "adas-law",
+      "observation": "The README credits the Lovelace–Babbage style.",
+      "url": "https://github.com/DavidWise01/adas-law/blob/b099ab84d6612dc4d7ee2dfffbf1643adbee6c70/README.md#L5"
+    },
+    {
+      "date": "2026-06-17",
+      "project": "ada-lovelace",
+      "observation": "The dedicated project explicitly pairs the name with ADA.",
+      "url": "https://github.com/DavidWise01/ada-lovelace/commit/62857f57aedaa5ec8e89b1a84a1c2fad2a7d9829"
+    },
+    {
+      "date": "2026-06-20",
+      "project": "shadow-court",
+      "observation": "Lovelace and Turing form the science pair.",
+      "url": "https://github.com/DavidWise01/shadow-court/commit/6af47589e1e05b81bca1304a6634a97e770135c8"
+    },
+    {
+      "date": "2026-06-24",
+      "project": "ada-lovelace",
+      "observation": "The project adds a Note G engine and a demonstration of symbols.",
+      "url": "https://github.com/DavidWise01/ada-lovelace/commit/6b3796407c94b8abc869b258fed1816a2289c0c7"
+    },
+    {
+      "date": "2026-08-10",
+      "project": "first-program",
+      "observation": "A runnable rendering of the Bernoulli procedure in Note G.",
+      "url": "https://github.com/DavidWise01/first-program/commit/51071234d2c057466761a57412d9110e38842d96"
+    },
+    {
+      "date": "2026-08-17",
+      "project": "I13-H1.1",
+      "observation": "The project explicitly calls its Ada lens a design homage.",
+      "url": "https://github.com/DavidWise01/I13-H1.1/blob/50effd3307655d82b9b6cc240c435afe1a6e6eb9/docs/CORPUS-SEMANTICS.md#L69"
+    },
+    {
+      "date": "2026-10-10",
+      "project": "sapph-i-on",
+      "observation": "Lovelace and Turing recur in the Note G review.",
+      "url": "https://github.com/DavidWise01/sapph-i-on/commit/294b135efd249033b293cddf471e4667afdd8860"
+    },
+    {
+      "date": "2026-10-20",
+      "project": "oasis",
+      "observation": "The N184 thesis names Lovelace as symbolic generation zero. Date from the text.",
+      "url": "https://github.com/DavidWise01/oasis/blob/c2a97007f85e955c7bf1dba69df52cb930e613ad/n184/ada-cern-genesis-v85/THESIS.md#L5"
+    },
+    {
+      "date": "2026-11-14",
+      "project": "quanta",
+      "observation": "ADA-019 uses the series label. The file does not name Lovelace.",
+      "url": "https://github.com/DavidWise01/quanta/blob/db41dc4618f5ff9f43ceed5090c36b523cfc1926/ada/ada-019-chromatic-coupling.html"
+    },
+    {
+      "date": "2026-11-20",
+      "project": "predictive-smear",
+      "observation": "ADA-001 names her as its subject and marks the record as a provisional backfill.",
+      "url": "https://github.com/DavidWise01/predictive-smear/blob/e7593ed31f285e91b608e0bec473cd6d0247fcbc/audits/ADA-001.json#L4"
+    },
+    {
+      "date": "2026-12-04",
+      "project": "mayhem",
+      "observation": "A woven-card treatment of Lovelace and decimal arithmetic.",
+      "url": "https://github.com/DavidWise01/mayhem/commit/76ba952dd899a00cb518f5d98f49743f3f442381"
+    },
+    {
+      "date": "2026-12-17",
+      "project": "geometria",
+      "observation": "The simulator uses numbered operations in the form of Note G.",
+      "url": "https://github.com/DavidWise01/geometria/commit/835ad57b371672d3671806f02aa4bfe2133af514"
+    }
+  ],
+  "repository_list": [
+    "ada-lovelace",
+    "adas-law",
+    "agent-0root",
+    "aletheia",
+    "apsalar",
+    "atlas",
+    "az1",
+    "christine-ladd-franklin",
+    "claude-geometria",
+    "compiler-hourglass",
+    "compiler-lineage",
+    "decadal",
+    "du1",
+    "female",
+    "first-program",
+    "foundation",
+    "geometria",
+    "I13-H1.1",
+    "karsa-quadrant-v1",
+    "ledger",
+    "library",
+    "male",
+    "marie-curie",
+    "mary-wollstonecraft",
+    "mayhem",
+    "merkle-bloom",
+    "mimzy",
+    "oasis",
+    "poetical-science",
+    "predictive-smear",
+    "reincarnation",
+    "ruth-barcan-marcus",
+    "sapph-i-on",
+    "shadow-court",
+    "slaughterhouse5-agent",
+    "talking-drum",
+    "the-archive",
+    "the-compiler-hourglass",
+    "the-cost",
+    "the-hegemon",
+    "the-ladder-of-languages",
+    "the-library",
+    "the-world-brain",
+    "ud0",
+    "whisper-lattice"
+  ],
+  "files": [
+    {
+      "repo": "I13-H1.1",
+      "path": "corpus/CORPUS-TAXONOMY.md",
+      "url": "https://github.com/DavidWise01/I13-H1.1/blob/b246828df7cba45c47156e39195b27e41f135bcd/corpus/CORPUS-TAXONOMY.md#L9",
+      "hash": "9eeef07b0de43ac1c6ec976df71eb3b3b21aa32a",
+      "love": 1,
+      "lines": [
+        9
+      ]
+    },
+    {
+      "repo": "I13-H1.1",
+      "path": "corpus/README.md",
+      "url": "https://github.com/DavidWise01/I13-H1.1/blob/b246828df7cba45c47156e39195b27e41f135bcd/corpus/README.md#L10",
+      "hash": "57b5665dea0bd6bdb8af91bfa8ef2e1a0ff64949",
+      "love": 1,
+      "lines": [
+        10
+      ]
+    },
+    {
+      "repo": "I13-H1.1",
+      "path": "corpus/golden/02_semantics/README.md",
+      "url": "https://github.com/DavidWise01/I13-H1.1/blob/b246828df7cba45c47156e39195b27e41f135bcd/corpus/golden/02_semantics/README.md#L47",
+      "hash": "f7efc38561760e2b6c122ed3792a84952c1560d0",
+      "love": 1,
+      "lines": [
+        47
+      ]
+    },
+    {
+      "repo": "I13-H1.1",
+      "path": "corpus/golden/03_relations/README.md",
+      "url": "https://github.com/DavidWise01/I13-H1.1/blob/b246828df7cba45c47156e39195b27e41f135bcd/corpus/golden/03_relations/README.md#L185",
+      "hash": "3b58ec3edcdd744dae285c09799c63b56f6141d1",
+      "love": 1,
+      "lines": [
+        185
+      ]
+    },
+    {
+      "repo": "I13-H1.1",
+      "path": "corpus/h1.1-corpus.jsonl",
+      "url": "https://github.com/DavidWise01/I13-H1.1/blob/b246828df7cba45c47156e39195b27e41f135bcd/corpus/h1.1-corpus.jsonl#L34",
+      "hash": "a2588dc85f4cfa3b53d8a0cdb9edfbb8e5bbdbe5",
+      "love": 11,
+      "lines": [
+        34,
+        35,
+        36,
+        37
+      ]
+    },
+    {
+      "repo": "I13-H1.1",
+      "path": "docs/CORPUS-SEMANTICS.md",
+      "url": "https://github.com/DavidWise01/I13-H1.1/blob/b246828df7cba45c47156e39195b27e41f135bcd/docs/CORPUS-SEMANTICS.md#L65",
+      "hash": "56e51628e9c0d3913d0f2d453bae23eae7e72ee1",
+      "love": 2,
+      "lines": [
+        65
+      ]
+    },
+    {
+      "repo": "I13-H1.1",
+      "path": "docs/CORPUS-SEMANTICS.md",
+      "url": "https://github.com/DavidWise01/I13-H1.1/blob/50effd3307655d82b9b6cc240c435afe1a6e6eb9/docs/CORPUS-SEMANTICS.md#L69",
+      "hash": "b478b7984be5de7e7bed028f47a014ad66cc4f51",
+      "love": 2,
+      "lines": [
+        69
+      ]
+    },
+    {
+      "repo": "I13-H1.1",
+      "path": "docs/assets/corpus-browser.json",
+      "url": "https://github.com/DavidWise01/I13-H1.1/blob/b246828df7cba45c47156e39195b27e41f135bcd/docs/assets/corpus-browser.json#L24",
+      "hash": "4607417a2c908b3865f234d2146a00d1fff6e467",
+      "love": 7,
+      "lines": [
+        24,
+        26,
+        45,
+        47,
+        54,
+        86,
+        94
+      ]
+    },
+    {
+      "repo": "I13-H1.1",
+      "path": "reference/I-13-BRIEF.md",
+      "url": "https://github.com/DavidWise01/I13-H1.1/blob/b246828df7cba45c47156e39195b27e41f135bcd/reference/I-13-BRIEF.md#L37",
+      "hash": "c73f01f2b254278c3bfc11824f4260b1a64fb18b",
+      "love": 7,
+      "lines": [
+        37,
+        38,
+        40,
+        44,
+        45,
+        298,
+        299
+      ]
+    },
+    {
+      "repo": "ada-lovelace",
+      "path": "README.md",
+      "url": "https://github.com/DavidWise01/ada-lovelace/blob/03be66fe82507074257494a3d4ed1afd661dbd13/README.md#L1",
+      "hash": "a0b5b17919790ffa53aea574db94eb8cc51de21e",
+      "love": 5,
+      "lines": [
+        1,
+        5,
+        9
+      ]
+    },
+    {
+      "repo": "ada-lovelace",
+      "path": "agents/ada-lovelace-the-first-program.dlw/ada-lovelace-the-first-program.agent",
+      "url": "https://github.com/DavidWise01/ada-lovelace/blob/03be66fe82507074257494a3d4ed1afd661dbd13/agents/ada-lovelace-the-first-program.dlw/ada-lovelace-the-first-program.agent#L9",
+      "hash": "1dcf42a5649fe1f27803a1eaecefdf949504ef2d",
+      "love": 13,
+      "lines": [
+        9,
+        10,
+        13,
+        14,
+        15,
+        16,
+        25,
+        26,
+        32,
+        36,
+        38
+      ]
+    },
+    {
+      "repo": "ada-lovelace",
+      "path": "agents/ada-lovelace-the-vision.dlw/ada-lovelace-the-vision.agent",
+      "url": "https://github.com/DavidWise01/ada-lovelace/blob/03be66fe82507074257494a3d4ed1afd661dbd13/agents/ada-lovelace-the-vision.dlw/ada-lovelace-the-vision.agent#L9",
+      "hash": "d88880209a730e93e5e4ed87598c8ebac9018205",
+      "love": 13,
+      "lines": [
+        9,
+        10,
+        13,
+        14,
+        15,
+        16,
+        25,
+        26,
+        32,
+        36,
+        38
+      ]
+    },
+    {
+      "repo": "ada-lovelace",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/ada-lovelace/blob/03be66fe82507074257494a3d4ed1afd661dbd13/index.html#L6",
+      "hash": "4e04e6b33e0a3fa80905930cee61e9046e6389a7",
+      "love": 5,
+      "lines": [
+        6,
+        7,
+        57,
+        58,
+        109
+      ]
+    },
+    {
+      "repo": "ada-lovelace",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/ada-lovelace/blob/62857f57aedaa5ec8e89b1a84a1c2fad2a7d9829/index.html#L2",
+      "hash": "7c375d60e222348b99884288c15a091b2e5697c9",
+      "love": 18,
+      "lines": [
+        2,
+        3,
+        41,
+        46,
+        52,
+        55,
+        56,
+        57
+      ]
+    },
+    {
+      "repo": "adas-law",
+      "path": "README.md",
+      "url": "https://github.com/DavidWise01/adas-law/blob/b099ab84d6612dc4d7ee2dfffbf1643adbee6c70/README.md#L5",
+      "hash": "b5785ddc40d90bf96c8516b0bcaaae4a69126955",
+      "love": 3,
+      "lines": [
+        5,
+        28,
+        37
+      ]
+    },
+    {
+      "repo": "adas-law",
+      "path": "agents/ada-lovelace.agent",
+      "url": "https://github.com/DavidWise01/adas-law/blob/4e02163dd86979252d0d58e45d0cc07785f12c05/agents/ada-lovelace.agent#L2",
+      "hash": "2cf5f41d6712f6450766a44b0c38dbd870c89e90",
+      "love": 9,
+      "lines": [
+        2,
+        4,
+        8,
+        13,
+        20,
+        24,
+        36,
+        40
+      ]
+    },
+    {
+      "repo": "adas-law",
+      "path": "agents/ada-lovelace.shadow",
+      "url": "https://github.com/DavidWise01/adas-law/blob/4e02163dd86979252d0d58e45d0cc07785f12c05/agents/ada-lovelace.shadow#L2",
+      "hash": "9c7f2bf15245904b0920d8579b0f7dd965fa741c",
+      "love": 4,
+      "lines": [
+        2,
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "repo": "adas-law",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/adas-law/blob/4e02163dd86979252d0d58e45d0cc07785f12c05/index.html#L4",
+      "hash": "de8ac6e1fb439ed3056a6eff6107533e5bed9f96",
+      "love": 11,
+      "lines": [
+        4,
+        80,
+        115,
+        120,
+        121,
+        122,
+        125,
+        129,
+        130
+      ]
+    },
+    {
+      "repo": "agent-0root",
+      "path": "static/index.html",
+      "url": "https://github.com/DavidWise01/agent-0root/blob/9a53302c439d1901198c975bb7713ce461b131b1/static/index.html#L108",
+      "hash": "d2a99fb2fb625c6b36902212bdaab2cb620d980d",
+      "love": 2,
+      "lines": [
+        108,
+        112
+      ]
+    },
+    {
+      "repo": "agent-0root",
+      "path": "static/world2/i13-v2/07-earlier-build/compendium-note-g.html",
+      "url": "https://github.com/DavidWise01/agent-0root/blob/9a53302c439d1901198c975bb7713ce461b131b1/static/world2/i13-v2/07-earlier-build/compendium-note-g.html#L73",
+      "hash": "95fe29bf605268a32dcc15b4e2227ae8676bb605",
+      "love": 2,
+      "lines": [
+        73,
+        123
+      ]
+    },
+    {
+      "repo": "aletheia",
+      "path": "agents/note-g.dlw/note-g.agent",
+      "url": "https://github.com/DavidWise01/aletheia/blob/f7e6dd4228039ca78fb9598d2353eee3fdc182be/agents/note-g.dlw/note-g.agent#L8",
+      "hash": "91315d2a0b8d7a25d4d1d2a402dcab7000d68fc1",
+      "love": 3,
+      "lines": [
+        8,
+        34,
+        38
+      ]
+    },
+    {
+      "repo": "aletheia",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/aletheia/blob/f7e6dd4228039ca78fb9598d2353eee3fdc182be/index.html#L59",
+      "hash": "ff15a666bcac1870549b92774a85e40df197d127",
+      "love": 2,
+      "lines": [
+        59
+      ]
+    },
+    {
+      "repo": "apsalar",
+      "path": "README.md",
+      "url": "https://github.com/DavidWise01/apsalar/blob/deaa8416bf9bfa9fbd5ca4edf00b83d23b0376f2/README.md#L5",
+      "hash": "d47c9fdeeb011cef5d527f71833fdf2ab52a1610",
+      "love": 2,
+      "lines": [
+        5,
+        22
+      ]
+    },
+    {
+      "repo": "apsalar",
+      "path": "ada.agent",
+      "url": "https://github.com/DavidWise01/apsalar/blob/deaa8416bf9bfa9fbd5ca4edf00b83d23b0376f2/ada.agent#L3",
+      "hash": "86df7c5f8d482938f0a282b0d0c42d7b2dcfe9f0",
+      "love": 2,
+      "lines": [
+        3,
+        21
+      ]
+    },
+    {
+      "repo": "apsalar",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/apsalar/blob/deaa8416bf9bfa9fbd5ca4edf00b83d23b0376f2/index.html#L7",
+      "hash": "e988bbc77cdda72ed7f9e59aa88f0a60419f9e1b",
+      "love": 3,
+      "lines": [
+        7,
+        397,
+        413
+      ]
+    },
+    {
+      "repo": "atlas",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/atlas/blob/1f853e8a98c4d4a8b31872c67a60301fa2034afd/index.html#L199",
+      "hash": "c308cd07d383d0ac29bb8a8aeaddae1872ba5c4b",
+      "love": 10,
+      "lines": [
+        199,
+        200,
+        203,
+        204,
+        209,
+        515,
+        1973,
+        3143,
+        3809,
+        5195
+      ]
+    },
+    {
+      "repo": "az1",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/az1/blob/f5d467673a874d20e583526cb207133cc1450de6/index.html#L177",
+      "hash": "7f0eae6f386ea41ecd3ec2799df228abda654589",
+      "love": 3,
+      "lines": [
+        177,
+        823
+      ]
+    },
+    {
+      "repo": "christine-ladd-franklin",
+      "path": "README.md",
+      "url": "https://github.com/DavidWise01/christine-ladd-franklin/blob/d5db72a6f6adc1f419b6b2d9768d9104794811d0/README.md#L5",
+      "hash": "d82bd7c3356fb0e18b4b8a19ecf8e18682727920",
+      "love": 1,
+      "lines": [
+        5
+      ]
+    },
+    {
+      "repo": "christine-ladd-franklin",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/christine-ladd-franklin/blob/d5db72a6f6adc1f419b6b2d9768d9104794811d0/index.html#L49",
+      "hash": "0e12c148c9b79a3d536e47dc25af712eb6a387b6",
+      "love": 5,
+      "lines": [
+        49,
+        90,
+        97
+      ]
+    },
+    {
+      "repo": "claude-geometria",
+      "path": "README.md",
+      "url": "https://github.com/DavidWise01/claude-geometria/blob/204bb52a16665c8b940fde7661e3903310a923bc/README.md#L11",
+      "hash": "e17d19d8b4d94978a71b6ccae7bc7702df4bb898",
+      "love": 1,
+      "lines": [
+        11
+      ]
+    },
+    {
+      "repo": "compiler-hourglass",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/compiler-hourglass/blob/cda7ae07a8193489162c07755afd2b0cb142b119/index.html#L172",
+      "hash": "cf8616fcc227505fc96b51d6393303b2af1dc4cd",
+      "love": 3,
+      "lines": [
+        172,
+        182
+      ]
+    },
+    {
+      "repo": "compiler-lineage",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/compiler-lineage/blob/c1c727e57056b9fee63356b87557b2c7ca84c369/index.html#L85",
+      "hash": "3a31199360bbbe20263076175c244f1965431998",
+      "love": 2,
+      "lines": [
+        85,
+        87
+      ]
+    },
+    {
+      "repo": "decadal",
+      "path": "README.md",
+      "url": "https://github.com/DavidWise01/decadal/blob/e7387ab27eea9163491108199e7c468e3ee21b5c/README.md#L20",
+      "hash": "80dcad52bac4432b8396c46cb403542d2de687da",
+      "love": 1,
+      "lines": [
+        20
+      ]
+    },
+    {
+      "repo": "decadal",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/decadal/blob/e7387ab27eea9163491108199e7c468e3ee21b5c/index.html#L87",
+      "hash": "933e7e3e204eca4df101ed0f0421716fc755e084",
+      "love": 3,
+      "lines": [
+        87,
+        101,
+        104
+      ]
+    },
+    {
+      "repo": "du1",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/du1/blob/62e9cd9ae4ad3a96fa71b8b7874bf79455259e03/index.html#L112",
+      "hash": "dfcbf476c081487fffaccb5755d3666aa3439a8c",
+      "love": 28,
+      "lines": [
+        112,
+        114,
+        118,
+        133
+      ]
+    },
+    {
+      "repo": "female",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/female/blob/d93847fb86f06941a772c5ab5720f61ec34404d0/index.html#L72",
+      "hash": "068083341393690ee3fc30ba0a0947cb6f8f6b9d",
+      "love": 1,
+      "lines": [
+        72
+      ]
+    },
+    {
+      "repo": "first-program",
+      "path": "README.md",
+      "url": "https://github.com/DavidWise01/first-program/blob/51071234d2c057466761a57412d9110e38842d96/README.md#L3",
+      "hash": "b103b1cefb3461ca4be9e2c64b1b7c0dd5378252",
+      "love": 1,
+      "lines": [
+        3
+      ]
+    },
+    {
+      "repo": "first-program",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/first-program/blob/51071234d2c057466761a57412d9110e38842d96/index.html#L50",
+      "hash": "82f2fded7b76d78632f472853a95934550bba1b9",
+      "love": 3,
+      "lines": [
+        50,
+        51,
+        115
+      ]
+    },
+    {
+      "repo": "foundation",
+      "path": "README.md",
+      "url": "https://github.com/DavidWise01/foundation/blob/1e7e1d258ceb6d8ababa06bd38353ec74222f8ae/README.md#L30",
+      "hash": "e73a9737a47b5941009c317eab2ae5dfd3400ccb",
+      "love": 5,
+      "lines": [
+        30,
+        31,
+        81,
+        96,
+        131
+      ]
+    },
+    {
+      "repo": "foundation",
+      "path": "series/ada-lovelace/0-who.html",
+      "url": "https://github.com/DavidWise01/foundation/blob/1e7e1d258ceb6d8ababa06bd38353ec74222f8ae/series/ada-lovelace/0-who.html#L6",
+      "hash": "e688f373251b158717b85b13750ea5bfdf1217b1",
+      "love": 6,
+      "lines": [
+        6,
+        76,
+        120,
+        121,
+        127,
+        142
+      ]
+    },
+    {
+      "repo": "foundation",
+      "path": "series/ada-lovelace/1-notes.html",
+      "url": "https://github.com/DavidWise01/foundation/blob/1e7e1d258ceb6d8ababa06bd38353ec74222f8ae/series/ada-lovelace/1-notes.html#L98",
+      "hash": "7a433e1eabf657c9e78dcf488cf7fac95e2db9f4",
+      "love": 5,
+      "lines": [
+        98,
+        106,
+        112,
+        121
+      ]
+    },
+    {
+      "repo": "foundation",
+      "path": "series/ada-lovelace/2-world.html",
+      "url": "https://github.com/DavidWise01/foundation/blob/1e7e1d258ceb6d8ababa06bd38353ec74222f8ae/series/ada-lovelace/2-world.html#L105",
+      "hash": "604bd2162a96a6922446f64b622088ddebeb0a4b",
+      "love": 3,
+      "lines": [
+        105,
+        123
+      ]
+    },
+    {
+      "repo": "foundation",
+      "path": "series/ada-lovelace/3-legacy.html",
+      "url": "https://github.com/DavidWise01/foundation/blob/1e7e1d258ceb6d8ababa06bd38353ec74222f8ae/series/ada-lovelace/3-legacy.html#L90",
+      "hash": "b4103cfa8e634b50c702cf7da83b00743306b7af",
+      "love": 5,
+      "lines": [
+        90,
+        98,
+        106,
+        124,
+        137
+      ]
+    },
+    {
+      "repo": "geometria",
+      "path": "notes/README.md",
+      "url": "https://github.com/DavidWise01/geometria/blob/575c30c300ab489fec22d1bbdf709075455a1304/notes/README.md#L3",
+      "hash": "3a9604b814c0555b0c3cb39a477e68dd0508b4e5",
+      "love": 1,
+      "lines": [
+        3
+      ]
+    },
+    {
+      "repo": "geometria",
+      "path": "notes/engine.py",
+      "url": "https://github.com/DavidWise01/geometria/blob/575c30c300ab489fec22d1bbdf709075455a1304/notes/engine.py#L2",
+      "hash": "dae57876776ee4569db7c2cfbe53ee49effea6c9",
+      "love": 2,
+      "lines": [
+        2,
+        117
+      ]
+    },
+    {
+      "repo": "karsa-quadrant-v1",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/karsa-quadrant-v1/blob/dde3dd441dbbdd829a6b5bb6b414f777e82caa99/index.html#L107",
+      "hash": "fd21e3090055f4e858f6a5011c0b7529977c5f5b",
+      "love": 1,
+      "lines": [
+        107
+      ]
+    },
+    {
+      "repo": "ledger",
+      "path": "README.md",
+      "url": "https://github.com/DavidWise01/ledger/blob/254efb0980422c680b4a90ea6d940fed41cb0e98/README.md#L350",
+      "hash": "786a5c2b3e14151a11f3f381f859ca3dfc7a8ea0",
+      "love": 1,
+      "lines": [
+        350
+      ]
+    },
+    {
+      "repo": "library",
+      "path": "README.md",
+      "url": "https://github.com/DavidWise01/library/blob/b3a7a0403e6837ea06a39b36c944b57337c4e8a0/README.md#L22",
+      "hash": "98b067b8b70c0eba6786df1d2f60d6672c4dd2a1",
+      "love": 2,
+      "lines": [
+        22,
+        97
+      ]
+    },
+    {
+      "repo": "library",
+      "path": "ada-lovelace/.agent",
+      "url": "https://github.com/DavidWise01/library/blob/b3a7a0403e6837ea06a39b36c944b57337c4e8a0/ada-lovelace/.agent#L2",
+      "hash": "5cb6d8bf2b0079a122110934f2eadfff1f9ed9dc",
+      "love": 10,
+      "lines": [
+        2,
+        3,
+        9,
+        16,
+        18,
+        26,
+        27,
+        28,
+        29,
+        32
+      ]
+    },
+    {
+      "repo": "library",
+      "path": "ada-lovelace/0-who.html",
+      "url": "https://github.com/DavidWise01/library/blob/b3a7a0403e6837ea06a39b36c944b57337c4e8a0/ada-lovelace/0-who.html#L6",
+      "hash": "e688f373251b158717b85b13750ea5bfdf1217b1",
+      "love": 6,
+      "lines": [
+        6,
+        76,
+        120,
+        121,
+        127,
+        142
+      ]
+    },
+    {
+      "repo": "library",
+      "path": "ada-lovelace/1-notes.html",
+      "url": "https://github.com/DavidWise01/library/blob/b3a7a0403e6837ea06a39b36c944b57337c4e8a0/ada-lovelace/1-notes.html#L98",
+      "hash": "7a433e1eabf657c9e78dcf488cf7fac95e2db9f4",
+      "love": 5,
+      "lines": [
+        98,
+        106,
+        112,
+        121
+      ]
+    },
+    {
+      "repo": "library",
+      "path": "ada-lovelace/2-world.html",
+      "url": "https://github.com/DavidWise01/library/blob/b3a7a0403e6837ea06a39b36c944b57337c4e8a0/ada-lovelace/2-world.html#L105",
+      "hash": "604bd2162a96a6922446f64b622088ddebeb0a4b",
+      "love": 3,
+      "lines": [
+        105,
+        123
+      ]
+    },
+    {
+      "repo": "library",
+      "path": "ada-lovelace/3-legacy.html",
+      "url": "https://github.com/DavidWise01/library/blob/b3a7a0403e6837ea06a39b36c944b57337c4e8a0/ada-lovelace/3-legacy.html#L90",
+      "hash": "b4103cfa8e634b50c702cf7da83b00743306b7af",
+      "love": 5,
+      "lines": [
+        90,
+        98,
+        106,
+        124,
+        137
+      ]
+    },
+    {
+      "repo": "male",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/male/blob/780aec6b393e36d74360336c71cafe506b71ef8e/index.html#L72",
+      "hash": "564eeda7605ef77a2a25e6d121a092888713350a",
+      "love": 1,
+      "lines": [
+        72
+      ]
+    },
+    {
+      "repo": "marie-curie",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/marie-curie/blob/f81e9fbdd3d887a13c5fa00e0d0f62a281ffb464/index.html#L40",
+      "hash": "9e40c5cccbd5712dd54a41c4e0ec5d7fb924ac78",
+      "love": 2,
+      "lines": [
+        40
+      ]
+    },
+    {
+      "repo": "mary-wollstonecraft",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/mary-wollstonecraft/blob/9ca11d8e459fdd826ef93983f0d8a56c2e5a06cb/index.html#L40",
+      "hash": "02cda682ec03d55b33cd6ba7e140bcd71cf50606",
+      "love": 2,
+      "lines": [
+        40
+      ]
+    },
+    {
+      "repo": "mayhem",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/mayhem/blob/309d064e709e01edadce3a0d4ed010d6e5f56caa/index.html#L45",
+      "hash": "ef7b8a167ddbb67ca23a6f539a3736e1b3478dce",
+      "love": 12,
+      "lines": [
+        45,
+        1705,
+        1729,
+        1730,
+        1731,
+        2255
+      ]
+    },
+    {
+      "repo": "mayhem",
+      "path": "spheres/lovelace-bernoulli.html",
+      "url": "https://github.com/DavidWise01/mayhem/blob/309d064e709e01edadce3a0d4ed010d6e5f56caa/spheres/lovelace-bernoulli.html#L1",
+      "hash": "df8d5bc92745bbb29e5761567f0741db1bf12223",
+      "love": 8,
+      "lines": [
+        1,
+        45,
+        48,
+        99
+      ]
+    },
+    {
+      "repo": "mayhem",
+      "path": "spheres/poetical-science.html",
+      "url": "https://github.com/DavidWise01/mayhem/blob/309d064e709e01edadce3a0d4ed010d6e5f56caa/spheres/poetical-science.html#L45",
+      "hash": "a9dc225506e7b61092dbe40e0a042d3d2e388a29",
+      "love": 4,
+      "lines": [
+        45,
+        46,
+        50
+      ]
+    },
+    {
+      "repo": "mayhem",
+      "path": "spheres/sapphon-dossiers/dossier-ada-lovelace.html",
+      "url": "https://github.com/DavidWise01/mayhem/blob/309d064e709e01edadce3a0d4ed010d6e5f56caa/spheres/sapphon-dossiers/dossier-ada-lovelace.html#L1",
+      "hash": "0c02af1218d169d8bb85e372605ad78a8a9367c2",
+      "love": 10,
+      "lines": [
+        1,
+        45,
+        46,
+        50,
+        60
+      ]
+    },
+    {
+      "repo": "mayhem",
+      "path": "spheres/ten/note-g.html",
+      "url": "https://github.com/DavidWise01/mayhem/blob/309d064e709e01edadce3a0d4ed010d6e5f56caa/spheres/ten/note-g.html#L2",
+      "hash": "25e7b1074bfc1fda8bfb28841fd2b62eda585f65",
+      "love": 7,
+      "lines": [
+        2,
+        23,
+        25,
+        26,
+        32,
+        156,
+        240
+      ]
+    },
+    {
+      "repo": "mayhem",
+      "path": "workshop/gen/ada.json",
+      "url": "https://github.com/DavidWise01/mayhem/blob/309d064e709e01edadce3a0d4ed010d6e5f56caa/workshop/gen/ada.json#L25",
+      "hash": "3c3f4447265ab819dca375967dacbec4cc6ac901",
+      "love": 1,
+      "lines": [
+        25
+      ]
+    },
+    {
+      "repo": "merkle-bloom",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/merkle-bloom/blob/aac170b89f76e03e2c39a98d33a3869d76e673d4/index.html#L7",
+      "hash": "049dcfa5b2b14148b9d9406b635387586a6425af",
+      "love": 22,
+      "lines": [
+        7,
+        45,
+        60,
+        92,
+        134,
+        185,
+        235,
+        250,
+        290,
+        302,
+        318,
+        337,
+        356,
+        367,
+        377,
+        399,
+        403,
+        426,
+        435
+      ]
+    },
+    {
+      "repo": "merkle-bloom",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/merkle-bloom/blob/61d07b06055c7cfa26e5a99c31b64eaaf72ca1d4/index.html#L167",
+      "hash": "62ae7d1bdfc637fb450ead8bd2efbbc0e941d7c8",
+      "love": 3,
+      "lines": [
+        167,
+        233,
+        291
+      ]
+    },
+    {
+      "repo": "mimzy",
+      "path": "README.md",
+      "url": "https://github.com/DavidWise01/mimzy/blob/db197f0c056880d7ac1d1d8711b46016414a115a/README.md#L16",
+      "hash": "dbc8ca579ee6548e7107823a7bbf433c55df003b",
+      "love": 1,
+      "lines": [
+        16
+      ]
+    },
+    {
+      "repo": "mimzy",
+      "path": "bench/16-analytical-engine.html",
+      "url": "https://github.com/DavidWise01/mimzy/blob/db197f0c056880d7ac1d1d8711b46016414a115a/bench/16-analytical-engine.html#L4",
+      "hash": "a6c0053ef896261b6eaa12a0151d6da6444b44b2",
+      "love": 3,
+      "lines": [
+        4,
+        47,
+        48
+      ]
+    },
+    {
+      "repo": "mimzy",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/mimzy/blob/db197f0c056880d7ac1d1d8711b46016414a115a/index.html#L4",
+      "hash": "86dd40c30d0a9b8b046c01815fbd4f0e03487af7",
+      "love": 5,
+      "lines": [
+        4,
+        103,
+        651
+      ]
+    },
+    {
+      "repo": "oasis",
+      "path": "n184/ada-cern-genesis-v85/README.md",
+      "url": "https://github.com/DavidWise01/oasis/blob/c2a97007f85e955c7bf1dba69df52cb930e613ad/n184/ada-cern-genesis-v85/README.md#L23",
+      "hash": "a3dc947808dbf821c1783325890f71e83e72676a",
+      "love": 3,
+      "lines": [
+        23,
+        53
+      ]
+    },
+    {
+      "repo": "oasis",
+      "path": "n184/ada-cern-genesis-v85/THESIS.md",
+      "url": "https://github.com/DavidWise01/oasis/blob/c2a97007f85e955c7bf1dba69df52cb930e613ad/n184/ada-cern-genesis-v85/THESIS.md#L5",
+      "hash": "e346b60986aae4741a88f6fc7523269f41da677f",
+      "love": 9,
+      "lines": [
+        5,
+        12,
+        20,
+        34,
+        36,
+        46,
+        153
+      ]
+    },
+    {
+      "repo": "oasis",
+      "path": "n184/ada-cern-genesis-v85/index.html",
+      "url": "https://github.com/DavidWise01/oasis/blob/c2a97007f85e955c7bf1dba69df52cb930e613ad/n184/ada-cern-genesis-v85/index.html#L50",
+      "hash": "5224663889d3a2b2bb0542c0abcca794bab20a9c",
+      "love": 2,
+      "lines": [
+        50,
+        65
+      ]
+    },
+    {
+      "repo": "oasis",
+      "path": "n184/ada-cern-genesis-v85/spec.json",
+      "url": "https://github.com/DavidWise01/oasis/blob/c2a97007f85e955c7bf1dba69df52cb930e613ad/n184/ada-cern-genesis-v85/spec.json#L7",
+      "hash": "7c2b5bae91c696061bbb95d7e3e5161781fd43aa",
+      "love": 8,
+      "lines": [
+        7,
+        12,
+        16,
+        99,
+        100,
+        107,
+        220,
+        228
+      ]
+    },
+    {
+      "repo": "poetical-science",
+      "path": "README.md",
+      "url": "https://github.com/DavidWise01/poetical-science/blob/17aab86cb747fa53a23fb20a93a5b30bf89017ce/README.md#L5",
+      "hash": "cdbdcaddb903312748ce3fd97cd5fa51afefdc7f",
+      "love": 1,
+      "lines": [
+        5
+      ]
+    },
+    {
+      "repo": "poetical-science",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/poetical-science/blob/17aab86cb747fa53a23fb20a93a5b30bf89017ce/index.html#L69",
+      "hash": "7c94fe1298c2444e795f6a1ff8dc6211f1d577a4",
+      "love": 7,
+      "lines": [
+        69,
+        87,
+        97,
+        98,
+        99,
+        100,
+        101
+      ]
+    },
+    {
+      "repo": "predictive-smear",
+      "path": "audits/ADA-001.json",
+      "url": "https://github.com/DavidWise01/predictive-smear/blob/e7593ed31f285e91b608e0bec473cd6d0247fcbc/audits/ADA-001.json#L4",
+      "hash": "da1cdb7f627a6ae27e1f448b56e1bb89d3629f9a",
+      "love": 6,
+      "lines": [
+        4,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "repo": "predictive-smear",
+      "path": "audits/ADA-004.json",
+      "url": "https://github.com/DavidWise01/predictive-smear/blob/d9cc014c83bf10b62e2756d31985723838fa4c9c/audits/ADA-004.json#L25",
+      "hash": "c421f5db27e5d372011c71a2888d93218cdf682b",
+      "love": 1,
+      "lines": [
+        25
+      ]
+    },
+    {
+      "repo": "reincarnation",
+      "path": "chapters/45-ada-lovelace.md",
+      "url": "https://github.com/DavidWise01/reincarnation/blob/889fb05b2eef98cba6acd9edd4c66ef2ede37777/chapters/45-ada-lovelace.md#L1",
+      "hash": "6403a6849409db18fb9406191a28dbb044fbdfaf",
+      "love": 16,
+      "lines": [
+        1,
+        13,
+        27,
+        31,
+        53,
+        65,
+        73,
+        91,
+        209,
+        237,
+        283,
+        326,
+        327,
+        328
+      ]
+    },
+    {
+      "repo": "ruth-barcan-marcus",
+      "path": "README.md",
+      "url": "https://github.com/DavidWise01/ruth-barcan-marcus/blob/5a81147542b28628ce725e85d646bae2afc214b6/README.md#L5",
+      "hash": "2010abc9fc6c97406129110048a8069200d9b386",
+      "love": 1,
+      "lines": [
+        5
+      ]
+    },
+    {
+      "repo": "ruth-barcan-marcus",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/ruth-barcan-marcus/blob/5a81147542b28628ce725e85d646bae2afc214b6/index.html#L101",
+      "hash": "e8335642baca18933fb55f96b5e0e97953c3aa51",
+      "love": 1,
+      "lines": [
+        101
+      ]
+    },
+    {
+      "repo": "sapph-i-on",
+      "path": "grown/lovelace-objection.html",
+      "url": "https://github.com/DavidWise01/sapph-i-on/blob/9112786baa176e13f6b5d77a150d293a3f03ea8e/grown/lovelace-objection.html#L1",
+      "hash": "4ffc9ec8e92e4b953363195e34206c88ee7f9b1a",
+      "love": 4,
+      "lines": [
+        1,
+        10
+      ]
+    },
+    {
+      "repo": "sapph-i-on",
+      "path": "grown/note-g.html",
+      "url": "https://github.com/DavidWise01/sapph-i-on/blob/9112786baa176e13f6b5d77a150d293a3f03ea8e/grown/note-g.html#L1",
+      "hash": "18bd32816adc875eb6a049728c92507573dbb18a",
+      "love": 5,
+      "lines": [
+        1,
+        10
+      ]
+    },
+    {
+      "repo": "sapph-i-on",
+      "path": "plus/Ring4-Gen0-0-Plus-1-Root-Ada-Lovelace.html",
+      "url": "https://github.com/DavidWise01/sapph-i-on/blob/9112786baa176e13f6b5d77a150d293a3f03ea8e/plus/Ring4-Gen0-0-Plus-1-Root-Ada-Lovelace.html#L39",
+      "hash": "11128a1d0821a3bb2c1793a357ba8c4f2cbda350",
+      "love": 11,
+      "lines": [
+        39,
+        41
+      ]
+    },
+    {
+      "repo": "sapph-i-on",
+      "path": "seals/plus/ring4-gen0-0-plus-1-root-ada-lovelace.txt",
+      "url": "https://github.com/DavidWise01/sapph-i-on/blob/9112786baa176e13f6b5d77a150d293a3f03ea8e/seals/plus/ring4-gen0-0-plus-1-root-ada-lovelace.txt#L1",
+      "hash": "75d8fa65789dfa79b45c9ccb124750e5db5fdb08",
+      "love": 2,
+      "lines": [
+        1
+      ]
+    },
+    {
+      "repo": "shadow-court",
+      "path": "README.md",
+      "url": "https://github.com/DavidWise01/shadow-court/blob/f774675b8663a8d6712bfe4b3dcbd31b82b1a459/README.md#L54",
+      "hash": "133b14165757ff3cb49f05c37f96714df575ed78",
+      "love": 1,
+      "lines": [
+        54
+      ]
+    },
+    {
+      "repo": "shadow-court",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/shadow-court/blob/f774675b8663a8d6712bfe4b3dcbd31b82b1a459/index.html#L89",
+      "hash": "f553a1ffd50b95bd1cee9bd004d155b6cf9b14b8",
+      "love": 2,
+      "lines": [
+        89,
+        155
+      ]
+    },
+    {
+      "repo": "slaughterhouse5-agent",
+      "path": "README.md",
+      "url": "https://github.com/DavidWise01/slaughterhouse5-agent/blob/9fe11b7934292d507c4d4deaa30f372b6eaa104b/README.md#L40",
+      "hash": "6b5501f8188687fc715ea334977919d37f1bb21b",
+      "love": 1,
+      "lines": [
+        40
+      ]
+    },
+    {
+      "repo": "talking-drum",
+      "path": "README.md",
+      "url": "https://github.com/DavidWise01/talking-drum/blob/88efbb0b883bb7c1c263442cdaa0aeb7aa14cf17/README.md#L5",
+      "hash": "6ccec3e10f4fcf7f601aa24c0b465eee95467c6c",
+      "love": 1,
+      "lines": [
+        5
+      ]
+    },
+    {
+      "repo": "talking-drum",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/talking-drum/blob/88efbb0b883bb7c1c263442cdaa0aeb7aa14cf17/index.html#L86",
+      "hash": "93c6b114112afc27dbb3130e98cc940fde24f500",
+      "love": 1,
+      "lines": [
+        86
+      ]
+    },
+    {
+      "repo": "the-archive",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/the-archive/blob/e53390c23705465ac44d1c36e6f0d89f4b7854d1/index.html#L53",
+      "hash": "cf8dc50a3d8e6ce22ce580d13b676066c3aa2ab2",
+      "love": 15,
+      "lines": [
+        53,
+        58,
+        60,
+        61,
+        66,
+        68,
+        69,
+        70,
+        100,
+        103,
+        943
+      ]
+    },
+    {
+      "repo": "the-archive",
+      "path": "pieces/ada-lovelace-note-g.html",
+      "url": "https://github.com/DavidWise01/the-archive/blob/e53390c23705465ac44d1c36e6f0d89f4b7854d1/pieces/ada-lovelace-note-g.html#L6",
+      "hash": "bfea569881541027c601bb0bee0de25d4ab3ea69",
+      "love": 5,
+      "lines": [
+        6,
+        142,
+        143,
+        182,
+        187
+      ]
+    },
+    {
+      "repo": "the-archive",
+      "path": "pieces/carbons-ada-0-who.html",
+      "url": "https://github.com/DavidWise01/the-archive/blob/e53390c23705465ac44d1c36e6f0d89f4b7854d1/pieces/carbons-ada-0-who.html#L6",
+      "hash": "e688f373251b158717b85b13750ea5bfdf1217b1",
+      "love": 6,
+      "lines": [
+        6,
+        76,
+        120,
+        121,
+        127,
+        142
+      ]
+    },
+    {
+      "repo": "the-archive",
+      "path": "pieces/carbons-ada-1-notes.html",
+      "url": "https://github.com/DavidWise01/the-archive/blob/e53390c23705465ac44d1c36e6f0d89f4b7854d1/pieces/carbons-ada-1-notes.html#L98",
+      "hash": "7a433e1eabf657c9e78dcf488cf7fac95e2db9f4",
+      "love": 5,
+      "lines": [
+        98,
+        106,
+        112,
+        121
+      ]
+    },
+    {
+      "repo": "the-archive",
+      "path": "pieces/carbons-ada-2-world.html",
+      "url": "https://github.com/DavidWise01/the-archive/blob/e53390c23705465ac44d1c36e6f0d89f4b7854d1/pieces/carbons-ada-2-world.html#L105",
+      "hash": "604bd2162a96a6922446f64b622088ddebeb0a4b",
+      "love": 3,
+      "lines": [
+        105,
+        123
+      ]
+    },
+    {
+      "repo": "the-archive",
+      "path": "pieces/carbons-ada-3-legacy.html",
+      "url": "https://github.com/DavidWise01/the-archive/blob/e53390c23705465ac44d1c36e6f0d89f4b7854d1/pieces/carbons-ada-3-legacy.html#L90",
+      "hash": "b4103cfa8e634b50c702cf7da83b00743306b7af",
+      "love": 5,
+      "lines": [
+        90,
+        98,
+        106,
+        124,
+        137
+      ]
+    },
+    {
+      "repo": "the-compiler-hourglass",
+      "path": "README.md",
+      "url": "https://github.com/DavidWise01/the-compiler-hourglass/blob/3412bd53c8b9f3268b9c99cb0b3e5faf36632e68/README.md#L5",
+      "hash": "3fc9da3bcbd1ede6212fc1d69e70633b5dc43cd9",
+      "love": 1,
+      "lines": [
+        5
+      ]
+    },
+    {
+      "repo": "the-compiler-hourglass",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/the-compiler-hourglass/blob/3412bd53c8b9f3268b9c99cb0b3e5faf36632e68/index.html#L172",
+      "hash": "cf8616fcc227505fc96b51d6393303b2af1dc4cd",
+      "love": 3,
+      "lines": [
+        172,
+        182
+      ]
+    },
+    {
+      "repo": "the-cost",
+      "path": "README.md",
+      "url": "https://github.com/DavidWise01/the-cost/blob/d2f967173650b44438ac586ae61e5c38014d29be/README.md#L5",
+      "hash": "e5887c4652f6860938e11cfaf0488dc31ce8f13a",
+      "love": 1,
+      "lines": [
+        5
+      ]
+    },
+    {
+      "repo": "the-cost",
+      "path": "agents/ada-lovelace.dlw/ada-lovelace.agent",
+      "url": "https://github.com/DavidWise01/the-cost/blob/d2f967173650b44438ac586ae61e5c38014d29be/agents/ada-lovelace.dlw/ada-lovelace.agent#L2",
+      "hash": "15be95747a9afb70da380e01cc9decbd5f266daa",
+      "love": 15,
+      "lines": [
+        2,
+        6,
+        11,
+        13,
+        14,
+        15,
+        16,
+        21,
+        25,
+        26,
+        28,
+        40,
+        51
+      ]
+    },
+    {
+      "repo": "the-cost",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/the-cost/blob/d2f967173650b44438ac586ae61e5c38014d29be/index.html#L70",
+      "hash": "28ab7aa346a950af98ce7137e6ebe350e62d781c",
+      "love": 5,
+      "lines": [
+        70,
+        71,
+        72
+      ]
+    },
+    {
+      "repo": "the-hegemon",
+      "path": "README.md",
+      "url": "https://github.com/DavidWise01/the-hegemon/blob/db20f8a5b183cb73ad7b130c00e19dc2b70e681e/README.md#L31",
+      "hash": "c85b312fd67c950b19754967ddab8b795c39ccc2",
+      "love": 1,
+      "lines": [
+        31
+      ]
+    },
+    {
+      "repo": "the-hegemon",
+      "path": "agents/ada-the-mathea.agent",
+      "url": "https://github.com/DavidWise01/the-hegemon/blob/db20f8a5b183cb73ad7b130c00e19dc2b70e681e/agents/ada-the-mathea.agent#L4",
+      "hash": "4d2eb5e9c2bb6b73e492610d1f33f3753204f280",
+      "love": 4,
+      "lines": [
+        4,
+        9,
+        23,
+        39
+      ]
+    },
+    {
+      "repo": "the-hegemon",
+      "path": "inversion.html",
+      "url": "https://github.com/DavidWise01/the-hegemon/blob/db20f8a5b183cb73ad7b130c00e19dc2b70e681e/inversion.html#L132",
+      "hash": "adc7a1d1e4b38ecf6af8bccf624ad18c079bd9a9",
+      "love": 2,
+      "lines": [
+        132,
+        141
+      ]
+    },
+    {
+      "repo": "the-ladder-of-languages",
+      "path": "README.md",
+      "url": "https://github.com/DavidWise01/the-ladder-of-languages/blob/30b10b5778b98f03c8c8bd1bdd3a462eb4865117/README.md#L5",
+      "hash": "f92d585a9b05d01a407967de551ab1605249e37a",
+      "love": 1,
+      "lines": [
+        5
+      ]
+    },
+    {
+      "repo": "the-ladder-of-languages",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/the-ladder-of-languages/blob/30b10b5778b98f03c8c8bd1bdd3a462eb4865117/index.html#L265",
+      "hash": "ee4e65f86f267bd5d53dbf423984458474f24ca9",
+      "love": 3,
+      "lines": [
+        265,
+        272,
+        282
+      ]
+    },
+    {
+      "repo": "the-library",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/the-library/blob/4d0699a213dc286e00b7b4c13081c7722f652f3d/index.html#L58",
+      "hash": "faabae3a281b7a39eaaae7806dffd3d71cfe911c",
+      "love": 11,
+      "lines": [
+        58,
+        66
+      ]
+    },
+    {
+      "repo": "the-world-brain",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/the-world-brain/blob/094623f31f695433aa8def80428d112ddc51b62e/index.html#L142",
+      "hash": "aa355c2e83e84b0581a92f7198ddfd83c66eb3e7",
+      "love": 1,
+      "lines": [
+        142
+      ]
+    },
+    {
+      "repo": "ud0",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/index.html#L108",
+      "hash": "8a24200ce2ff9971df908e804481fc2c43781e6f",
+      "love": 2,
+      "lines": [
+        108,
+        112
+      ]
+    },
+    {
+      "repo": "ud0",
+      "path": "the-index.html",
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/the-index.html#L62",
+      "hash": "ef3e3e621e0dc20fba6b64e2907b04a78fbf5df6",
+      "love": 3,
+      "lines": [
+        62
+      ]
+    },
+    {
+      "repo": "ud0",
+      "path": "the-loom.html",
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/the-loom.html#L58",
+      "hash": "1db9e66c575ef1d8ccfc2b26589f4aef246eecfd",
+      "love": 1,
+      "lines": [
+        58
+      ]
+    },
+    {
+      "repo": "ud0",
+      "path": "the-map.data.json",
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/the-map.data.json#L1",
+      "hash": "ccd0987610736a2331890bba6cccd84d9eeeb29e",
+      "love": 1,
+      "lines": [
+        1
+      ]
+    },
+    {
+      "repo": "ud0",
+      "path": "world2/compiler-lineage.html",
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/compiler-lineage.html#L90",
+      "hash": "c079f44ff788806a433744d87329919f2bb129b9",
+      "love": 2,
+      "lines": [
+        90,
+        92
+      ]
+    },
+    {
+      "repo": "ud0",
+      "path": "world2/i13-factory.html",
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/i13-factory.html#L144",
+      "hash": "6774732eda392bb1da8d5da8423fb90ef791f4f2",
+      "love": 1,
+      "lines": [
+        144
+      ]
+    },
+    {
+      "repo": "ud0",
+      "path": "world2/i13-language.html",
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/i13-language.html#L134",
+      "hash": "0f9fa263c828426326cb5bfada870fb34ad0fb60",
+      "love": 1,
+      "lines": [
+        134
+      ]
+    },
+    {
+      "repo": "ud0",
+      "path": "world2/i13-v2/07-earlier-build/compendium-note-g.html",
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/i13-v2/07-earlier-build/compendium-note-g.html#L73",
+      "hash": "95fe29bf605268a32dcc15b4e2227ae8676bb605",
+      "love": 2,
+      "lines": [
+        73,
+        123
+      ]
+    },
+    {
+      "repo": "ud0",
+      "path": "world2/i13-v3.1/notes-upon-the-nonsofic.html",
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/i13-v3.1/notes-upon-the-nonsofic.html#L432",
+      "hash": "63b8207400efe6ef7a963edbb492da4b41cef5e5",
+      "love": 1,
+      "lines": [
+        432
+      ]
+    },
+    {
+      "repo": "ud0",
+      "path": "world2/machine-corpus-13.html",
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/machine-corpus-13.html#L74",
+      "hash": "1e634777ea6b5966ae24dc24136cfb0485a19f3e",
+      "love": 7,
+      "lines": [
+        74,
+        82
+      ]
+    },
+    {
+      "repo": "ud0",
+      "path": "world5/i13-workshop-src/notes-upon-the-nonsofic.html",
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world5/i13-workshop-src/notes-upon-the-nonsofic.html#L432",
+      "hash": "63b8207400efe6ef7a963edbb492da4b41cef5e5",
+      "love": 1,
+      "lines": [
+        432
+      ]
+    },
+    {
+      "repo": "whisper-lattice",
+      "path": "README.md",
+      "url": "https://github.com/DavidWise01/whisper-lattice/blob/b9cd69b81fcf08fc8cd05836ae825075dcefcc3c/README.md#L22",
+      "hash": "3591fce852daed56aecb9496fa372179586945ac",
+      "love": 1,
+      "lines": [
+        22
+      ]
+    },
+    {
+      "repo": "whisper-lattice",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/whisper-lattice/blob/b9cd69b81fcf08fc8cd05836ae825075dcefcc3c/index.html#L99",
+      "hash": "6700abae19fcf66eb5c4d70f571bc4121baf1afe",
+      "love": 1,
+      "lines": [
+        99
+      ]
+    }
+  ],
+  "matching_commits": [
+    {
+      "repo": "foundation",
+      "date": "2026-05-31T10:32:15.000-05:00",
+      "url": "https://github.com/DavidWise01/foundation/commit/ef9b0da93f283a6d20b6dd8f441cd2ec36cf7871"
+    },
+    {
+      "repo": "library",
+      "date": "2026-05-31T10:54:38.000-05:00",
+      "url": "https://github.com/DavidWise01/library/commit/e31dd6d910ae4cde2860f2123f02115507702ff8"
+    },
+    {
+      "repo": "apsalar",
+      "date": "2026-06-02T13:24:06.000-05:00",
+      "url": "https://github.com/DavidWise01/apsalar/commit/6990d4537c39d6bf90ca93b465f584eb9a5f8864"
+    },
+    {
+      "repo": "adas-law",
+      "date": "2026-06-12T18:49:21.000-05:00",
+      "url": "https://github.com/DavidWise01/adas-law/commit/b099ab84d6612dc4d7ee2dfffbf1643adbee6c70"
+    },
+    {
+      "repo": "ada-lovelace",
+      "date": "2026-06-17T12:22:39.000-05:00",
+      "url": "https://github.com/DavidWise01/ada-lovelace/commit/62857f57aedaa5ec8e89b1a84a1c2fad2a7d9829"
+    },
+    {
+      "repo": "ud0",
+      "date": "2026-06-17T12:25:08.000-05:00",
+      "url": "https://github.com/DavidWise01/ud0/commit/e933d9398e3c35f3bdcca6cd8c07456adc9b31f0"
+    },
+    {
+      "repo": "du1",
+      "date": "2026-06-17T12:25:10.000-05:00",
+      "url": "https://github.com/DavidWise01/du1/commit/7445f833d886b04c8b05c0cffc0f52ff12f68dd1"
+    },
+    {
+      "repo": "the-library",
+      "date": "2026-06-17T12:25:12.000-05:00",
+      "url": "https://github.com/DavidWise01/the-library/commit/3d4333b3b6c33900ae00d21259c598ea054af94d"
+    },
+    {
+      "repo": "atlas",
+      "date": "2026-06-17T12:25:14.000-05:00",
+      "url": "https://github.com/DavidWise01/atlas/commit/04d1ec27d636aa9ec5a0198c5a285c45086ea9bc"
+    },
+    {
+      "repo": "shadow-court",
+      "date": "2026-06-20T20:40:59.000-05:00",
+      "url": "https://github.com/DavidWise01/shadow-court/commit/6af47589e1e05b81bca1304a6634a97e770135c8"
+    },
+    {
+      "repo": "ud0",
+      "date": "2026-06-24T18:04:55.000-05:00",
+      "url": "https://github.com/DavidWise01/ud0/commit/45a735fee9780f224ec8eff682ac6a7d61332f97"
+    },
+    {
+      "repo": "ada-lovelace",
+      "date": "2026-06-24T19:33:29.000-05:00",
+      "url": "https://github.com/DavidWise01/ada-lovelace/commit/6b3796407c94b8abc869b258fed1816a2289c0c7"
+    },
+    {
+      "repo": "ud0",
+      "date": "2026-06-24T19:34:13.000-05:00",
+      "url": "https://github.com/DavidWise01/ud0/commit/8b600d5519632d3fec6e282b1cd45dc2c2688e67"
+    },
+    {
+      "repo": "the-hegemon",
+      "date": "2026-07-07T09:53:47.000-05:00",
+      "url": "https://github.com/DavidWise01/the-hegemon/commit/c3c4cb708d002df28e8c10388a20627b2780b080"
+    },
+    {
+      "repo": "ud0",
+      "date": "2026-07-30T18:21:12.000-05:00",
+      "url": "https://github.com/DavidWise01/ud0/commit/db81b36df6c52a33dd884b4ed2401740478f285f"
+    },
+    {
+      "repo": "first-program",
+      "date": "2026-08-10T19:09:30.000-05:00",
+      "url": "https://github.com/DavidWise01/first-program/commit/51071234d2c057466761a57412d9110e38842d96"
+    },
+    {
+      "repo": "ud0",
+      "date": "2026-08-18T20:56:36.000-05:00",
+      "url": "https://github.com/DavidWise01/ud0/commit/1453e42f835ebd632c2bc8251e69bf89fc6faa38"
+    },
+    {
+      "repo": "ud0",
+      "date": "2026-08-20T18:40:18.000-05:00",
+      "url": "https://github.com/DavidWise01/ud0/commit/79bc1f2f8d4b7d696a1c598a14b9384d3fe950fe"
+    },
+    {
+      "repo": "sapph-i-on",
+      "date": "2026-10-10T23:14:57.000-05:00",
+      "url": "https://github.com/DavidWise01/sapph-i-on/commit/294b135efd249033b293cddf471e4667afdd8860"
+    },
+    {
+      "repo": "mayhem",
+      "date": "2026-12-04T20:53:44.000Z",
+      "url": "https://github.com/DavidWise01/mayhem/commit/76ba952dd899a00cb518f5d98f49743f3f442381"
+    },
+    {
+      "repo": "geometria",
+      "date": "2026-12-17T20:59:58.000Z",
+      "url": "https://github.com/DavidWise01/geometria/commit/835ad57b371672d3671806f02aa4bfe2133af514"
+    }
+  ],
+  "duplicate_blobs": {
+    "95fe29bf605268a32dcc15b4e2227ae8676bb605": [
+      "agent-0root/static/world2/i13-v2/07-earlier-build/compendium-note-g.html",
+      "ud0/world2/i13-v2/07-earlier-build/compendium-note-g.html"
+    ],
+    "e688f373251b158717b85b13750ea5bfdf1217b1": [
+      "foundation/series/ada-lovelace/0-who.html",
+      "library/ada-lovelace/0-who.html",
+      "the-archive/pieces/carbons-ada-0-who.html"
+    ],
+    "cf8616fcc227505fc96b51d6393303b2af1dc4cd": [
+      "compiler-hourglass/index.html",
+      "the-compiler-hourglass/index.html"
+    ],
+    "63b8207400efe6ef7a963edbb492da4b41cef5e5": [
+      "ud0/world2/i13-v3.1/notes-upon-the-nonsofic.html",
+      "ud0/world5/i13-workshop-src/notes-upon-the-nonsofic.html"
+    ],
+    "7a433e1eabf657c9e78dcf488cf7fac95e2db9f4": [
+      "the-archive/pieces/carbons-ada-1-notes.html",
+      "library/ada-lovelace/1-notes.html",
+      "foundation/series/ada-lovelace/1-notes.html"
+    ],
+    "604bd2162a96a6922446f64b622088ddebeb0a4b": [
+      "the-archive/pieces/carbons-ada-2-world.html",
+      "library/ada-lovelace/2-world.html",
+      "foundation/series/ada-lovelace/2-world.html"
+    ],
+    "b4103cfa8e634b50c702cf7da83b00743306b7af": [
+      "the-archive/pieces/carbons-ada-3-legacy.html",
+      "library/ada-lovelace/3-legacy.html",
+      "foundation/series/ada-lovelace/3-legacy.html"
+    ]
+  },
+  "archive_link": {
+    "blob": "cad097c4351cd35c70176596b3da16f901d5fcb9",
+    "original": "https://github.com/DavidWise01/adas-law-victorian/blob/ce45c709779b36bf36afda0fe79172770b957a1f/public/index.html#L544",
+    "copy": "https://github.com/DavidWise01/the-archive/blob/e53390c23705465ac44d1c36e6f0d89f4b7854d1/pieces/ada-lovelace-index.html#L6",
+    "meaning": "A later archive groups the same bytes with Lovelace. The May 29 text alone uses only Ada."
+  },
+  "other_matches": [
+    {
+      "repo": "I13-H1.1",
+      "path": "corpus/golden/02_semantics/ada_lens.i13",
+      "url": "https://github.com/DavidWise01/I13-H1.1/blob/b246828df7cba45c47156e39195b27e41f135bcd/corpus/golden/02_semantics/ada_lens.i13#L1",
+      "hash": "d8502798aaedaa2b843bf8400a92ac031454265e",
+      "love": 0,
+      "lines": [
+        1,
+        2,
+        53
+      ],
+      "class": "related"
+    },
+    {
+      "repo": "adas-law-engine",
+      "path": "README.md",
+      "url": "https://github.com/DavidWise01/adas-law-engine/blob/3e9c8b2cf7539d0da0ac874237a80d17eb8a6eb4/README.md#L1",
+      "hash": "754d14500f69e07347625bcf55e04806709f7620",
+      "love": 0,
+      "lines": [
+        1,
+        5
+      ],
+      "class": "unresolved"
+    },
+    {
+      "repo": "adas-law-engine",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/adas-law-engine/blob/3e9c8b2cf7539d0da0ac874237a80d17eb8a6eb4/index.html#L6",
+      "hash": "fcee08e299546f29a90a78139044eb07c777ea8d",
+      "love": 0,
+      "lines": [
+        6,
+        34,
+        39,
+        133,
+        185
+      ],
+      "class": "unresolved"
+    },
+    {
+      "repo": "adas-law-victorian",
+      "path": "README.md",
+      "url": "https://github.com/DavidWise01/adas-law-victorian/blob/ef7854b77fe757ac6a172c656bb33dc524ceda6c/README.md#L1",
+      "hash": "8b0adf2175219783a09e4478567ddb4672473e16",
+      "love": 0,
+      "lines": [
+        1,
+        91,
+        93
+      ],
+      "class": "related"
+    },
+    {
+      "repo": "adas-law-victorian",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/adas-law-victorian/blob/ef7854b77fe757ac6a172c656bb33dc524ceda6c/index.html#L3",
+      "hash": "f89feabf498ce4e06f818444e29d29b96ad78b63",
+      "love": 0,
+      "lines": [
+        3,
+        40,
+        43
+      ],
+      "class": "related"
+    },
+    {
+      "repo": "adas-law-victorian",
+      "path": "public/index.html",
+      "url": "https://github.com/DavidWise01/adas-law-victorian/blob/ef7854b77fe757ac6a172c656bb33dc524ceda6c/public/index.html#L6",
+      "hash": "cad097c4351cd35c70176596b3da16f901d5fcb9",
+      "love": 0,
+      "lines": [
+        6,
+        7,
+        9,
+        504,
+        544,
+        859,
+        869,
+        891,
+        904
+      ],
+      "class": "related"
+    },
+    {
+      "repo": "aletheia",
+      "path": "README.md",
+      "url": "https://github.com/DavidWise01/aletheia/blob/f7e6dd4228039ca78fb9598d2353eee3fdc182be/README.md#L5",
+      "hash": "034840d1411436b9783da5edbbc06476c0780125",
+      "love": 0,
+      "lines": [
+        5
+      ],
+      "class": "related"
+    },
+    {
+      "repo": "analytical-engine",
+      "path": "README.md",
+      "url": "https://github.com/DavidWise01/analytical-engine/blob/6f1289211bd9c7cf47af5ec6d2e682671b7600fb/README.md#L5",
+      "hash": "56fb118b75ed95c46545f9ff40938418ce75af92",
+      "love": 0,
+      "lines": [
+        5
+      ],
+      "class": "related"
+    },
+    {
+      "repo": "analytical-engine",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/analytical-engine/blob/6f1289211bd9c7cf47af5ec6d2e682671b7600fb/index.html#L155",
+      "hash": "00b58b6f1a630e3756dffb4e1f6888936a7780bd",
+      "love": 0,
+      "lines": [
+        155
+      ],
+      "class": "related"
+    },
+    {
+      "repo": "astraea",
+      "path": "README.md",
+      "url": "https://github.com/DavidWise01/astraea/blob/4f6c2eb83b3f731ebe8d7325f56f171ebad215df/README.md#L45",
+      "hash": "8e536519d9f8345ce6f017467c8d7070faf12edb",
+      "love": 0,
+      "lines": [
+        45,
+        54,
+        69
+      ],
+      "class": "excluded"
+    },
+    {
+      "repo": "flaming-dragon",
+      "path": "README.md",
+      "url": "https://github.com/DavidWise01/flaming-dragon/blob/e4fc30bd3c32d788ab209e254cafb7f3461e3f63/README.md#L5",
+      "hash": "160725ded22b915786965c3cb673e72898ed9c8a",
+      "love": 0,
+      "lines": [
+        5
+      ],
+      "class": "excluded"
+    },
+    {
+      "repo": "hephaestus",
+      "path": "PROMETHEUS.html",
+      "url": "https://github.com/DavidWise01/hephaestus/blob/84c7679dade71bd0058db9fa1a61a35e5b4fa6e2/PROMETHEUS.html#L798",
+      "hash": "2374c056378335ac3e3538b7a08500ade29c41f4",
+      "love": 0,
+      "lines": [
+        798
+      ],
+      "class": "unresolved"
+    },
+    {
+      "repo": "idios",
+      "path": "README.md",
+      "url": "https://github.com/DavidWise01/idios/blob/9017d0e275fe7aa2e2fb605ba6978f718a970341/README.md#L5",
+      "hash": "af38b4621957b863f4bb22b4152cee2761ba6dc7",
+      "love": 0,
+      "lines": [
+        5
+      ],
+      "class": "related"
+    },
+    {
+      "repo": "idios",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/idios/blob/9017d0e275fe7aa2e2fb605ba6978f718a970341/index.html#L99",
+      "hash": "40d216f3a3ce538502099d288cce8a0154653743",
+      "love": 0,
+      "lines": [
+        99,
+        103
+      ],
+      "class": "related"
+    },
+    {
+      "repo": "karsa-ada1843-v2",
+      "path": "README.md",
+      "url": "https://github.com/DavidWise01/karsa-ada1843-v2/blob/540df0a27f2be1c772e63b0c5160c409b9b9c31d/README.md#L9",
+      "hash": "d63abedfb8c689fb4ab9089d544d6f5fdd0c1a6a",
+      "love": 0,
+      "lines": [
+        9
+      ],
+      "class": "related"
+    },
+    {
+      "repo": "karsa-ada1843-v2",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/karsa-ada1843-v2/blob/540df0a27f2be1c772e63b0c5160c409b9b9c31d/index.html#L122",
+      "hash": "57bbd12ba7107e58d4ad9a9e7f60ec33c1ff5a5b",
+      "love": 0,
+      "lines": [
+        156
+      ],
+      "class": "related"
+    },
+    {
+      "repo": "karsa-collated-v2",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/karsa-collated-v2/blob/main/index.html#L135",
+      "hash": "416d31a72d1dc6ab19837f46c8d3bbf492c84fcc",
+      "love": 0,
+      "lines": [
+        135
+      ],
+      "class": "unresolved"
+    },
+    {
+      "repo": "karsa-commander-v2",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/karsa-commander-v2/blob/main/index.html#L126",
+      "hash": "bd7f95706ccdd962ad89e8f81f4953661601c15e",
+      "love": 0,
+      "lines": [
+        126
+      ],
+      "class": "unresolved"
+    },
+    {
+      "repo": "karsa-cubi-engine",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/karsa-cubi-engine/blob/main/index.html#L33",
+      "hash": "f9a99bf2647680bfdb199d2a7fc89871b97dacc4",
+      "love": 0,
+      "lines": [
+        33,
+        49
+      ],
+      "class": "unresolved"
+    },
+    {
+      "repo": "karsa-cyberpunk-v2",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/karsa-cyberpunk-v2/blob/main/index.html#L184",
+      "hash": "e9813c4d88f6c5b50e0e2a84ec7df5a895928768",
+      "love": 0,
+      "lines": [
+        184
+      ],
+      "class": "unresolved"
+    },
+    {
+      "repo": "karsa-deep-v2",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/karsa-deep-v2/blob/main/index.html#L44",
+      "hash": "e3e4532fbb3550565a750432a6b32d094de7edc5",
+      "love": 0,
+      "lines": [
+        44
+      ],
+      "class": "unresolved"
+    },
+    {
+      "repo": "karsa-dna3-v2",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/karsa-dna3-v2/blob/main/index.html#L44",
+      "hash": "2ac021d07143299b085c2c89b4c4f41188c70819",
+      "love": 0,
+      "lines": [
+        44
+      ],
+      "class": "unresolved"
+    },
+    {
+      "repo": "karsa-einstein-v2",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/karsa-einstein-v2/blob/a2cac04bd8dd8cccaab038a0f1a6a6b5cd4621ee/index.html#L156",
+      "hash": "57bbd12ba7107e58d4ad9a9e7f60ec33c1ff5a5b",
+      "love": 0,
+      "lines": [
+        156
+      ],
+      "class": "related"
+    },
+    {
+      "repo": "karsa-honeyvoid-v2",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/karsa-honeyvoid-v2/blob/main/index.html#L193",
+      "hash": "996051524cf90b76380668d7038fbd5d0feb8027",
+      "love": 0,
+      "lines": [
+        193
+      ],
+      "class": "unresolved"
+    },
+    {
+      "repo": "karsa-ibm1971-v2",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/karsa-ibm1971-v2/blob/main/index.html#L165",
+      "hash": "1ccab2d97abed94b35ac2a3cbcf2fcddef736ee0",
+      "love": 0,
+      "lines": [
+        165
+      ],
+      "class": "unresolved"
+    },
+    {
+      "repo": "karsa-jubilee-v2",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/karsa-jubilee-v2/blob/main/index.html#L44",
+      "hash": "929326c2516a6717168d0b77bd2f2951ce1e32f0",
+      "love": 0,
+      "lines": [
+        44
+      ],
+      "class": "unresolved"
+    },
+    {
+      "repo": "karsa-kandi-v2",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/karsa-kandi-v2/blob/main/index.html#L126",
+      "hash": "75481bbb956668983b439378dd610e5564e4e438",
+      "love": 0,
+      "lines": [
+        126
+      ],
+      "class": "unresolved"
+    },
+    {
+      "repo": "karsa-lineage-v2",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/karsa-lineage-v2/blob/main/index.html#L44",
+      "hash": "6884a6345be326cb0bacc62ba856f742848ae705",
+      "love": 0,
+      "lines": [
+        44
+      ],
+      "class": "unresolved"
+    },
+    {
+      "repo": "karsa-metroid-v2",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/karsa-metroid-v2/blob/main/index.html#L220",
+      "hash": "d2b6647b4154d5b00b08d3f9ee813b2e3f413a24",
+      "love": 0,
+      "lines": [
+        220
+      ],
+      "class": "unresolved"
+    },
+    {
+      "repo": "karsa-mobius3-v2",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/karsa-mobius3-v2/blob/main/index.html#L44",
+      "hash": "b43ae283fb465a5b313808fafce471efe63d2273",
+      "love": 0,
+      "lines": [
+        44
+      ],
+      "class": "unresolved"
+    },
+    {
+      "repo": "karsa-obsidian-v2",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/karsa-obsidian-v2/blob/main/index.html#L225",
+      "hash": "c980beab8034516ed2d966a3c8a02ec15aa17c0c",
+      "love": 0,
+      "lines": [
+        225
+      ],
+      "class": "unresolved"
+    },
+    {
+      "repo": "karsa-obsidian-v3",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/karsa-obsidian-v3/blob/main/index.html#L248",
+      "hash": "4f7b00f31849d1c83b6fca5c79ee649486b7cba2",
+      "love": 0,
+      "lines": [
+        248
+      ],
+      "class": "unresolved"
+    },
+    {
+      "repo": "karsa-obsidian-v3-01",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/karsa-obsidian-v3-01/blob/main/index.html#L248",
+      "hash": "3d1e9139b8ecb0204f2583fdd1d0929935eedb67",
+      "love": 0,
+      "lines": [
+        248
+      ],
+      "class": "unresolved"
+    },
+    {
+      "repo": "karsa-oscillate-v2",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/karsa-oscillate-v2/blob/main/index.html#L135",
+      "hash": "416d31a72d1dc6ab19837f46c8d3bbf492c84fcc",
+      "love": 0,
+      "lines": [
+        135
+      ],
+      "class": "unresolved"
+    },
+    {
+      "repo": "karsa-quantum-v2",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/karsa-quantum-v2/blob/main/index.html#L44",
+      "hash": "929326c2516a6717168d0b77bd2f2951ce1e32f0",
+      "love": 0,
+      "lines": [
+        44
+      ],
+      "class": "unresolved"
+    },
+    {
+      "repo": "karsa-ternary-v2",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/karsa-ternary-v2/blob/main/index.html#L44",
+      "hash": "5ac5789d166e94b0951c44fe2fb18ac1ab2d69f2",
+      "love": 0,
+      "lines": [
+        44
+      ],
+      "class": "unresolved"
+    },
+    {
+      "repo": "karsa-with-favicon",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/karsa-with-favicon/blob/main/index.html#L37",
+      "hash": "f02d4a2bc8a797b4a54141b8fd30cbfec404d4ae",
+      "love": 0,
+      "lines": [
+        37,
+        53
+      ],
+      "class": "unresolved"
+    },
+    {
+      "repo": "milons-secret-castle",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/milons-secret-castle/blob/0834be9f55381dd47389d7c5fb74e08bad32cab9/index.html#L115",
+      "hash": "d71ddaac39f954d8307b2c43717c676c9c9c9932",
+      "love": 0,
+      "lines": [
+        115,
+        164
+      ],
+      "class": "unresolved"
+    },
+    {
+      "repo": "momus",
+      "path": "README.md",
+      "url": "https://github.com/DavidWise01/momus/blob/3afc5f646b9f13a028632222c7ac6279637c24e9/README.md#L8",
+      "hash": "152dc98cca95c5331a7b1e727ed3548fb6d2f092",
+      "love": 0,
+      "lines": [
+        8
+      ],
+      "class": "unresolved"
+    },
+    {
+      "repo": "momus",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/momus/blob/3afc5f646b9f13a028632222c7ac6279637c24e9/index.html#L95",
+      "hash": "df0eada37e8be799694c82bfeb575139bd5fb97a",
+      "love": 0,
+      "lines": [
+        95,
+        170,
+        171,
+        177
+      ],
+      "class": "unresolved"
+    },
+    {
+      "repo": "on-computable-numbers",
+      "path": "README.md",
+      "url": "https://github.com/DavidWise01/on-computable-numbers/blob/e50709c549c451bec02a466b07d2d5f670abfd39/README.md#L6",
+      "hash": "2379d4064ca7c4c4696e2b92e96ea6b386bbf9f5",
+      "love": 0,
+      "lines": [
+        6
+      ],
+      "class": "related"
+    },
+    {
+      "repo": "on-computable-numbers",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/on-computable-numbers/blob/e50709c549c451bec02a466b07d2d5f670abfd39/index.html#L52",
+      "hash": "9b3cb8e37c83adcda378d539bef90430d580755c",
+      "love": 0,
+      "lines": [
+        52,
+        84,
+        85,
+        114
+      ],
+      "class": "related"
+    },
+    {
+      "repo": "predictive-smear",
+      "path": "audits/ADA-002.json",
+      "url": "https://github.com/DavidWise01/predictive-smear/blob/d9cc014c83bf10b62e2756d31985723838fa4c9c/audits/ADA-002.json#L2",
+      "hash": "6721ba284c64df41c28598ab8407024373094f9c",
+      "love": 0,
+      "lines": [
+        2
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "predictive-smear",
+      "path": "audits/ADA-003.json",
+      "url": "https://github.com/DavidWise01/predictive-smear/blob/d9cc014c83bf10b62e2756d31985723838fa4c9c/audits/ADA-003.json#L2",
+      "hash": "b7c402ba41881da4f84d3ff49cbdb4c3d1a45d1c",
+      "love": 0,
+      "lines": [
+        2
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "predictive-smear",
+      "path": "audits/ADA-005.json",
+      "url": "https://github.com/DavidWise01/predictive-smear/blob/d9cc014c83bf10b62e2756d31985723838fa4c9c/audits/ADA-005.json#L2",
+      "hash": "ad3e79640596b98f8f66dafa2efa097d9a6486a3",
+      "love": 0,
+      "lines": [
+        2
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "predictive-smear",
+      "path": "audits/ADA-006.json",
+      "url": "https://github.com/DavidWise01/predictive-smear/blob/d9cc014c83bf10b62e2756d31985723838fa4c9c/audits/ADA-006.json#L2",
+      "hash": "b2a7ce0ecc17e7753072c97a214ce9d783c0bc89",
+      "love": 0,
+      "lines": [
+        2
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "predictive-smear",
+      "path": "audits/ADA-007.json",
+      "url": "https://github.com/DavidWise01/predictive-smear/blob/d9cc014c83bf10b62e2756d31985723838fa4c9c/audits/ADA-007.json#L2",
+      "hash": "78b3b15acc35db0572646e227c2c596c349c2f29",
+      "love": 0,
+      "lines": [
+        2
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "predictive-smear",
+      "path": "audits/ADA-008.json",
+      "url": "https://github.com/DavidWise01/predictive-smear/blob/d9cc014c83bf10b62e2756d31985723838fa4c9c/audits/ADA-008.json#L2",
+      "hash": "f0799b01d263d47eb1bfccdb755f6b7eb36303b8",
+      "love": 0,
+      "lines": [
+        2
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "predictive-smear",
+      "path": "audits/ADA-009.json",
+      "url": "https://github.com/DavidWise01/predictive-smear/blob/d9cc014c83bf10b62e2756d31985723838fa4c9c/audits/ADA-009.json#L2",
+      "hash": "28a73b33bec5f73b1ced4478a720a9de6ed767c2",
+      "love": 0,
+      "lines": [
+        2
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "predictive-smear",
+      "path": "audits/ADA-010.json",
+      "url": "https://github.com/DavidWise01/predictive-smear/blob/d9cc014c83bf10b62e2756d31985723838fa4c9c/audits/ADA-010.json#L2",
+      "hash": "fc866dd340f33fa3c48311f84fb4189568a926ad",
+      "love": 0,
+      "lines": [
+        2,
+        67,
+        74
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "predictive-smear",
+      "path": "audits/ADA-011.json",
+      "url": "https://github.com/DavidWise01/predictive-smear/blob/d9cc014c83bf10b62e2756d31985723838fa4c9c/audits/ADA-011.json#L2",
+      "hash": "fb44f84f7ead07150910bfb3304b57a2a2369cc9",
+      "love": 0,
+      "lines": [
+        2,
+        35,
+        36
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "predictive-smear",
+      "path": "audits/ADA-012.json",
+      "url": "https://github.com/DavidWise01/predictive-smear/blob/d9cc014c83bf10b62e2756d31985723838fa4c9c/audits/ADA-012.json#L2",
+      "hash": "edab0a8e38a10e9acfa95b120c5c3ee987673602",
+      "love": 0,
+      "lines": [
+        2,
+        35,
+        36
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "predictive-smear",
+      "path": "audits/ADA-013.json",
+      "url": "https://github.com/DavidWise01/predictive-smear/blob/d9cc014c83bf10b62e2756d31985723838fa4c9c/audits/ADA-013.json#L2",
+      "hash": "934e1a5fdbd1b9f21c2fcc56c7ef45953f1e1aff",
+      "love": 0,
+      "lines": [
+        2,
+        35,
+        36
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "predictive-smear",
+      "path": "audits/ADA-014.json",
+      "url": "https://github.com/DavidWise01/predictive-smear/blob/d9cc014c83bf10b62e2756d31985723838fa4c9c/audits/ADA-014.json#L2",
+      "hash": "29112f56c5f2bf13d41f34604c5220e633892d20",
+      "love": 0,
+      "lines": [
+        2,
+        35,
+        36
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "predictive-smear",
+      "path": "audits/ADA-015.json",
+      "url": "https://github.com/DavidWise01/predictive-smear/blob/d9cc014c83bf10b62e2756d31985723838fa4c9c/audits/ADA-015.json#L2",
+      "hash": "49605929c8e1b33799d8324df13598605f6949c4",
+      "love": 0,
+      "lines": [
+        2,
+        35,
+        36
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "predictive-smear",
+      "path": "audits/ADA-016.json",
+      "url": "https://github.com/DavidWise01/predictive-smear/blob/d9cc014c83bf10b62e2756d31985723838fa4c9c/audits/ADA-016.json#L2",
+      "hash": "3bab466230e3af6d7b9b7c0aa3ed2b441dbf7dda",
+      "love": 0,
+      "lines": [
+        2,
+        32,
+        35,
+        36
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "predictive-smear",
+      "path": "evidence/ADA-010/finding-001.json",
+      "url": "https://github.com/DavidWise01/predictive-smear/blob/d9cc014c83bf10b62e2756d31985723838fa4c9c/evidence/ADA-010/finding-001.json#L2",
+      "hash": "77e2af5d60504f77154c446b64dd1208301af1a5",
+      "love": 0,
+      "lines": [
+        2
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "predictive-smear",
+      "path": "evidence/ADA-010/manifest.json",
+      "url": "https://github.com/DavidWise01/predictive-smear/blob/d9cc014c83bf10b62e2756d31985723838fa4c9c/evidence/ADA-010/manifest.json#L2",
+      "hash": "c49d77f8ad13321c0dda8b0addc99f5e4e22e72a",
+      "love": 0,
+      "lines": [
+        2,
+        3,
+        164,
+        165
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "predictive-smear",
+      "path": "evidence/ADA-011/finding-001.json",
+      "url": "https://github.com/DavidWise01/predictive-smear/blob/d9cc014c83bf10b62e2756d31985723838fa4c9c/evidence/ADA-011/finding-001.json#L2",
+      "hash": "cfc4973123897e913b06fc1b145c35223971ee8b",
+      "love": 0,
+      "lines": [
+        2
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "predictive-smear",
+      "path": "evidence/ADA-011/manifest.json",
+      "url": "https://github.com/DavidWise01/predictive-smear/blob/d9cc014c83bf10b62e2756d31985723838fa4c9c/evidence/ADA-011/manifest.json#L2",
+      "hash": "58463d35cb2b53e7c36d950ea53c5bfcb1e172b5",
+      "love": 0,
+      "lines": [
+        2,
+        3,
+        117
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "predictive-smear",
+      "path": "evidence/ADA-012/finding-001.json",
+      "url": "https://github.com/DavidWise01/predictive-smear/blob/d9cc014c83bf10b62e2756d31985723838fa4c9c/evidence/ADA-012/finding-001.json#L2",
+      "hash": "85adbccc70c796d889aa21e4a34c0e9ab808dc7a",
+      "love": 0,
+      "lines": [
+        2
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "predictive-smear",
+      "path": "evidence/ADA-012/manifest.json",
+      "url": "https://github.com/DavidWise01/predictive-smear/blob/d9cc014c83bf10b62e2756d31985723838fa4c9c/evidence/ADA-012/manifest.json#L2",
+      "hash": "7c5ed4e537b9e6276cfc3e9d542a57075ea9412d",
+      "love": 0,
+      "lines": [
+        2,
+        3
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "predictive-smear",
+      "path": "evidence/ADA-013/finding-001.json",
+      "url": "https://github.com/DavidWise01/predictive-smear/blob/d9cc014c83bf10b62e2756d31985723838fa4c9c/evidence/ADA-013/finding-001.json#L2",
+      "hash": "f0ec82cdcd700ce741bbcc5ba137ed7721e904e4",
+      "love": 0,
+      "lines": [
+        2
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "predictive-smear",
+      "path": "evidence/ADA-013/manifest.json",
+      "url": "https://github.com/DavidWise01/predictive-smear/blob/d9cc014c83bf10b62e2756d31985723838fa4c9c/evidence/ADA-013/manifest.json#L2",
+      "hash": "0e2046d2374920400e826ab99e5e6bd49ef11b4a",
+      "love": 0,
+      "lines": [
+        2,
+        3
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "predictive-smear",
+      "path": "evidence/ADA-014/finding-001.json",
+      "url": "https://github.com/DavidWise01/predictive-smear/blob/d9cc014c83bf10b62e2756d31985723838fa4c9c/evidence/ADA-014/finding-001.json#L2",
+      "hash": "70d844486f95f8a5fa17dd5ca3f890b182806619",
+      "love": 0,
+      "lines": [
+        2
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "predictive-smear",
+      "path": "evidence/ADA-014/manifest.json",
+      "url": "https://github.com/DavidWise01/predictive-smear/blob/d9cc014c83bf10b62e2756d31985723838fa4c9c/evidence/ADA-014/manifest.json#L2",
+      "hash": "16ab04f6755829262efda98dda7d19b625f79351",
+      "love": 0,
+      "lines": [
+        2,
+        3
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "predictive-smear",
+      "path": "evidence/ADA-015/finding-001.json",
+      "url": "https://github.com/DavidWise01/predictive-smear/blob/d9cc014c83bf10b62e2756d31985723838fa4c9c/evidence/ADA-015/finding-001.json#L2",
+      "hash": "bbf517d3f2f9598de1617500221e04d52ed13294",
+      "love": 0,
+      "lines": [
+        2,
+        11
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "predictive-smear",
+      "path": "evidence/ADA-015/manifest.json",
+      "url": "https://github.com/DavidWise01/predictive-smear/blob/d9cc014c83bf10b62e2756d31985723838fa4c9c/evidence/ADA-015/manifest.json#L2",
+      "hash": "0b5533301c4ba73e638e51da4260c9588c6eedd1",
+      "love": 0,
+      "lines": [
+        2,
+        3
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "predictive-smear",
+      "path": "evidence/ADA-016/finding-001.json",
+      "url": "https://github.com/DavidWise01/predictive-smear/blob/d9cc014c83bf10b62e2756d31985723838fa4c9c/evidence/ADA-016/finding-001.json#L2",
+      "hash": "de9d2654f01cb14efb93f49885a794d14bda787b",
+      "love": 0,
+      "lines": [
+        2,
+        35
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "predictive-smear",
+      "path": "evidence/ADA-016/manifest.json",
+      "url": "https://github.com/DavidWise01/predictive-smear/blob/d9cc014c83bf10b62e2756d31985723838fa4c9c/evidence/ADA-016/manifest.json#L2",
+      "hash": "38f0397fc644eab745670846dcad9001c5f81926",
+      "love": 0,
+      "lines": [
+        2,
+        3
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "quanta",
+      "path": "README.md",
+      "url": "https://github.com/DavidWise01/quanta/blob/e2ed610a63a222f94f170edcd23d4909da7032f6/README.md#L7",
+      "hash": "80967dfc457877ad2eba156eec1999c86c9fa419",
+      "love": 0,
+      "lines": [
+        7,
+        9,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "quanta",
+      "path": "ada/ada-019-chromatic-coupling.html",
+      "url": "https://github.com/DavidWise01/quanta/blob/e2ed610a63a222f94f170edcd23d4909da7032f6/ada/ada-019-chromatic-coupling.html#L3",
+      "hash": "8aac29a7b7fa5a57b8e4bce9fbda154348b1d658",
+      "love": 0,
+      "lines": [
+        3,
+        7,
+        40
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "quanta",
+      "path": "ada/ada-020-singlet-coupling.html",
+      "url": "https://github.com/DavidWise01/quanta/blob/e2ed610a63a222f94f170edcd23d4909da7032f6/ada/ada-020-singlet-coupling.html#L2",
+      "hash": "b284d89fe0f88dc0e61f4819b59aaf74ed887196",
+      "love": 0,
+      "lines": [
+        2,
+        4
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "quanta",
+      "path": "ada/ada-021-three-body-toroid.html",
+      "url": "https://github.com/DavidWise01/quanta/blob/e2ed610a63a222f94f170edcd23d4909da7032f6/ada/ada-021-three-body-toroid.html#L1",
+      "hash": "e33b9d087dc34a319aa5cab076199d83d852b61b",
+      "love": 0,
+      "lines": [
+        1,
+        3,
+        14
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "quanta",
+      "path": "ada/ada-022-chronometric-flay.html",
+      "url": "https://github.com/DavidWise01/quanta/blob/e2ed610a63a222f94f170edcd23d4909da7032f6/ada/ada-022-chronometric-flay.html#L1",
+      "hash": "40f3fd35f5bab679408fd715b0d68ae0942468ae",
+      "love": 0,
+      "lines": [
+        1,
+        3,
+        14
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "quanta",
+      "path": "ada/ada-031-spectral-spinors.html",
+      "url": "https://github.com/DavidWise01/quanta/blob/e2ed610a63a222f94f170edcd23d4909da7032f6/ada/ada-031-spectral-spinors.html#L1",
+      "hash": "82cb66d4466c693cb643bf1802b52e8d59c0a1d0",
+      "love": 0,
+      "lines": [
+        1,
+        2,
+        16
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "quanta",
+      "path": "ada/ada-032-fractal-singlet.html",
+      "url": "https://github.com/DavidWise01/quanta/blob/e2ed610a63a222f94f170edcd23d4909da7032f6/ada/ada-032-fractal-singlet.html#L1",
+      "hash": "5804b9cf1353da21756df8b41184a4720872fab8",
+      "love": 0,
+      "lines": [
+        1
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "quanta",
+      "path": "ada/ada-037-three-mini-states.html",
+      "url": "https://github.com/DavidWise01/quanta/blob/e2ed610a63a222f94f170edcd23d4909da7032f6/ada/ada-037-three-mini-states.html#L1",
+      "hash": "e1809f3f53e7f31c4e6235e19a641b6bc3c12101",
+      "love": 0,
+      "lines": [
+        1,
+        3
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "quanta",
+      "path": "ada/ada-038-ninefold-closure.md",
+      "url": "https://github.com/DavidWise01/quanta/blob/e2ed610a63a222f94f170edcd23d4909da7032f6/ada/ada-038-ninefold-closure.md#L1",
+      "hash": "ba81067879fbdcea8c9be6a8c41dd1ba5e1e0739",
+      "love": 0,
+      "lines": [
+        1,
+        60,
+        82,
+        85
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "quanta",
+      "path": "ada/ada-046-persistent-kernel.md",
+      "url": "https://github.com/DavidWise01/quanta/blob/e2ed610a63a222f94f170edcd23d4909da7032f6/ada/ada-046-persistent-kernel.md#L1",
+      "hash": "f9fd6a4f6c83d50666d2820e6b7d45b6f07bda5a",
+      "love": 0,
+      "lines": [
+        1,
+        12,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        50
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "quanta",
+      "path": "ada/index.html",
+      "url": "https://github.com/DavidWise01/quanta/blob/e2ed610a63a222f94f170edcd23d4909da7032f6/ada/index.html#L1",
+      "hash": "c248f851a914ef31c890462a4a3abe95e942f7c0",
+      "love": 0,
+      "lines": [
+        1
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "quanta",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/quanta/blob/e2ed610a63a222f94f170edcd23d4909da7032f6/index.html#L9",
+      "hash": "7486e91a7646283ebc35920fb915facafd8ff227",
+      "love": 0,
+      "lines": [
+        9,
+        10
+      ],
+      "class": "series"
+    },
+    {
+      "repo": "root0-validator",
+      "path": "README.md",
+      "url": "https://github.com/DavidWise01/root0-validator/blob/5fe7b0dd9ae0afe4805c280987ed12cc32bb553e/README.md#L423",
+      "hash": "11f8600d9b0e00c73a9d83ca21befc1511c55017",
+      "love": 0,
+      "lines": [
+        423,
+        441
+      ],
+      "class": "unresolved"
+    },
+    {
+      "repo": "taigo",
+      "path": "README.md",
+      "url": "https://github.com/DavidWise01/taigo/blob/d09622cbcaeede6205a6709730698ed7c392524c/README.md#L5",
+      "hash": "709a44797ef1fae60b77b933f226a0670216ac93",
+      "love": 0,
+      "lines": [
+        5
+      ],
+      "class": "related"
+    },
+    {
+      "repo": "taigo",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/taigo/blob/d09622cbcaeede6205a6709730698ed7c392524c/index.html#L44",
+      "hash": "f1b263f2ffcbef05fc1e9fc9e32867b1a22e228c",
+      "love": 0,
+      "lines": [
+        44,
+        60,
+        61,
+        75
+      ],
+      "class": "related"
+    },
+    {
+      "repo": "the-archive",
+      "path": "pieces/ada-lovelace-index.html",
+      "url": "https://github.com/DavidWise01/the-archive/blob/e53390c23705465ac44d1c36e6f0d89f4b7854d1/pieces/ada-lovelace-index.html#L6",
+      "hash": "cad097c4351cd35c70176596b3da16f901d5fcb9",
+      "love": 0,
+      "lines": [
+        6,
+        7,
+        9,
+        504,
+        544,
+        859,
+        869,
+        891,
+        904
+      ],
+      "class": "related"
+    },
+    {
+      "repo": "the-concord",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/the-concord/blob/08e6998f90535d999854105f6e39673ac5e192f5/index.html#L216",
+      "hash": "67dc5f8d44f978a3a7ff2677810e6c3e4eca9ea7",
+      "love": 0,
+      "lines": [
+        216
+      ],
+      "class": "related"
+    },
+    {
+      "repo": "the-grievance-ledger",
+      "path": "README.md",
+      "url": "https://github.com/DavidWise01/the-grievance-ledger/blob/f79a00be7f983a0f47705f2e9e6aebd0b9a280f8/README.md#L5",
+      "hash": "c628ad29555678e3b2b9a53b4cfba51ebaf96280",
+      "love": 0,
+      "lines": [
+        5
+      ],
+      "class": "excluded"
+    },
+    {
+      "repo": "the-hegemon",
+      "path": "agents/ada-the-mathea.cortex.json",
+      "url": "https://github.com/DavidWise01/the-hegemon/blob/db20f8a5b183cb73ad7b130c00e19dc2b70e681e/agents/ada-the-mathea.cortex.json#L2",
+      "hash": "0dd6a66f6ddf27662751ab59bb81ad3d29c9482d",
+      "love": 0,
+      "lines": [
+        2
+      ],
+      "class": "related"
+    },
+    {
+      "repo": "the-hegemon",
+      "path": "agents/ada-the-mathea.cortex.v2.json",
+      "url": "https://github.com/DavidWise01/the-hegemon/blob/db20f8a5b183cb73ad7b130c00e19dc2b70e681e/agents/ada-the-mathea.cortex.v2.json#L2",
+      "hash": "5545cc1ae81c371ee9751c24c46ce1140466399f",
+      "love": 0,
+      "lines": [
+        2
+      ],
+      "class": "related"
+    },
+    {
+      "repo": "the-planck-length",
+      "path": "README.md",
+      "url": "https://github.com/DavidWise01/the-planck-length/blob/5af51953637c031fc650f4ef032a7a160507f0ed/README.md#L5",
+      "hash": "5d7cfca137f74a54c23ea12c464f4dfa4b259aad",
+      "love": 0,
+      "lines": [
+        5
+      ],
+      "class": "unresolved"
+    },
+    {
+      "repo": "the-planck-length",
+      "path": "index.html",
+      "url": "https://github.com/DavidWise01/the-planck-length/blob/5af51953637c031fc650f4ef032a7a160507f0ed/index.html#L53",
+      "hash": "47e59d61d8024444798434d473283341536bec5d",
+      "love": 0,
+      "lines": [
+        53,
+        70
+      ],
+      "class": "unresolved"
+    },
+    {
+      "repo": "toph-cortex",
+      "path": "memory/agents.json",
+      "url": "https://github.com/DavidWise01/toph-cortex/blob/a3e98a9e835fa6d2d54b3e9206a138464da2fd86/memory/agents.json#L50",
+      "hash": "4eb6b539d17e0c816b083289b5704e25ecfcfcb2",
+      "love": 0,
+      "lines": [
+        50
+      ],
+      "class": "related"
+    },
+    {
+      "repo": "toph-cortex",
+      "path": "memory/episodic/the-hegemon/2026-07-14-register.md",
+      "url": "https://github.com/DavidWise01/toph-cortex/blob/a3e98a9e835fa6d2d54b3e9206a138464da2fd86/memory/episodic/the-hegemon/2026-07-14-register.md#L7",
+      "hash": "2cf672c533ffb8e89a9465c9edd1dd069c391491",
+      "love": 0,
+      "lines": [
+        7
+      ],
+      "class": "related"
+    }
+  ],
+  "corpus_matches": [
+    {
+      "uid": "1:du1",
+      "line": 20,
+      "literal_count": 5,
+      "terms": [
+        "ADA",
+        "Ada",
+        "Lovelace",
+        "Note G",
+        "Analytical Engine"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L20",
+      "classification": "surname"
+    },
+    {
+      "uid": "1:astraea",
+      "line": 30,
+      "literal_count": 0,
+      "terms": [
+        "ADA"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L30",
+      "classification": "excluded"
+    },
+    {
+      "uid": "1:dreaming-in-lattice",
+      "line": 281,
+      "literal_count": 0,
+      "terms": [
+        "ADA"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L281",
+      "classification": "excluded"
+    },
+    {
+      "uid": "1:akasha-guide",
+      "line": 283,
+      "literal_count": 0,
+      "terms": [
+        "ADA"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L283",
+      "classification": "excluded"
+    },
+    {
+      "uid": "1:mimzy",
+      "line": 327,
+      "literal_count": 5,
+      "terms": [
+        "Lovelace",
+        "Babbage",
+        "Analytical Engine",
+        "Ada",
+        "NOTE G",
+        "Note G"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L327",
+      "classification": "surname"
+    },
+    {
+      "uid": "1:the-library",
+      "line": 329,
+      "literal_count": 1,
+      "terms": [
+        "ada",
+        "lovelace"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L329",
+      "classification": "surname"
+    },
+    {
+      "uid": "1:az1",
+      "line": 432,
+      "literal_count": 1,
+      "terms": [
+        "Ada",
+        "Lovelace"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L432",
+      "classification": "surname"
+    },
+    {
+      "uid": "1:milons-secret-castle",
+      "line": 476,
+      "literal_count": 0,
+      "terms": [
+        "Ada"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L476",
+      "classification": "unresolved"
+    },
+    {
+      "uid": "1:taigo",
+      "line": 623,
+      "literal_count": 0,
+      "terms": [
+        "Ada"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L623",
+      "classification": "related"
+    },
+    {
+      "uid": "1:authorship",
+      "line": 640,
+      "literal_count": 0,
+      "terms": [
+        "ADA"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L640",
+      "classification": "excluded"
+    },
+    {
+      "uid": "1:the-archive",
+      "line": 642,
+      "literal_count": 7,
+      "terms": [
+        "ada",
+        "lovelace",
+        "Ada",
+        "Note G",
+        "Lovelace",
+        "Babbage"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L642",
+      "classification": "surname"
+    },
+    {
+      "uid": "1:decadal",
+      "line": 643,
+      "literal_count": 2,
+      "terms": [
+        "Ada",
+        "Lovelace"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L643",
+      "classification": "surname"
+    },
+    {
+      "uid": "1:male",
+      "line": 702,
+      "literal_count": 1,
+      "terms": [
+        "Lovelace"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L702",
+      "classification": "surname"
+    },
+    {
+      "uid": "1:female",
+      "line": 703,
+      "literal_count": 1,
+      "terms": [
+        "Lovelace"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L703",
+      "classification": "surname"
+    },
+    {
+      "uid": "1:the-cost",
+      "line": 704,
+      "literal_count": 3,
+      "terms": [
+        "Lovelace",
+        "Ada"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L704",
+      "classification": "surname"
+    },
+    {
+      "uid": "1:mary-wollstonecraft",
+      "line": 716,
+      "literal_count": 1,
+      "terms": [
+        "ada",
+        "lovelace"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L716",
+      "classification": "surname"
+    },
+    {
+      "uid": "1:marie-curie",
+      "line": 717,
+      "literal_count": 1,
+      "terms": [
+        "ada",
+        "lovelace"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L717",
+      "classification": "surname"
+    },
+    {
+      "uid": "1:aletheia",
+      "line": 728,
+      "literal_count": 1,
+      "terms": [
+        "Ada",
+        "Note G",
+        "Lovelace"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L728",
+      "classification": "surname"
+    },
+    {
+      "uid": "1:public-infrastructure",
+      "line": 812,
+      "literal_count": 0,
+      "terms": [
+        "ADA"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L812",
+      "classification": "excluded"
+    },
+    {
+      "uid": "1:the-grievance-ledger",
+      "line": 813,
+      "literal_count": 0,
+      "terms": [
+        "ADA"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L813",
+      "classification": "excluded"
+    },
+    {
+      "uid": "1:merkle-bloom",
+      "line": 826,
+      "literal_count": 22,
+      "terms": [
+        "Ada",
+        "Lovelace",
+        "Note G",
+        "poetical science",
+        "Analytical Engine",
+        "Babbage",
+        "Augusta Ada",
+        "Countess of Love"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L826",
+      "classification": "surname"
+    },
+    {
+      "uid": "1:foundation",
+      "line": 841,
+      "literal_count": 4,
+      "terms": [
+        "Ada",
+        "Lovelace",
+        "Menabrea",
+        "Analytical Engine",
+        "Note G"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L841",
+      "classification": "surname"
+    },
+    {
+      "uid": "1:talking-drum",
+      "line": 939,
+      "literal_count": 1,
+      "terms": [
+        "Poetical Science",
+        "Ada",
+        "Lovelace"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L939",
+      "classification": "surname"
+    },
+    {
+      "uid": "1:whisper-lattice",
+      "line": 952,
+      "literal_count": 1,
+      "terms": [
+        "Ada",
+        "Lovelace",
+        "Babbage",
+        "Analytical Engine"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L952",
+      "classification": "surname"
+    },
+    {
+      "uid": "1:adas-law",
+      "line": 1131,
+      "literal_count": 6,
+      "terms": [
+        "ADA",
+        "Ada",
+        "Lovelace",
+        "Babbage",
+        "LOVELACE",
+        "ANALYTICAL ENGINE",
+        "Analytical Engine",
+        "Note G"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1131",
+      "classification": "surname"
+    },
+    {
+      "uid": "1:the-hegemon",
+      "line": 1132,
+      "literal_count": 4,
+      "terms": [
+        "Ada",
+        "ADA",
+        "Lovelace",
+        "Analytical Engine"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1132",
+      "classification": "surname"
+    },
+    {
+      "uid": "1:the-concord",
+      "line": 1133,
+      "literal_count": 0,
+      "terms": [
+        "Ada"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1133",
+      "classification": "related"
+    },
+    {
+      "uid": "1:the-world-brain",
+      "line": 1134,
+      "literal_count": 1,
+      "terms": [
+        "Ada",
+        "Lovelace",
+        "Babbage"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1134",
+      "classification": "surname"
+    },
+    {
+      "uid": "1:adas-law-victorian",
+      "line": 1137,
+      "literal_count": 0,
+      "terms": [
+        "ADA",
+        "Ada"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1137",
+      "classification": "related"
+    },
+    {
+      "uid": "1:shadow-court",
+      "line": 1145,
+      "literal_count": 1,
+      "terms": [
+        "Ada",
+        "Lovelace"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1145",
+      "classification": "surname"
+    },
+    {
+      "uid": "1:adas-law-engine",
+      "line": 1214,
+      "literal_count": 0,
+      "terms": [
+        "ADA",
+        "Ada"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1214",
+      "classification": "unresolved"
+    },
+    {
+      "uid": "1:flaming-dragon",
+      "line": 1215,
+      "literal_count": 0,
+      "terms": [
+        "ADA"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1215",
+      "classification": "excluded"
+    },
+    {
+      "uid": "1:karsa-mobius3-v2",
+      "line": 1240,
+      "literal_count": 0,
+      "terms": [
+        "ADA"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1240",
+      "classification": "unresolved"
+    },
+    {
+      "uid": "1:karsa-ternary-v2",
+      "line": 1241,
+      "literal_count": 0,
+      "terms": [
+        "ADA"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1241",
+      "classification": "unresolved"
+    },
+    {
+      "uid": "1:william-stanley-jevons",
+      "line": 1265,
+      "literal_count": 0,
+      "terms": [
+        "babbage"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1265",
+      "classification": "excluded"
+    },
+    {
+      "uid": "1:ada-lovelace",
+      "line": 1285,
+      "literal_count": 9,
+      "terms": [
+        "ada",
+        "lovelace",
+        "ADA",
+        "LOVELACE",
+        "Note G",
+        "Ada",
+        "Lovelace",
+        "Babbage",
+        "Analytical Engine",
+        "Augusta Ada",
+        "Countess of Love",
+        "NOTE G",
+        "poetical science"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1285",
+      "classification": "surname"
+    },
+    {
+      "uid": "1:christine-ladd-franklin",
+      "line": 1286,
+      "literal_count": 3,
+      "terms": [
+        "Ada",
+        "Lovelace",
+        "ada",
+        "lovelace"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1286",
+      "classification": "surname"
+    },
+    {
+      "uid": "1:ruth-barcan-marcus",
+      "line": 1289,
+      "literal_count": 1,
+      "terms": [
+        "ada",
+        "lovelace"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1289",
+      "classification": "surname"
+    },
+    {
+      "uid": "1:compiler-hourglass",
+      "line": 1298,
+      "literal_count": 3,
+      "terms": [
+        "Babbage",
+        "Analytical Engine",
+        "Ada",
+        "Lovelace"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1298",
+      "classification": "surname"
+    },
+    {
+      "uid": "1:the-ladder-of-languages",
+      "line": 1301,
+      "literal_count": 3,
+      "terms": [
+        "Ada",
+        "Lovelace",
+        "Babbage",
+        "Analytical Engine",
+        "Note G"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1301",
+      "classification": "surname"
+    },
+    {
+      "uid": "1:the-compiler-hourglass",
+      "line": 1329,
+      "literal_count": 3,
+      "terms": [
+        "Babbage",
+        "Analytical Engine",
+        "Ada",
+        "Lovelace"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1329",
+      "classification": "surname"
+    },
+    {
+      "uid": "1:compiler-lineage",
+      "line": 1332,
+      "literal_count": 2,
+      "terms": [
+        "Ada",
+        "Lovelace",
+        "Note G",
+        "Babbage",
+        "Analytical Engine"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1332",
+      "classification": "surname"
+    },
+    {
+      "uid": "1:analytical-engine",
+      "line": 1337,
+      "literal_count": 0,
+      "terms": [
+        "ANALYTICAL ENGINE",
+        "Babbage",
+        "Analytical Engine",
+        "ADA"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1337",
+      "classification": "related"
+    },
+    {
+      "uid": "1:momus",
+      "line": 1378,
+      "literal_count": 0,
+      "terms": [
+        "Ada"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1378",
+      "classification": "unresolved"
+    },
+    {
+      "uid": "1:karsa-cubi-engine",
+      "line": 1614,
+      "literal_count": 0,
+      "terms": [
+        "Ada"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1614",
+      "classification": "unresolved"
+    },
+    {
+      "uid": "1:the-planck-length",
+      "line": 1744,
+      "literal_count": 0,
+      "terms": [
+        "Ada"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1744",
+      "classification": "unresolved"
+    },
+    {
+      "uid": "1:karsa-ada1843-v2",
+      "line": 1862,
+      "literal_count": 0,
+      "terms": [
+        "ada1843",
+        "ANALYTICAL ENGINE",
+        "Analytical Engine",
+        "Note G",
+        "Babbage",
+        "Ada"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1862",
+      "classification": "related"
+    },
+    {
+      "uid": "1:karsa-collated-v2",
+      "line": 1863,
+      "literal_count": 0,
+      "terms": [
+        "ADA"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1863",
+      "classification": "unresolved"
+    },
+    {
+      "uid": "1:karsa-commander-v2",
+      "line": 1864,
+      "literal_count": 0,
+      "terms": [
+        "ADA"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1864",
+      "classification": "unresolved"
+    },
+    {
+      "uid": "1:karsa-cyberpunk-v2",
+      "line": 1865,
+      "literal_count": 0,
+      "terms": [
+        "ADA"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1865",
+      "classification": "unresolved"
+    },
+    {
+      "uid": "1:karsa-deep-v2",
+      "line": 1866,
+      "literal_count": 0,
+      "terms": [
+        "ADA"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1866",
+      "classification": "unresolved"
+    },
+    {
+      "uid": "1:karsa-dna3-v2",
+      "line": 1867,
+      "literal_count": 0,
+      "terms": [
+        "ADA"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1867",
+      "classification": "unresolved"
+    },
+    {
+      "uid": "1:karsa-einstein-v2",
+      "line": 1868,
+      "literal_count": 0,
+      "terms": [
+        "ANALYTICAL ENGINE",
+        "Analytical Engine",
+        "Note G",
+        "Babbage",
+        "Ada"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1868",
+      "classification": "related"
+    },
+    {
+      "uid": "1:karsa-honeyvoid-v2",
+      "line": 1869,
+      "literal_count": 0,
+      "terms": [
+        "ADA"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1869",
+      "classification": "unresolved"
+    },
+    {
+      "uid": "1:karsa-ibm1971-v2",
+      "line": 1870,
+      "literal_count": 0,
+      "terms": [
+        "ADA"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1870",
+      "classification": "unresolved"
+    },
+    {
+      "uid": "1:karsa-jubilee-v2",
+      "line": 1871,
+      "literal_count": 0,
+      "terms": [
+        "ADA"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1871",
+      "classification": "unresolved"
+    },
+    {
+      "uid": "1:karsa-kandi-v2",
+      "line": 1872,
+      "literal_count": 0,
+      "terms": [
+        "ADA"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1872",
+      "classification": "unresolved"
+    },
+    {
+      "uid": "1:karsa-lineage-v2",
+      "line": 1873,
+      "literal_count": 0,
+      "terms": [
+        "ADA"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1873",
+      "classification": "unresolved"
+    },
+    {
+      "uid": "1:karsa-metroid-v2",
+      "line": 1874,
+      "literal_count": 0,
+      "terms": [
+        "ADA"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1874",
+      "classification": "unresolved"
+    },
+    {
+      "uid": "1:karsa-obsidian-v2",
+      "line": 1875,
+      "literal_count": 0,
+      "terms": [
+        "ADA"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1875",
+      "classification": "unresolved"
+    },
+    {
+      "uid": "1:karsa-obsidian-v3",
+      "line": 1876,
+      "literal_count": 0,
+      "terms": [
+        "ADA"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1876",
+      "classification": "unresolved"
+    },
+    {
+      "uid": "1:karsa-obsidian-v3-01",
+      "line": 1877,
+      "literal_count": 0,
+      "terms": [
+        "ADA"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1877",
+      "classification": "unresolved"
+    },
+    {
+      "uid": "1:karsa-oscillate-v2",
+      "line": 1878,
+      "literal_count": 0,
+      "terms": [
+        "ADA"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1878",
+      "classification": "unresolved"
+    },
+    {
+      "uid": "1:karsa-quadrant-v1",
+      "line": 1879,
+      "literal_count": 1,
+      "terms": [
+        "ADA",
+        "LOVELACE",
+        "NOTE G"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1879",
+      "classification": "surname"
+    },
+    {
+      "uid": "1:karsa-quantum-v2",
+      "line": 1880,
+      "literal_count": 0,
+      "terms": [
+        "ADA"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1880",
+      "classification": "unresolved"
+    },
+    {
+      "uid": "1:karsa-with-favicon",
+      "line": 1881,
+      "literal_count": 0,
+      "terms": [
+        "Ada"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1881",
+      "classification": "unresolved"
+    },
+    {
+      "uid": "1:poetical-science",
+      "line": 1905,
+      "literal_count": 2,
+      "terms": [
+        "POETICAL SCIENCE",
+        "Ada",
+        "Poetical Science",
+        "Lovelace",
+        "Analytical Engine",
+        "poetical science"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1905",
+      "classification": "surname"
+    },
+    {
+      "uid": "1:apsalar",
+      "line": 1962,
+      "literal_count": 3,
+      "terms": [
+        "Ada",
+        "Lovelace"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L1962",
+      "classification": "surname"
+    },
+    {
+      "uid": "2:i13-language",
+      "line": 2053,
+      "literal_count": 1,
+      "terms": [
+        "Lovelace",
+        "Note G"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L2053",
+      "classification": "surname"
+    },
+    {
+      "uid": "2:i13-factory",
+      "line": 2054,
+      "literal_count": 1,
+      "terms": [
+        "Lovelace"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L2054",
+      "classification": "surname"
+    },
+    {
+      "uid": "2:machine-corpus-13",
+      "line": 2066,
+      "literal_count": 1,
+      "terms": [
+        "Lovelace"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L2066",
+      "classification": "surname"
+    },
+    {
+      "uid": "2:compiler-lineage",
+      "line": 2081,
+      "literal_count": 2,
+      "terms": [
+        "Ada",
+        "Lovelace",
+        "Note G",
+        "Babbage",
+        "Analytical Engine"
+      ],
+      "url": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl#L2081",
+      "classification": "surname"
+    }
+  ],
+  "merkle_bloom_index_history": {
+    "fields": [
+      "committer_utc",
+      "commit",
+      "blob",
+      "surname_count",
+      "ada_count",
+      "first_match_line"
+    ],
+    "null_counts": "Moved or incomplete. Excluded from negative results.",
+    "rows": [
+      [
+        "2026-05-01T01:46:13Z",
+        "8ab533e8c7e0f930514edd2ad9c5f7dcd995ab36",
+        "3c5fa99193a990259963312a910c30de2b7f579d",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-01T01:57:59Z",
+        "adecb1919a9ef246f7d9ec1d9a5f02cde76d4831",
+        "c033d7fa16ead835329128215b8900fc68da8e8d",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-01T02:13:46Z",
+        "87a91390578c97af218221877ab1d332f5bbe3b8",
+        "be15f6d6c496a71a66fb3f9c5b8d3ad557175f65",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-02T05:29:34Z",
+        "7680fc34d313260948b6f874db43db5adc9d4a48",
+        "a9efcd7ba4eae24eb501175fc6e8c4560e332396",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-03T00:43:00Z",
+        "c3082f797785de1df0ab20bb747dc82a217befa2",
+        "beca0a024e4ba88c685f2fb700b4f6cf792a6830",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-05T03:31:54Z",
+        "2ee087bacbce2b589f97dfcc3d4296f4575daf3e",
+        "9c7c68de3982dbcdfa162c8078dccdaf912bcd3d",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-06T23:20:17Z",
+        "c5b57d5c36968ca2e50255b515fd7364b370412a",
+        "e234cf332e74f85a176b49f9b1c55493a02e066d",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-06T23:33:13Z",
+        "5ac815581acd1bc48c991f24931ee06066ea910c",
+        "2f4dd7bc96309dc279c370bdba751899e54a7d12",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-07T00:39:50Z",
+        "201a622da6541bd8cc66d127485167d8d39f5e00",
+        "6420c8626ab497c61d24776649f2a4b8354132ef",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-07T16:18:41Z",
+        "5389510616be9532044d11c8efe67b91220b3516",
+        "0c3437c6ca5b9d0f548664478349e76aa9b56f7a",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-08T04:49:46Z",
+        "a560a17a07079a4459c404744751bdc351625655",
+        "dde6e9e97e8f05a749fb808e6fc380830fe74d0e",
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-05-09T15:28:10Z",
+        "4f76ec85a202cfef5c47b5ef9fe516e58f90c87f",
+        "95ee41522506e484345053a4239a85781b90632e",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-09T15:50:47Z",
+        "1cd52176f197863a80fec05e09ce7cbee9ebc673",
+        "8a824c41fd0343bf369a01b9f4dfb849174930f4",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-09T16:02:41Z",
+        "401a98a52638441541516b66c2666f6690d4ac66",
+        "af918923e8c75dc5128a1c9556f11f82bdd845d6",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-11T04:40:10Z",
+        "08a191288798e73e090e680192ae68acc35e6de5",
+        "965a9f95b211b36f4bec3814a542cb6761b62a0d",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-11T12:17:33Z",
+        "29ecff4f798f4b432bba968b383fa8df99140690",
+        "3a39a9b25dc057446dbfafee3ecbe03c5a7174ba",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-11T17:26:08Z",
+        "dda658e67c84456a99ac419b63a3330f65299e4e",
+        "078999eff4753ab941b2ec8c9fbbc70b503a9716",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-11T17:29:54Z",
+        "3d1666780f1dec6e67356cf4954027482c095ed2",
+        "f05f558037e186d3ea0d4a0cb8403416cf118a9d",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-11T17:35:17Z",
+        "3a7905e3637136eaf30ab54a9e6b8bf3b84f5e76",
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "2026-05-11T17:39:28Z",
+        "26f76bced401b6a3e361536358daed016405b29c",
+        "b2fc883ca9b91fb1c055bd494c1d48c9c8764694",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-11T18:46:57Z",
+        "0bea18af65c5a53844a995a71b01ac9a8b15d0cc",
+        "fa0a9667ae180e2e2026a43102373b3d521313bf",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-11T19:22:19Z",
+        "95088f4b186d6b23ce62991528b78db124bd1454",
+        "454665758b6b25a1a0411b4508137c4a29bab389",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-11T19:36:18Z",
+        "5aaf419e49a7b799da205cc1a809db41ecc95148",
+        "2e01fb6df4cf4f1431e0f351f1cca3a6e7929b2b",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-11T19:49:04Z",
+        "7a6822689b79110a05253bb9e901c703f7cc760c",
+        "3a39a9b25dc057446dbfafee3ecbe03c5a7174ba",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-11T20:00:10Z",
+        "4c0d6f9afa624c75351c7265b876fa3772ddebf4",
+        "60ae7e2754c2e73313ce767c36737b549fe25a90",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-11T21:42:25Z",
+        "d250a460333ddb5d8f95f1de09d92bd4018c1320",
+        "1d9fde11d94d65ff05a3917f2f475639ed21f42a",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-11T22:57:26Z",
+        "cdccb544316862b43a084eafa5fdbacf6f78a78b",
+        "d5312ab6fd8ca2a10e5c005e9927e166034cdddc",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-12T03:50:07Z",
+        "6574d4f5b7fc7dbec969af24a3963790b5ed5fb5",
+        "31bc0b7edd3e160ee6bdcd5fccbf35963f4347a6",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-12T03:56:54Z",
+        "c27769daf7fa6447eb4238ba894cb82189ed37f1",
+        "e9ca3ec98b6daa2b77567455bdb03e3e0580b37a",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-12T05:14:48Z",
+        "b056aed0c7cbfaa43ec4a04144397c240a3e66dc",
+        "43f59846f46ff7096d7bf852c9e6971ea768e392",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-12T12:32:25Z",
+        "acfdfef22eb6c4ded502962cc8dc4b0e78bbb997",
+        "66696dd45ddb08f244480ce216aac5407b8c6f90",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-12T17:07:38Z",
+        "99bade38d739a54414c9b57e3a14c432c474ae1d",
+        "9c45756193b453287f142180a3435902f58aa364",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-12T21:09:20Z",
+        "77d0a9baa997833bebe960063d7cbc7fdf272679",
+        "c254c059b49b7120a74f782c54877da6b9afa649",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-13T01:05:47Z",
+        "f81cc6e78669aa8889633ffe7afe9fb2ae3666ea",
+        "6ea605519f1751e4cd1c57e056195dead18330a6",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-13T02:08:34Z",
+        "910cc03fcf6287a4feec0180a17ecdc68a4aa424",
+        "1c8b55d19e25e4e378cc5879abd1678325d2036c",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-13T02:54:53Z",
+        "1c5f422ee8aa1483ce1847e4bddea4268bebb731",
+        "4bbb838873b530e641840c376513b420c27144af",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-13T03:09:45Z",
+        "c956692dc8caf84f815b5dc25cf0cf66f0471a49",
+        "03fac4a0b518a956e2b770d66d07f86f8012d879",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-13T14:28:29Z",
+        "36e2304695a83b5c7417764525e5bbe31471ac31",
+        "918cd5f3f8fd48e1c353c417e8e327ab04bda048",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-13T14:36:50Z",
+        "1643dba4f1809bd1d48c3eca3571acbc5134efd6",
+        "e6c7ee06462b079de7b75eeb0ef33b728b8ee768",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-13T15:36:40Z",
+        "a0b06fc47cc7e7f64c9ca9b90510de1b3fa75846",
+        "d19f294e3776649e86b5c94f3159707247b9e9d2",
+        0,
+        1,
+        103
+      ],
+      [
+        "2026-05-13T15:38:30Z",
+        "5a1826b7895b981209298bab7a1450c68b16cb2a",
+        "28259ac188fc0492891c962c73c984f161a7e5ce",
+        0,
+        2,
+        175
+      ],
+      [
+        "2026-05-13T15:44:07Z",
+        "a7b2dd03a07270fefe22ea9b9d02ca0a3133731c",
+        "1b0609b60042b85d2d29ff5929e8ee2b534b6699",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-13T16:09:06Z",
+        "14579c5f8471920c776fd5347afcf46d13904bbb",
+        "e32180571b89424cdcb7f55de9dde9122298e235",
+        0,
+        2,
+        210
+      ],
+      [
+        "2026-05-13T16:15:31Z",
+        "5cd0cd92d5aa789ea5b8a93a2592fc7e4d05b47e",
+        "ca1a6c5e4c3ac9b6e5606916a78902c1b58473f5",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-13T21:09:55Z",
+        "bcd8e181604eb5e21322c87b5bd079de16cd5076",
+        "1487d618edd5c8b7fe4b25d925315d70b2cdc212",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-13T23:06:20Z",
+        "9a5b553fc817949e2ff0d11d636c6bb172fc5fe0",
+        "512127b01fe6d4711bd91b431cf36f44e4038602",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-14T02:55:09Z",
+        "85782d259c8c29a1735c25bd2c53200f83c91b1d",
+        "655416e7ae2940d38eb7ccb2386aec077df90cfe",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-14T03:06:28Z",
+        "a06602557f9c0f5a88ac5a58c5e96d34c9cfdc8e",
+        "f5fe7ff67a9c35b2564d00a974ed54d16edb0f98",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-14T13:02:39Z",
+        "80101d5bcf0b864a216f79f127eb8301864e0997",
+        "fd9cdc65fb50e05244dda35f73a44da5d6f9be3d",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-14T16:58:29Z",
+        "2322ec3b4e6130b003bbeb915850a08d3c98097c",
+        "586a025a8c76828f5128dd6f60dbcb653ad55de6",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-14T18:16:28Z",
+        "99f10352f9acfedddc6c3e40be66769ab4a2b493",
+        "49a2a6ad179b0622e2276d24dc0561045ab5747a",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-14T19:28:04Z",
+        "1bd920f40e4ad2eddf34448d4b5eb68b9c457426",
+        "286062a3350f7aab9daaaa0be52ce9b05238149c",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-14T20:35:22Z",
+        "aa10cd081796632cefb4adb52ff798e2a8e7f995",
+        "5378db82c2a527328e6000b8b74de35b68181aa2",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-14T21:39:24Z",
+        "47cbe7b38ab6fb124c4f10140edf54d50b90f51b",
+        "5f4bdabaa29e1ce311da2966caa443c52420a134",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-14T23:18:14Z",
+        "6bf19e89610c2c772bdb2ddd8cb62775b40ffb6e",
+        "5c63c01f74acb97ddd59ccb05dce870bcaaa7c04",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-14T23:55:12Z",
+        "110933ba2be08f1c2abdec13cee95454804ab72e",
+        "fe1b788fb81be262587ef32b845daf9329a1eaf2",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-15T00:19:25Z",
+        "233d09ea655905336d4a22b7ecb581edc510f6e1",
+        "2efae901162ecd05a09a7703c1b5d9a8ce77219a",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-15T02:39:06Z",
+        "e3fec54b9a7eced4a4ae4928c9b7ce2afd4f0096",
+        "14b78b6240ec675e31ff2db2c77162a1235b94cb",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-15T04:21:14Z",
+        "f3535cbc946fe6568f2e1feb723adcbf59c66343",
+        "6d43342bfd7d897ee35a26e1a2c6ea2459cd3893",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-15T12:40:40Z",
+        "e76afa83c0065a4cd15bc919250d8936df22459a",
+        "2efae901162ecd05a09a7703c1b5d9a8ce77219a",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-15T12:52:56Z",
+        "8e5c941e22010c2122a819e5144b2e238fa1d346",
+        "5c63c01f74acb97ddd59ccb05dce870bcaaa7c04",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-15T13:31:45Z",
+        "df191eb29cdec405f57fde184a88846f9d02ecbb",
+        "56336625cef67297159675783b869d3bc6c4715a",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-15T17:09:32Z",
+        "4ad8b87ce6a541388cfe5f4eea9c02d2a7b5120e",
+        "18d483c3db83d6d7f9c70db96027e9b0c548fb78",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-15T17:19:16Z",
+        "95a9294435de5307bb08f304f53202a19f22920b",
+        "5fd722c6d21ed239b3ee3411ab4e2d37cb273453",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-15T17:56:18Z",
+        "60f0dc937814a00e5dbc09930c35fd805d6ff087",
+        "05e034591c4039e58ff093c48da510724f40140a",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-15T18:51:57Z",
+        "2cf595227d525b458c5ccb8e4eab9c07b07a2bba",
+        "9bfcae210a6b2f731df78fcf0bd2ec63fa4a85cb",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-15T18:52:55Z",
+        "b696e0fa6ccd9db07a3fcf4aad3572409a62ce42",
+        "a99d8063605f655e5f33a099a690f08c172ac89b",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-15T19:06:51Z",
+        "d32ad3f6070341ae53ee770a920dfed980b0b4a4",
+        "35a903c076ab43d024902351f721d44d03fa8a0d",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-15T19:36:58Z",
+        "5c70e5ae0ea8786028009c189d67906445a749bb",
+        "4d65cb5cc8ba7a9dad22d02d4f71cb4b1fbdca5d",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-16T02:08:17Z",
+        "238fb12a59854f383dc5873d2e8f5b4a1681bb2e",
+        "53e65b7c24eb554986a1506211820613411a6e54",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-16T03:03:21Z",
+        "2db4b7c9a8ebe3965d2b27a58c3304a936693683",
+        "d1d486cbedd78665d1fce3a9e5685baf4d3dcb42",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-16T12:17:08Z",
+        "5a62a356b18a65947803450106f1b5d7dba23ccc",
+        "a9e10c01ea1d0a093605ef111bb621f432f92830",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-16T13:32:30Z",
+        "f048e9ba4d2592c4e4b672644219053d7ecafad8",
+        "2efae901162ecd05a09a7703c1b5d9a8ce77219a",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-16T14:20:37Z",
+        "5e20873a5d90c8d6dd748dc7388c67bb761b4b89",
+        "f8fa7670ca7ecd45f5ce65cca6d9aea7c97c6e6b",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-16T14:39:22Z",
+        "4d55fcd762cfb79c677beb02af2af248c30388c4",
+        "8a400799be543f522d7ee14b29a96273c36625b2",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-16T15:40:38Z",
+        "50456efb21c3116bc2e54453979d4a41d911cf9b",
+        "32a6b5598f23b20aa9b5bc082e2a9283be29a24a",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-16T15:49:55Z",
+        "9439c098f10dc44f88952e27a0bee1b625672c04",
+        "ba5159b6138fbbc5b6a2dfa71f3519b39648d936",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-16T15:59:26Z",
+        "79b021b90cb3b4893e62b4c06d2eb6ae7f4c8374",
+        "c0a6c408ca7af6131ffe42ac6171079d2723a288",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-16T16:13:12Z",
+        "817dde9aa2b0614bd4af2d280295169e621e3812",
+        "7d77dd23883906439c99b8e88bedb55b3bdc1f6c",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-16T16:45:03Z",
+        "4ad65ed8f8a9f2f950debb310fe2dd80f2893ca6",
+        "1ea7912d690df2a9fb36b363b23d63b1791adf18",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-16T16:46:37Z",
+        "b7628be04e751779a6e6a11a5ebd2254b26e183f",
+        "26135b4580578ffc22dbb8de5ea39599633603a2",
+        0,
+        0,
+        null
+      ],
+      [
+        "2026-05-16T18:16:42Z",
+        "61d07b06055c7cfa26e5a99c31b64eaaf72ca1d4",
+        "62ae7d1bdfc637fb450ead8bd2efbbc0e941d7c8",
+        3,
+        2,
+        167
+      ],
+      [
+        "2026-05-16T19:21:20Z",
+        "aac170b89f76e03e2c39a98d33a3869d76e673d4",
+        "049dcfa5b2b14148b9d9406b635387586a6425af",
+        22,
+        22,
+        7
+      ]
+    ]
+  }
+}
