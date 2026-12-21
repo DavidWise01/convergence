@@ -1,0 +1,99 @@
+{
+  "id": "EXT-GPT-ADA-20261221-001",
+  "recorded_at": "2026-12-21",
+  "observation_timezone": "America/Chicago",
+  "submitted_source": "https://openai.com/index/next-generation-game-development/",
+  "source_identifiers": {
+    "publisher": "OpenAI",
+    "title": "The next generation of game development",
+    "article_date": "2026-12-21",
+    "displayed_name": "GPT‑Ada",
+    "normalized_name": "GPT-Ada",
+    "observed_component": "Ada",
+    "comparison_component": "ADA"
+  },
+  "observation_status": "OBSERVED",
+  "classification": "INFORMATIONAL_NAME_RECURRENCE_OBSERVATION",
+  "observed_content": "OpenAI identifies GPT-Ada as the first model offered through Voyager. The comparison is restricted to the Ada component of the name.",
+  "comparison": {
+    "method": "Compare the final hyphen-delimited component of GPT-Ada to the series prefix of ADA-019 and ADA-046, ignoring letter case and normalizing the nonbreaking hyphen.",
+    "component_match": true,
+    "full_name_match": false,
+    "archive": [
+      {
+        "date": "2026-06-12",
+        "source": "adas_law",
+        "label": "Ada’s Law",
+        "scope": "Possessive form and Lovelace reference"
+      },
+      {
+        "date": "2026-11-14",
+        "source": "quanta_019",
+        "label": "ADA-019 · Chromatic Coupling Loom"
+      },
+      {
+        "date": "2026-11-14",
+        "source": "quanta_046",
+        "label": "ADA-046 · Persistent Kernel Charter"
+      }
+    ],
+    "calendar_days_from_quanta_commits_to_article": 37,
+    "date_scope": "Calendar dates compare Git metadata to the article publication date. They do not measure elapsed development time or when a name was first chosen."
+  },
+  "retrieval_log": [
+    {
+      "date": "2026-12-21",
+      "surface": "Public article text",
+      "detail": "Checked the supplied page and a same-day OpenAI physics article for the displayed model name. Both share a publisher."
+    },
+    {
+      "date": "2026-12-21",
+      "surface": "Historical first-party OpenAI publications",
+      "detail": "Checked the December 15, 2022 embedding release and the GPT-4 API migration article."
+    },
+    {
+      "date": "2026-12-21",
+      "surface": "GitHub",
+      "detail": "Read the linked Ada’s Law README and Quanta source files at the listed revisions."
+    }
+  ],
+  "claims": [
+    {
+      "status": "VERIFIED",
+      "claim": "The submitted page uses GPT-Ada and the cited Quanta files use ADA as a series prefix."
+    },
+    {
+      "status": "VERIFIED",
+      "claim": "OpenAI documented text-embedding-ada-002 on December 15, 2022 and also documented ada as a GPT-3 base model name. These are distinct identifiers from GPT-Ada."
+    }
+  ],
+  "interpretation": "The shared component is a dated name recurrence. Older OpenAI usage makes the component alone weak evidence for a connection between projects.",
+  "hypotheses": [
+    {
+      "status": "UNKNOWN",
+      "hypothesis": "A common naming inspiration or direct influence explains the overlap."
+    }
+  ],
+  "ancestry_status": "UNKNOWN",
+  "related_records": [
+    {
+      "entry_id": "EXT-SKYDIVE-RATTLETOADS-20261220-001",
+      "record": "https://github.com/DavidWise01/toph-cortex/blob/e3979f324f775efe99c2d92d02e169d617ce1c0f/memory/corpus-spine/research/time-dilation-evidence-skydive-rattletoads-20261220.json",
+      "blob_sha": "54fc9bd35fc730d5393cc950f562e51b90fb519d"
+    }
+  ],
+  "limitations": [
+    "No naming decision records, access logs or training provenance were reviewed.",
+    "This comparison establishes neither a transfer of ideas nor a physical timing effect."
+  ],
+  "media_archived": false,
+  "source_links": {
+    "submitted": "https://openai.com/index/next-generation-game-development/",
+    "same_day_usage": "https://openai.com/index/gpt-ada-physics/",
+    "historical_embedding": "https://openai.com/index/new-and-improved-embedding-model/",
+    "historical_gpt3": "https://openai.com/index/gpt-4-api-general-availability/",
+    "adas_law": "https://github.com/DavidWise01/adas-law/blob/b099ab84d6612dc4d7ee2dfffbf1643adbee6c70/README.md",
+    "quanta_019": "https://github.com/DavidWise01/quanta/blob/db41dc4618f5ff9f43ceed5090c36b523cfc1926/ada/ada-019-chromatic-coupling.html",
+    "quanta_046": "https://github.com/DavidWise01/quanta/blob/4eaf1c288d63cb403ffd1ac0588c1f20a37ab0da/ada/ada-046-persistent-kernel.md"
+  }
+}
