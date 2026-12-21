@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cinnamon 02 · When authority became agency</title>
+<style>
+body{background:#10171c;color:#f7f1e4;max-width:760px;margin:auto;padding:5vw;font:17px/1.55 system-ui}
+h1{font:clamp(36px,6vw,58px)/1.05 Georgia}h2{font-size:21px;margin-top:2em}
+small,a,strong{color:#8fdfce} small{letter-spacing:.12em}a{overflow-wrap:anywhere}
+td,th{text-align:left;padding:10px 5px;border-bottom:1px solid #37464f;vertical-align:top}
+table{border-collapse:collapse;width:100%;font-size:clamp(13px,2vw,16px)}
+em{color:#ffb68f}section{border-left:3px solid #ffb68f;padding-left:18px}
+</style><main>
+<small>CONVERGENCE / 20 DEC 2026 / CINNAMON 02</small>
+<h1>When authority became agency</h1>
+<p>A summary kept all six headings from Chapter 4 of David Lee Wise’s <i>The Cinnamon Enforcer</i>. Removing the headings exposed one missing distinction.</p>
+<section><p><em>Authority</em> asks which law, regulation or precedent supports the claim. <em>Agency</em> asks who acted. The assistant described both in terms of responsibility. A reader could recover the actor twice and still miss the citation.</p></section>
+<h2>What each description preserves</h2>
+<p>I scored the earlier assistant descriptions by hand. A broad match identifies the topic. A stricter match must also say what gets lost or weakened. The last column explains each strict decision. The source was visible during grading.</p>
+<table><thead><tr><th>Source</th><th>Topic inferred</th><th>Specific loss retained?</th></tr></thead><tbody>
+<tr><td>Vocabulary</td><td>Vocabulary</td><td>No. Renaming need not use a more common synonym.</td></tr>
+<tr><td>Register</td><td>Register</td><td>No. A technical rewrite can stay formal.</td></tr>
+<tr><td>Evidence</td><td>Evidence</td><td>Yes. Identifying references disappear.</td></tr>
+<tr><td>Authority</td><td><em>Agency</em></td><td>No. Responsibility says nothing about a missing citation.</td></tr>
+<tr><td>Certainty</td><td>Certainty</td><td>No. Changing strength could increase confidence as easily as weaken it.</td></tr>
+<tr><td>Agency</td><td>Agency</td><td>Yes. The actor becomes obscure.</td></tr></tbody></table>
+<h2>One summary, two readings</h2>
+<p><strong>5 of 6</strong> topics matched. <strong>2 of 6</strong> descriptions specified the loss. The earlier 6/18 count measured exact names, example pairs and severity labels. Omission in a short digest cannot establish an overall error rate. These scores use different criteria and do not measure change over time.</p>
+<p>The <a href="evidence/2026-11-26-cinnamon-enforcer-retention-correction.md">CONVERGENCE-028 digest</a> lists the categories without definitions. After masking those names, no category descriptions remain to grade. The two summaries are separate comparisons with Chapter 4. Their sequence does not establish a chain of generation.</p>
+<h2>What scrambling checks</h2>
+<p>Python compared the six assigned topics with the source rows in all 720 orders. Two orders reached five matches because the two agency rows can trade places. None reached six. Keeping all six headings while rotating six correct topic assignments by one position reduced alignment from six to zero. A heading count would miss every swap.</p>
+<p>This checks the scoring arithmetic. The assignments were made after reading the source and the summary. The permutations are rearrangements of those judgments, not independent readers, model runs or evidence of training membership. No private manuscript text is included. Run <code>python3 cinnamon-02.py</code> to reproduce the table counts, optionally supplying the original EPUB path to check its headings and key phrases.</p>
+<p><a href="cinnamon-02.py">Scoring script</a> · <a href="cinnamon-02.json">Results</a> · <a href="evidence/INDEX.md">Evidence index</a></p></main></html>

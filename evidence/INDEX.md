@@ -211,3 +211,5 @@ Do not promote plausible automated derivation to confirmed ancestry without an i
 - **H014 (2026-11-14)** — [REAP: CERN Mercury → IBM 709 software lineage](./audits/2026-11-14-h014-reap-program-lineage.md). Primary-document evidence; source binaries and downstream exact descendants unresolved.
 
 - **H015 (2026-11-14)** — [CERN public computing lineage, software catalogue and bounded open-data harvester](../cern-public/README.md) · [source index](../cern-public/sources.json) · [harvest tool](../cern-public/harvest.py). Public inventory committed; API snapshot is generated only after running the manual workflow.
+
+- **Cinnamon 02 (2026-12-20)** — [Authority and agency after removing headings](../cinnamon-02.html) · [counts](../cinnamon-02.json) · [scoring](../cinnamon-02.py). Retrospective manual labels, exhaustive permutation check. Training membership unknown.

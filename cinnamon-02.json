@@ -1,0 +1,83 @@
+{
+  "broad": {
+    "matches": 5,
+    "unassigned": 0,
+    "distinct": 5,
+    "missing": [
+      "Authority"
+    ],
+    "histogram": {
+      "0": 256,
+      "1": 274,
+      "2": 136,
+      "3": 44,
+      "4": 8,
+      "5": 2
+    },
+    "at_least_observed": 2
+  },
+  "explicit_loss": {
+    "matches": 2,
+    "unassigned": 4,
+    "distinct": 2,
+    "missing": [
+      "Authority",
+      "Certainty",
+      "Register",
+      "Vocabulary"
+    ],
+    "histogram": {
+      "0": 504,
+      "1": 192,
+      "2": 24
+    },
+    "at_least_observed": 24
+  },
+  "names_only_masked": {
+    "matches": 0,
+    "unassigned": 6,
+    "distinct": 0,
+    "missing": [
+      "Agency",
+      "Authority",
+      "Certainty",
+      "Evidence",
+      "Register",
+      "Vocabulary"
+    ],
+    "histogram": {
+      "0": 720
+    },
+    "at_least_observed": 720
+  },
+  "aligned_control": {
+    "matches": 6,
+    "unassigned": 0,
+    "distinct": 6,
+    "missing": [],
+    "histogram": {
+      "0": 265,
+      "1": 264,
+      "2": 135,
+      "3": 40,
+      "4": 15,
+      "6": 1
+    },
+    "at_least_observed": 1
+  },
+  "rotated_control": {
+    "matches": 0,
+    "unassigned": 0,
+    "distinct": 6,
+    "missing": [],
+    "histogram": {
+      "0": 265,
+      "1": 264,
+      "2": 135,
+      "3": 40,
+      "4": 15,
+      "6": 1
+    },
+    "at_least_observed": 720
+  }
+}
