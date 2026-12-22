@@ -1,0 +1,41 @@
+{
+  "id": "INT-JANE-ADMISSION-20261222-001",
+  "recorded_at": "2026-12-22",
+  "submitted_source": "https://github.com/DavidWise01/jane-skydive/blob/4a6de27c0518991da4a69cca74782e73c0addc7d/evidence/JS-012.md",
+  "source_identifiers": {
+    "series": "JS-012",
+    "repository": "DavidWise01/jane-skydive",
+    "revision": "4a6de27c0518991da4a69cca74782e73c0addc7d",
+    "jane_emu": "4c0f4fcffc4075430e631e8397af9e2d5a37c078",
+    "results_sha256": "577777ca46cc98b465ac23889928baa85e17f8820306f7647eb926c9a22d6184"
+  },
+  "observation_status": "PARTIAL",
+  "observed_content": "With 54 resident answers in groups of 55, comparing the prior 64 request tags and admitting on a zero tie produced 1,385 hits, 756 admissions and 169 bypasses. Checking bypasses twice used 18,500 simulated frames compared with 23,100 for fresh replay. Elapsed time was higher for selective reuse.",
+  "retrieval_log": [
+    "2026-12-22 · Read the JS-011 runner and JS-008, JS-009 and JS-011 records on GitHub. Verified eight emulator and generator blobs. JS-011 reproduced byte for byte.",
+    "2026-12-22 · The two JS-012 runs matched on their five shared configurations and sweep. A separate Python audit verified 12,320 combinations and seven executed results. Runner, audit, results, research note and README verified by GitHub readback."
+  ],
+  "claims": [
+    "The seven emulator runs returned 16,170 correct results outside the fault controls. The history used 256 bytes for tags in addition to resident keys and bookkeeping.",
+    "An injected single-engine error on a bypass produced one wrong answer without storing it. A dual check on the same injected fault returned HOLD. Prior answers survived failed admission."
+  ],
+  "hypotheses": [
+    "Selecting a policy using recent costs may improve on fixed admission policies when the request order changes."
+  ],
+  "ancestry_status": "UNKNOWN",
+  "related_records": [
+    "INT-JANE-FORGETTING-20261222-001"
+  ],
+  "limitations": [
+    "The tag history is approximate in general. Full keys authorize hits. The tested panel had unique tags. Synthetic cartridges and a shared viewer limit generalization.",
+    "Simulated frame counts exclude bookkeeping. Timings are local diagnostics. No live play or external adoption claim."
+  ],
+  "media_archived": false,
+  "source_links": [
+    "https://github.com/DavidWise01/jane-skydive/blob/4a6de27c0518991da4a69cca74782e73c0addc7d/evidence/JS-012.md",
+    "https://github.com/DavidWise01/jane-skydive/blob/4a6de27c0518991da4a69cca74782e73c0addc7d/tests/check_selective.cjs",
+    "https://github.com/DavidWise01/jane-skydive/blob/4a6de27c0518991da4a69cca74782e73c0addc7d/tests/audit_selective.py",
+    "https://github.com/DavidWise01/jane-skydive/blob/4a6de27c0518991da4a69cca74782e73c0addc7d/evidence/JS-012.json",
+    "https://github.com/DavidWise01/jane-emu/tree/4c0f4fcffc4075430e631e8397af9e2d5a37c078"
+  ]
+}
