@@ -468,7 +468,7 @@
     "complete_paginated_enumeration": true,
     "public_repos_enumerated": 2173,
     "scope": "PUBLIC repositories under owner, forks/archived included; not private repos, issues, external archives or history",
-    "time_utc": "2026-12-21T15:19:48.668244+00:00"
+    "time_utc": "2026-12-22T00:34:59.460830+00:00"
   },
   "schema": "root0.corpus-census-state/1",
   "seen": {
@@ -4891,19 +4891,83 @@
         {
           "error": "HTTPError",
           "path": "docs/wag280/release-manifest.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docs/wag280/release-receipt.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docs/wag280/wag280.js"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docs/wag281/index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docs/wag281/phase-progress.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docs/wag281/receipt-6501-6602.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docs/wag281/wag281.js"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docs/wag282/index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docs/wag282/receipt-6701-6802.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docs/wag282/wag282.js"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docs/wag283/index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docs/wag283/receipt-6901-7002.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docs/wag283/wag283.js"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docs/wag284/index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docs/wag284/receipt-7101-7202.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docs/wag284/wag284.js"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docs/wag285/index.html"
         }
       ],
       "files_eligible": 2081,
       "files_fetched": 0,
-      "files_selected": 1104,
-      "files_skipped_budget": 928,
+      "files_selected": 1120,
+      "files_skipped_budget": 912,
       "files_skipped_size": 49,
       "files_small_enough": 2032,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 1104,
-      "observed_utc": "2026-12-21T15:19:48.668244+00:00",
+      "next_file_index": 1120,
+      "observed_utc": "2026-12-22T00:34:59.460830+00:00",
       "repo": "DavidWise01/-we-",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -16999,19 +17063,83 @@
         {
           "error": "HTTPError",
           "path": "static/world2/the-edwards-curve.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/the-eertree.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/the-egyptian-fraction.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/the-ehrenfest.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/the-eisenstein-triples.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/the-ekg-sequence.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/the-elbo.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/the-electron-maze.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/the-elgamal.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/the-elias-fano.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/the-elias-gamma.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/the-elimination-backoff.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/the-elliptic-curve.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/the-ellsberg.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/the-em-algorithm.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/the-empirical-risk-minimization.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/the-enestrom-kakeya.html"
         }
       ],
       "files_eligible": 2601,
       "files_fetched": 0,
-      "files_selected": 1104,
-      "files_skipped_budget": 1471,
+      "files_selected": 1120,
+      "files_skipped_budget": 1455,
       "files_skipped_size": 26,
       "files_small_enough": 2575,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 1104,
-      "observed_utc": "2026-12-21T15:19:48.668244+00:00",
+      "next_file_index": 1120,
+      "observed_utc": "2026-12-22T00:34:59.460830+00:00",
       "repo": "DavidWise01/agent-0root",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -30863,19 +30991,83 @@
         {
           "error": "HTTPError",
           "path": "mods/diff/hooks/git/tiers/working-tree-tier.ts"
+        },
+        {
+          "error": "HTTPError",
+          "path": "mods/diff/hooks/git/types/base-mode/base-mode.ts"
+        },
+        {
+          "error": "HTTPError",
+          "path": "mods/diff/hooks/git/types/base-mode/index.ts"
+        },
+        {
+          "error": "HTTPError",
+          "path": "mods/diff/hooks/git/types/branch-base/branch-base.ts"
+        },
+        {
+          "error": "HTTPError",
+          "path": "mods/diff/hooks/git/types/branch-base/index.ts"
+        },
+        {
+          "error": "HTTPError",
+          "path": "mods/diff/hooks/git/types/dating-context/dating-context.ts"
+        },
+        {
+          "error": "HTTPError",
+          "path": "mods/diff/hooks/git/types/dating-context/index.ts"
+        },
+        {
+          "error": "HTTPError",
+          "path": "mods/diff/hooks/git/types/dating/dating.ts"
+        },
+        {
+          "error": "HTTPError",
+          "path": "mods/diff/hooks/git/types/dating/index.ts"
+        },
+        {
+          "error": "HTTPError",
+          "path": "mods/diff/hooks/git/types/diff-data/diff-data.ts"
+        },
+        {
+          "error": "HTTPError",
+          "path": "mods/diff/hooks/git/types/diff-data/index.ts"
+        },
+        {
+          "error": "HTTPError",
+          "path": "mods/diff/hooks/git/types/diff-source/diff-source.ts"
+        },
+        {
+          "error": "HTTPError",
+          "path": "mods/diff/hooks/git/types/diff-source/index.ts"
+        },
+        {
+          "error": "HTTPError",
+          "path": "mods/diff/hooks/git/types/diff-stats/diff-stats.ts"
+        },
+        {
+          "error": "HTTPError",
+          "path": "mods/diff/hooks/git/types/diff-stats/index.ts"
+        },
+        {
+          "error": "HTTPError",
+          "path": "mods/diff/hooks/git/types/entry-kind/entry-kind.ts"
+        },
+        {
+          "error": "HTTPError",
+          "path": "mods/diff/hooks/git/types/entry-kind/index.ts"
         }
       ],
       "files_eligible": 3400,
       "files_fetched": 0,
-      "files_selected": 352,
-      "files_skipped_budget": 3046,
+      "files_selected": 368,
+      "files_skipped_budget": 3030,
       "files_skipped_size": 2,
       "files_small_enough": 3398,
       "fork": true,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 352,
-      "observed_utc": "2026-12-21T15:19:48.668244+00:00",
+      "next_file_index": 368,
+      "observed_utc": "2026-12-22T00:34:59.460830+00:00",
       "repo": "DavidWise01/claude-code",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -32291,19 +32483,83 @@
         {
           "error": "HTTPError",
           "path": "managed_agents/example_data/pr_review/tinyshop/tinyshop/catalog.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "managed_agents/example_data/pr_review/tinyshop/tinyshop/clock.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "managed_agents/example_data/pr_review/tinyshop/tinyshop/config.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "managed_agents/example_data/pr_review/tinyshop/tinyshop/coupons.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "managed_agents/example_data/pr_review/tinyshop/tinyshop/events.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "managed_agents/example_data/pr_review/tinyshop/tinyshop/importer.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "managed_agents/example_data/pr_review/tinyshop/tinyshop/inventory.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "managed_agents/example_data/pr_review/tinyshop/tinyshop/loyalty.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "managed_agents/example_data/pr_review/tinyshop/tinyshop/models.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "managed_agents/example_data/pr_review/tinyshop/tinyshop/money.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "managed_agents/example_data/pr_review/tinyshop/tinyshop/notifications.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "managed_agents/example_data/pr_review/tinyshop/tinyshop/orders.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "managed_agents/example_data/pr_review/tinyshop/tinyshop/pagination.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "managed_agents/example_data/pr_review/tinyshop/tinyshop/payments.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "managed_agents/example_data/pr_review/tinyshop/tinyshop/permissions.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "managed_agents/example_data/pr_review/tinyshop/tinyshop/pricing.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "managed_agents/example_data/pr_review/tinyshop/tinyshop/reports.py"
         }
       ],
       "files_eligible": 431,
       "files_fetched": 0,
-      "files_selected": 352,
-      "files_skipped_budget": 65,
+      "files_selected": 368,
+      "files_skipped_budget": 49,
       "files_skipped_size": 14,
       "files_small_enough": 417,
       "fork": true,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 352,
-      "observed_utc": "2026-12-21T15:19:48.668244+00:00",
+      "next_file_index": 368,
+      "observed_utc": "2026-12-22T00:34:59.460830+00:00",
       "repo": "DavidWise01/claude-cookbooks",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -33199,19 +33455,83 @@
         {
           "error": "HTTPError",
           "path": ".github/workflows/receipts.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/known-bad.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/ocho.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/pages.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/problems.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/receipts.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": "automata/blinkers.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "automata/blinkers.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "automata/census.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "automata/census.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "automata/census2.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "automata/census2.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "automata/census3.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "automata/census3.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "automata/close_lamp.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "automata/compete.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "automata/crosscheck.json"
         }
       ],
-      "files_eligible": 774,
+      "files_eligible": 820,
       "files_fetched": 0,
-      "files_selected": 176,
-      "files_skipped_budget": 594,
-      "files_skipped_size": 4,
-      "files_small_enough": 770,
+      "files_selected": 192,
+      "files_skipped_budget": 615,
+      "files_skipped_size": 13,
+      "files_small_enough": 807,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 176,
-      "observed_utc": "2026-12-21T15:19:48.668244+00:00",
+      "next_file_index": 192,
+      "observed_utc": "2026-12-22T00:34:59.460830+00:00",
       "repo": "DavidWise01/claude-geometria",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -34671,19 +34991,83 @@
         {
           "error": "HTTPError",
           "path": "managed-agents/copilot-kit-ag-ui/web/vite.config.ts"
+        },
+        {
+          "error": "HTTPError",
+          "path": "managed-agents/daily-brief/agents/daily-brief/environment.yaml"
+        },
+        {
+          "error": "HTTPError",
+          "path": "managed-agents/daily-brief/agents/daily-brief/vault.yaml"
+        },
+        {
+          "error": "HTTPError",
+          "path": "managed-agents/daily-brief/slack/manifest.yaml"
+        },
+        {
+          "error": "HTTPError",
+          "path": "managed-agents/knowledge-wiki/build_manifest.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "managed-agents/knowledge-wiki/fetch_data_room.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "managed-agents/knowledge-wiki/fetch_real_deck.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "managed-agents/knowledge-wiki/make_analyst_docx.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "managed-agents/knowledge-wiki/manifest_core.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "managed-agents/knowledge-wiki/manifest_full.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "managed-agents/knowledge-wiki/manifest_mini.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "managed-agents/knowledge-wiki/manifest_quickstart.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "managed-agents/knowledge-wiki/manifest_standard.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "managed-agents/knowledge-wiki/utilities.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "managed-agents/linear/environments/linear-assistant.yaml"
+        },
+        {
+          "error": "HTTPError",
+          "path": "managed-agents/linear/package.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "managed-agents/linear/src/agent.ts"
         }
       ],
       "files_eligible": 578,
       "files_fetched": 0,
-      "files_selected": 352,
-      "files_skipped_budget": 222,
+      "files_selected": 368,
+      "files_skipped_budget": 206,
       "files_skipped_size": 4,
       "files_small_enough": 574,
       "fork": true,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 352,
-      "observed_utc": "2026-12-21T15:19:48.668244+00:00",
+      "next_file_index": 368,
+      "observed_utc": "2026-12-22T00:34:59.460830+00:00",
       "repo": "DavidWise01/claude-quickstarts",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -50062,7 +50446,7 @@
     },
     "DavidWise01/guestbook": {
       "error": "HTTP Error 409: Conflict",
-      "observed_utc": "2026-12-21T15:19:48.668244+00:00",
+      "observed_utc": "2026-12-22T00:34:59.460830+00:00",
       "repo": "DavidWise01/guestbook",
       "status": "ERROR",
       "type": "HTTPError"
@@ -55837,7 +56221,7 @@
     },
     "DavidWise01/isomorphic-tut-cipher-3": {
       "error": "HTTP Error 409: Conflict",
-      "observed_utc": "2026-12-21T15:19:48.668244+00:00",
+      "observed_utc": "2026-12-22T00:34:59.460830+00:00",
       "repo": "DavidWise01/isomorphic-tut-cipher-3",
       "status": "ERROR",
       "type": "HTTPError"
@@ -59813,19 +60197,83 @@
         {
           "error": "HTTPError",
           "path": "experiments/jane231/empty-bundle.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "experiments/jane231/index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "experiments/jane232/custody.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "experiments/jane232/empty-bundle.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "experiments/jane232/index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "experiments/jane232/result.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "experiments/jane232/test_custody.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "experiments/jane233/empty-bundle.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "experiments/jane233/index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "experiments/jane233/inheritance.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "experiments/jane233/result.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "experiments/jane233/test_inheritance.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "experiments/jane236/index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "experiments/jane237/index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "experiments/jane238/index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "experiments/jane239/index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "experiments/jane240/index.html"
         }
       ],
-      "files_eligible": 1083,
+      "files_eligible": 1085,
       "files_fetched": 0,
-      "files_selected": 944,
-      "files_skipped_budget": 40,
-      "files_skipped_size": 99,
+      "files_selected": 960,
+      "files_skipped_budget": 24,
+      "files_skipped_size": 101,
       "files_small_enough": 984,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 944,
-      "observed_utc": "2026-12-21T15:19:48.668244+00:00",
+      "next_file_index": 960,
+      "observed_utc": "2026-12-22T00:34:59.460830+00:00",
       "repo": "DavidWise01/jane",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -78317,19 +78765,83 @@
         {
           "error": "HTTPError",
           "path": "seals/court-column.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/court-dial.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/court-fountain.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/court-quilt.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/cowan-reines-reactor.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/cp-violation.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/cpt-symmetry.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/crab-pulsar.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/crc32-seal.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/creek-plank.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/creek-sail.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/cretan-labyrinth.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/critic-of-all.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/critic-of-antimatter.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/critic-of-cosmic-rays.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/critic-of-dark-energy.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/critic-of-dark-matter.dlw"
         }
       ],
       "files_eligible": 8225,
       "files_fetched": 0,
-      "files_selected": 896,
-      "files_skipped_budget": 7228,
+      "files_selected": 912,
+      "files_skipped_budget": 7212,
       "files_skipped_size": 101,
       "files_small_enough": 8124,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 896,
-      "observed_utc": "2026-12-21T15:19:48.668244+00:00",
+      "next_file_index": 912,
+      "observed_utc": "2026-12-22T00:34:59.460830+00:00",
       "repo": "DavidWise01/mayhem",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -88389,19 +88901,83 @@
         {
           "error": "HTTPError",
           "path": "audits/lagado-eleven-atomic-motifs-complex-first-v46-2026-10-10.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "audits/lagado-eleven-atomic-motifs-reverse-peel-v48-2026-10-10.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "audits/lagado-eleven-atomic-motifs-source-stability-v53-2026-10-10.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "audits/lagado-glyph-code-independent-photograph-v52-2026-10-10.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "audits/lagado-grid-only-archival-replication-v34-2026-10-10.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "audits/lagado-hemisphere-cortex-9plus3-v24-2026-10-09.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "audits/lagado-hydrogen-seeded-motifs-v23-2026-10-09.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "audits/lagado-image-fidelity-registration-v33-2026-10-10.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "audits/lagado-image-robustness-v9-2026-10-09.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "audits/lagado-independent-digitization-replication-v32-2026-10-10.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "audits/lagado-information-gain-v21-2026-10-09.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "audits/lagado-leeluu-100-site-nested-electrum-neon-v56-2026-10-10.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "audits/lagado-leeluu-120-lane-explorer-v69-2026-10-11.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "audits/lagado-leeluu-24-factorial-thousand-atom-toroid-v58-2026-10-10.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "audits/lagado-leeluu-atlantean-marine-nitrogen-hypothesis-v59-2026-10-10.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "audits/lagado-leeluu-atlantean-ocean-laboratory-v60-2026-10-11.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "audits/lagado-leeluu-character-ipass-v67-2026-10-11.md"
         }
       ],
       "files_eligible": 6074,
       "files_fetched": 0,
-      "files_selected": 848,
-      "files_skipped_budget": 5214,
+      "files_selected": 864,
+      "files_skipped_budget": 5198,
       "files_skipped_size": 12,
       "files_small_enough": 6062,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 848,
-      "observed_utc": "2026-12-21T15:19:48.668244+00:00",
+      "next_file_index": 864,
+      "observed_utc": "2026-12-22T00:34:59.460830+00:00",
       "repo": "DavidWise01/oasis",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -92056,7 +92632,7 @@
     },
     "DavidWise01/prairie-birch-civic-topaz": {
       "error": "HTTP Error 409: Conflict",
-      "observed_utc": "2026-12-21T15:19:48.668244+00:00",
+      "observed_utc": "2026-12-22T00:34:59.460830+00:00",
       "repo": "DavidWise01/prairie-birch-civic-topaz",
       "status": "ERROR",
       "type": "HTTPError"
@@ -97412,19 +97988,83 @@
         {
           "error": "HTTPError",
           "path": ".github/workflows/root-reconciliation-tests.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/rqt-root19-rust.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/rsi-002.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/sealed-model-handoff-tests.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/semantic-ring-tests.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/semantic-triad-tests.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/sentence-box-tests.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/sexagesimal-ring-tests.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/signed-trust-anchor-tests.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/societal-somatic-tests.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/three-surface-ancestry-tests.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/trust-anchor-rotation-tests.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/uncertain-waiting-tests.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/unseen-game-transfer-tests.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/value-of-waiting-tests.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/word-box-tests.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": "11d.html"
         }
       ],
       "files_eligible": 2866,
       "files_fetched": 0,
-      "files_selected": 816,
-      "files_skipped_budget": 2025,
+      "files_selected": 832,
+      "files_skipped_budget": 2009,
       "files_skipped_size": 25,
       "files_small_enough": 2841,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 816,
-      "observed_utc": "2026-12-21T15:19:48.668244+00:00",
+      "next_file_index": 832,
+      "observed_utc": "2026-12-22T00:34:59.460830+00:00",
       "repo": "DavidWise01/quanta",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -103356,19 +103996,83 @@
         {
           "error": "HTTPError",
           "path": "seals/oasis/the-outer-edge.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/oasis/the-plank.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/oasis/the-potential.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/oasis/the-quorum.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/oasis/the-ring.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/oasis/the-soft-open.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/oasis/the-stop.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/oasis/the-tempo.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/oasis/the-zero-i.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/one/alpha-40-best-one.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/one/amethyst-13-8b-compressed-to-one-qd-noble.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/one/each-box-is-one.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/one/eight-focused-one-point-stargate-vogel.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/one/emph-garden-one-hit.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/one/gen-50-singularity-one.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/one/handbuilt-one-window-only.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/one/integrated-one-earth-scalar-pinned-0xiso.txt"
         }
       ],
       "files_eligible": 12708,
       "files_fetched": 0,
-      "files_selected": 784,
-      "files_skipped_budget": 11275,
+      "files_selected": 800,
+      "files_skipped_budget": 11259,
       "files_skipped_size": 649,
       "files_small_enough": 12059,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 784,
-      "observed_utc": "2026-12-21T15:19:48.668244+00:00",
+      "next_file_index": 800,
+      "observed_utc": "2026-12-22T00:34:59.460830+00:00",
       "repo": "DavidWise01/sapph-i-on",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -116880,19 +117584,83 @@
         {
           "error": "HTTPError",
           "path": ".github/workflows/sapphon-341-challenge-registry.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/sapphon-342-highwater.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/sapphon-343-custody.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/sapphon-344-enrollment.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/sapphon-345-attestation.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/sapphon-346-receipts.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/sapphon-347-anchored-highwater.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/sapphon-348-custodian-delivery.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/sapphon-349-custodian-rotation.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/sapphon-350-revocation.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/sapphon-351-revocation-anchor.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/sapphon-355-signed-custody.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/sapphon-356-root-retrieval.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/sapphon-357-root-rotation.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/sapphon-358-root-registry.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/sapphon-361-custody-highwater.yml"
+        },
+        {
+          "error": "HTTPError",
+          "path": ".github/workflows/sapphon-362-custodian-enrollment.yml"
         }
       ],
       "files_eligible": 1785,
       "files_fetched": 0,
-      "files_selected": 752,
-      "files_skipped_budget": 1033,
+      "files_selected": 768,
+      "files_skipped_budget": 1017,
       "files_skipped_size": 0,
       "files_small_enough": 1785,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 752,
-      "observed_utc": "2026-12-21T15:19:48.668244+00:00",
+      "next_file_index": 768,
+      "observed_utc": "2026-12-22T00:34:59.460830+00:00",
       "repo": "DavidWise01/super-sapphon",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -134016,19 +134784,83 @@
         {
           "error": "HTTPError",
           "path": "pieces/kernel-evidence-catalog.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/kernel-fractalkernel.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/kernel-gaussian-neural-accelerator.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/kernel-gpu-cartel.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/kernel-gsp-falcon-rtx-4050.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/kernel-hda-audio-codex.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/kernel-index-2.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/kernel-index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/kernel-intel-csme-override.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/kernel-kernel-1-toroid-final-assim.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/kernel-kernel-perp.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/kernel-nitro-rc.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/kernel-nvme-controller-domain.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/kernel-pch-chipset-domain.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/kernel-standalone-2.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/kernel-standalone.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/kernel-thermal-sensor-array.html"
         }
       ],
       "files_eligible": 761,
       "files_fetched": 0,
-      "files_selected": 576,
-      "files_skipped_budget": 144,
+      "files_selected": 592,
+      "files_skipped_budget": 128,
       "files_skipped_size": 41,
       "files_small_enough": 720,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 576,
-      "observed_utc": "2026-12-21T15:19:48.668244+00:00",
+      "next_file_index": 592,
+      "observed_utc": "2026-12-22T00:34:59.460830+00:00",
       "repo": "DavidWise01/the-forge",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -157512,19 +158344,83 @@
         {
           "error": "HTTPError",
           "path": "analytical-cubit/scripts/superseded.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "analytical-cubit/scripts/ci_watch.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "analytical-cubit/scripts/drift_screen.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "analytical-cubit/scripts/equiv_check.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "analytical-cubit/scripts/jump_sim.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "analytical-cubit/scripts/kappa_sweep.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "analytical-cubit/scripts/kernel_spreads.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "analytical-cubit/scripts/kernel_variants.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "analytical-cubit/scripts/known_bad_steps.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "analytical-cubit/scripts/ldx_sweep.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "analytical-cubit/scripts/machines.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "analytical-cubit/scripts/mode_policy.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "analytical-cubit/scripts/mutate_gate.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "analytical-cubit/scripts/norms.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "analytical-cubit/scripts/push_rules.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "analytical-cubit/scripts/score.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "analytical-cubit/scripts/sign_modes.py"
         }
       ],
-      "files_eligible": 746,
+      "files_eligible": 777,
       "files_fetched": 0,
-      "files_selected": 320,
-      "files_skipped_budget": 411,
-      "files_skipped_size": 15,
-      "files_small_enough": 731,
+      "files_selected": 336,
+      "files_skipped_budget": 424,
+      "files_skipped_size": 17,
+      "files_small_enough": 760,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 320,
-      "observed_utc": "2026-12-21T15:19:48.668244+00:00",
+      "next_file_index": 336,
+      "observed_utc": "2026-12-22T00:34:59.460830+00:00",
       "repo": "DavidWise01/the-vortex-ring",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -161444,19 +162340,83 @@
         {
           "error": "HTTPError",
           "path": "memory/corpus-spine/research/hjc-rs/HJC-482H-R42-third-order.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "memory/corpus-spine/research/hjc-rs/HJC-482H-R43-universal-depth.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "memory/corpus-spine/research/hjc-rs/HJC-482H-R44-twenty-first-body.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "memory/corpus-spine/research/hjc-rs/HJC-482H-R45-twenty-third-body.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "memory/corpus-spine/research/hjc-rs/HJC-482H-R46-composite-orbits.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "memory/corpus-spine/research/hjc-rs/HJC-482H-R47-composite-census.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "memory/corpus-spine/research/hjc-rs/HJC-482H-R48-collision-family.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "memory/corpus-spine/research/hjc-rs/HJC-482H-R49-lower-bound.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "memory/corpus-spine/research/hjc-rs/HJC-482H-R50-reconstruction.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "memory/corpus-spine/research/hjc-rs/HJC-482H-R51-defect-compression.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "memory/corpus-spine/research/hjc-rs/HJC-482H-R52-sparse-defects.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "memory/corpus-spine/research/hjc-rs/HJC-482H-R53-triangular-gaps.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "memory/corpus-spine/research/hjc-rs/HJC-482H-R54-triangular-reconstruction.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "memory/corpus-spine/research/hjc-rs/HJC-482H-R55-diodic.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "memory/corpus-spine/research/hjc-rs/HJC-482H-R56-pentadic.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "memory/corpus-spine/research/hjc-rs/HJC-482H-R57-quadratic.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "memory/corpus-spine/research/hjc-rs/HJC-482H-R58-adjacency.html"
         }
       ],
-      "files_eligible": 845,
+      "files_eligible": 848,
       "files_fetched": 0,
-      "files_selected": 288,
-      "files_skipped_budget": 557,
+      "files_selected": 304,
+      "files_skipped_budget": 544,
       "files_skipped_size": 0,
-      "files_small_enough": 845,
+      "files_small_enough": 848,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 288,
-      "observed_utc": "2026-12-21T15:19:48.668244+00:00",
+      "next_file_index": 304,
+      "observed_utc": "2026-12-22T00:34:59.460830+00:00",
       "repo": "DavidWise01/toph-cortex",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -166440,19 +167400,83 @@
         {
           "error": "HTTPError",
           "path": "world5/seals/outside-currents.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "world5/seals/outside-diffraction.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "world5/seals/outside-enheduanna.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "world5/seals/outside-foam.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "world5/seals/outside-glass.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "world5/seals/outside-gravity.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "world5/seals/outside-grounds.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "world5/seals/outside-hana.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "world5/seals/outside-hearth.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "world5/seals/outside-hourglass.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "world5/seals/outside-kana.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "world5/seals/outside-kelvin.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "world5/seals/outside-kernel.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "world5/seals/outside-law.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "world5/seals/outside-loft.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "world5/seals/outside-memristor.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "world5/seals/outside-natural.dlw"
         }
       ],
       "files_eligible": 4659,
       "files_fetched": 0,
-      "files_selected": 256,
-      "files_skipped_budget": 4373,
+      "files_selected": 272,
+      "files_skipped_budget": 4357,
       "files_skipped_size": 30,
       "files_small_enough": 4629,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 256,
-      "observed_utc": "2026-12-21T15:19:48.668244+00:00",
+      "next_file_index": 272,
+      "observed_utc": "2026-12-22T00:34:59.460830+00:00",
       "repo": "DavidWise01/ud0",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -167920,19 +168944,83 @@
         {
           "error": "HTTPError",
           "path": "pieces/toph-toph-lattice-photon.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/toph-toph-network-architecture.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/toph-toph-network-build-spec.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/toph-toph-org-1.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/toph-toph-pentest-suite.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/toph-toph-phase0-checklist.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/toph-toph-shadow.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/toph-toph-sympy.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/toph-toph-tool-suite-v1.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/toph-toph-v1-2.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/toph-toph-v10-42ax.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/toph-toph-v10-shadow.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/toph-toph-validator.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/ubi-inheretance-aggression.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/unified-theory-laptop-analog-unified-v1.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/unified-theory-laptop-analog-unified-v2.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "pieces/unified-theory-laptop-analog-unified-v3.html"
         }
       ],
       "files_eligible": 269,
       "files_fetched": 0,
-      "files_selected": 240,
-      "files_skipped_budget": 20,
+      "files_selected": 256,
+      "files_skipped_budget": 4,
       "files_skipped_size": 9,
       "files_small_enough": 260,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 240,
-      "observed_utc": "2026-12-21T15:19:48.668244+00:00",
+      "next_file_index": 256,
+      "observed_utc": "2026-12-22T00:34:59.460830+00:00",
       "repo": "DavidWise01/universal-laws",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
