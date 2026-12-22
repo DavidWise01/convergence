@@ -1,0 +1,40 @@
+{
+  "id": "INT-JANE-ENVIRONMENT-20261222-001",
+  "recorded_at": "2026-12-22",
+  "submitted_source": "https://github.com/DavidWise01/jane-skydive/blob/86ba5703dc53eea78760273083d4f0482d02effe/evidence/JS-009.md",
+  "source_identifiers": {
+    "series": "JS-009",
+    "repository": "DavidWise01/jane-skydive",
+    "revision": "86ba5703dc53eea78760273083d4f0482d02effe",
+    "jane_emu": "4c0f4fcffc4075430e631e8397af9e2d5a37c078",
+    "results_sha256": "7d2298affbfe6e1726c4829adaa2c5bd3a69d8791e2cc15fe711262d677268c7"
+  },
+  "observation_status": "PARTIAL",
+  "observed_content": "Two trial START presses at ages 1,795 and 1,796 rejected all four shifted timers and retained the original. Both temporary changes escaped these probes. Adding probes at 256-frame intervals detected the 256-frame exception and missed the single-frame exception at 1,285.",
+  "retrieval_log": [
+    "2026-12-22 · Read the pinned JS-008 runner and results from GitHub. Checked eight local emulator and generator files against the pinned blob inventory. Reproduced JS-008 byte for byte.",
+    "2026-12-22 · Two offline JS-009 executions, one with each JS-008 input, agreed byte for byte. Checked 3,080 decisions against an independent calculation of fixture behavior. Verified the committed JS-009 runner, README, report and raw measurements by GitHub readback."
+  ],
+  "claims": [
+    "The original 254 snapshots reproduced 19 errors with the borrowed rule and zero after either preflight plus fallback.",
+    "Across the separate common panel of 770 cases, borrowing produced 29 errors. Two probes left eight and nine probes left one. Replaying every action produced zero errors and took 7,700 simulated frames, compared with 17,712 or 19,102 including the respective probe schedules."
+  ],
+  "hypotheses": [
+    "Reusing results for identical states and actions may reduce replay costs if reuse is restricted to a verified, unchanged world."
+  ],
+  "ancestry_status": "UNKNOWN",
+  "related_records": [
+    "INT-JANE-TEMPORAL-20261222-001"
+  ],
+  "limitations": [
+    "Seven related synthetic worlds, one shared viewer and targeted cases. The panels overlap. The two-probe implication requires exactly one permanent switch.",
+    "The simulated copy represents the current cartridge. No mid-session change, real-time deadline or other game was qualified. No conclusion about external adoption or training."
+  ],
+  "media_archived": false,
+  "source_links": [
+    "https://github.com/DavidWise01/jane-skydive/blob/86ba5703dc53eea78760273083d4f0482d02effe/evidence/JS-009.md",
+    "https://github.com/DavidWise01/jane-skydive/blob/86ba5703dc53eea78760273083d4f0482d02effe/tests/check_environment.cjs",
+    "https://github.com/DavidWise01/jane-skydive/blob/86ba5703dc53eea78760273083d4f0482d02effe/evidence/JS-009.json",
+    "https://github.com/DavidWise01/jane-emu/tree/4c0f4fcffc4075430e631e8397af9e2d5a37c078"
+  ]
+}
