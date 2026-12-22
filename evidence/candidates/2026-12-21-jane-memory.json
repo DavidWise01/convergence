@@ -1,0 +1,260 @@
+{
+  "id": "INT-JANE-MEMORY-20261221-001",
+  "recorded_at": "2026-12-21",
+  "timezone": "America/Chicago",
+  "submitted_source": "https://github.com/DavidWise01/jane-emu",
+  "source_identifiers": {
+    "baseline": "JS-005",
+    "experiment": "JS-006",
+    "emulator_revision": "4c0f4fcffc4075430e631e8397af9e2d5a37c078",
+    "research_commit": "24b125fbe1ae589d26a97fcb4567a1ae8065fc95",
+    "fixture": "make_world.py --alive --intro --walker",
+    "seeds": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "observation_status": "PARTIAL",
+  "observed_content": {
+    "summary": {
+      "rows": [
+        {
+          "seed": 1,
+          "eye": 2,
+          "original": 128,
+          "changed": 34,
+          "kept": 94,
+          "final": 130,
+          "targets": 13,
+          "exact": 13,
+          "land": 20,
+          "live": 10,
+          "miss": 0,
+          "spent": 9812,
+          "offlineFrames": 3192,
+          "onlineFrames": 2002,
+          "onlineWait": 10,
+          "onlineNative": 12,
+          "onlineTimed": 13,
+          "pairs": 1062,
+          "conflicts": 0,
+          "twoStepClean": true,
+          "qualified": true
+        },
+        {
+          "seed": 2,
+          "eye": 1,
+          "original": 34,
+          "changed": 0,
+          "kept": 34,
+          "final": 34,
+          "targets": 1,
+          "exact": 1,
+          "land": 0,
+          "live": 12,
+          "miss": 0,
+          "spent": 9600,
+          "offlineFrames": 350,
+          "onlineFrames": 80,
+          "onlineWait": 10,
+          "onlineNative": 1,
+          "onlineTimed": 1,
+          "pairs": 578,
+          "conflicts": 2,
+          "twoStepClean": false,
+          "qualified": true
+        },
+        {
+          "seed": 3,
+          "eye": 2,
+          "original": 99,
+          "changed": 34,
+          "kept": 65,
+          "final": 101,
+          "targets": 11,
+          "exact": 11,
+          "land": 4,
+          "live": 12,
+          "miss": 0,
+          "spent": 9622,
+          "offlineFrames": 2742,
+          "onlineFrames": 2002,
+          "onlineWait": 10,
+          "onlineNative": 10,
+          "onlineTimed": 11,
+          "pairs": 709,
+          "conflicts": 0,
+          "twoStepClean": true,
+          "qualified": true
+        },
+        {
+          "seed": 4,
+          "eye": 1,
+          "original": 34,
+          "changed": 0,
+          "kept": 34,
+          "final": 34,
+          "targets": 1,
+          "exact": 1,
+          "land": 0,
+          "live": 12,
+          "miss": 0,
+          "spent": 9600,
+          "offlineFrames": 350,
+          "onlineFrames": 80,
+          "onlineWait": 10,
+          "onlineNative": 1,
+          "onlineTimed": 1,
+          "pairs": 578,
+          "conflicts": 2,
+          "twoStepClean": false,
+          "qualified": true
+        },
+        {
+          "seed": 5,
+          "eye": 2,
+          "original": 101,
+          "changed": 34,
+          "kept": 67,
+          "final": 103,
+          "targets": 9,
+          "exact": 9,
+          "land": 12,
+          "live": 11,
+          "miss": 0,
+          "spent": 9732,
+          "offlineFrames": 2762,
+          "onlineFrames": 2002,
+          "onlineWait": 10,
+          "onlineNative": 8,
+          "onlineTimed": 9,
+          "pairs": 754,
+          "conflicts": 0,
+          "twoStepClean": true,
+          "qualified": true
+        }
+      ],
+      "totals": {
+        "baseline": {
+          "checked": 396,
+          "wrong": 102,
+          "reachable": 35,
+          "exactPaths": 2
+        },
+        "held": {
+          "checked": 294,
+          "wrong": 0,
+          "reachable": 2,
+          "exactPaths": 2
+        },
+        "relabelled": {
+          "checked": 396,
+          "wrong": 0,
+          "reachable": 2,
+          "exactPaths": 2
+        },
+        "bridged": {
+          "checked": 399,
+          "wrong": 0,
+          "reachable": 32,
+          "exactPaths": 32
+        },
+        "final": {
+          "checked": 402,
+          "wrong": 0,
+          "reachable": 35,
+          "exactPaths": 35
+        }
+      },
+      "sums": {
+        "original": 396,
+        "changed": 102,
+        "kept": 294,
+        "final": 402,
+        "targets": 35,
+        "exact": 35,
+        "land": 36,
+        "live": 57,
+        "miss": 0,
+        "spent": 48366,
+        "offlineFrames": 9396,
+        "onlineFrames": 6166,
+        "onlineWait": 50,
+        "onlineNative": 32,
+        "onlineTimed": 35,
+        "pairs": 3681,
+        "conflicts": 4
+      }
+    },
+    "seed2_control": [
+      {
+        "first": 0,
+        "firstFrames": 10,
+        "observed": "nl11l92.0.0:-",
+        "stage": 0,
+        "next": 8,
+        "secondFrames": 10,
+        "result": "nl11l92.0.0:-",
+        "resultStage": 1
+      },
+      {
+        "first": 8,
+        "firstFrames": 10,
+        "observed": "nl11l92.0.0:-",
+        "stage": 1,
+        "next": 8,
+        "secondFrames": 10,
+        "result": "nl11l90.0.0:-",
+        "resultStage": 2
+      }
+    ],
+    "definition": "One shortest route to each originally connected non-start target must reproduce every predicted intermediate label, restoring only at power-on. Counts are per seed."
+  },
+  "retrieval_log": [
+    "Reused JS-005 pinned sources and confirmed the Jane EMU branch head. Reproduced the first seed's 34/128 mismatches on the same generated world.",
+    "Compared frozen maps at five stages. Ran a separate experiment changing the inherited moves when the viewer revised its keys. Tested additional arrival histories, empty and corrupted controls, and a JS stage diagnostic.",
+    "Ran each of the five seeds twice with Node 24.24 and Python 3.12. All five raw files and the combined summary matched byte for byte. Verified the research code, results and report via GitHub readback."
+  ],
+  "claims": [
+    {
+      "status": "VERIFIED",
+      "text": "The frozen prototype preserved 294 matching moves, corrected 102 and added six. All 402 matched a fresh replay from their respective saved sources."
+    },
+    {
+      "status": "VERIFIED",
+      "text": "With a separate timed wait, the prototype reached 35/35 original targets across five runs. Paired foreground walks matched step by step."
+    },
+    {
+      "status": "VERIFIED",
+      "text": "The two-action stress test found four disagreements across 3,681 action pairs. Seeds 2 and 4 mapped the intro and title to the same label."
+    }
+  ],
+  "hypotheses": [
+    {
+      "status": "UNKNOWN",
+      "text": "A separate arrival-history label may distinguish ambiguous states while retaining the five walks and original targets."
+    }
+  ],
+  "ancestry_status": "UNKNOWN",
+  "related_records": [
+    "INT-JANE-CORTEX-20261221-001",
+    "JS-005"
+  ],
+  "limitations": [
+    "One synthetic world. The 35 targets can repeat across seeds. The pair tests share starting states.",
+    "Fixed exploration schedule with extra cost. WAIT10 is a separate timing record. No change to the production emulator. Tests exclude real-time browser scheduling, ghost workers and browser storage.",
+    "The experiment tests a local implementation and provides no evidence of external ingestion or influence."
+  ],
+  "media_archived": false,
+  "source_links": [
+    "https://github.com/DavidWise01/jane-skydive/blob/24b125fbe1ae589d26a97fcb4567a1ae8065fc95/evidence/JS-006.md",
+    "https://github.com/DavidWise01/jane-skydive/blob/24b125fbe1ae589d26a97fcb4567a1ae8065fc95/evidence/JS-006/summary.json",
+    "https://github.com/DavidWise01/jane-skydive/blob/24b125fbe1ae589d26a97fcb4567a1ae8065fc95/tests/check_inheritance.cjs",
+    "https://github.com/DavidWise01/jane-skydive/blob/24b125fbe1ae589d26a97fcb4567a1ae8065fc95/tests/summarize_inheritance.cjs",
+    "https://github.com/DavidWise01/jane-emu/blob/4c0f4fcffc4075430e631e8397af9e2d5a37c078/jane/src/nav.js#L150-L156",
+    "https://github.com/DavidWise01/jane-emu/blob/4c0f4fcffc4075430e631e8397af9e2d5a37c078/jane/tests/make_world.py#L385-L422"
+  ]
+}
