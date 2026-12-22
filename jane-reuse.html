@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jane · One byte, two memories | Convergence</title>
+<style>
+:root{color-scheme:dark;--ink:#f4f0df;--soft:#afc0c1;--hot:#ffaf72;--cool:#77e7c7;--line:#334549;--sheet:#112227}
+*{box-sizing:border-box}body{margin:0;background:#091619;color:var(--ink);font:17px/1.57 system-ui,sans-serif}main{max-width:1070px;margin:auto;padding:26px clamp(18px,5vw,60px) 56px}h1,h2,h3,p{margin:0 0 14px}h1,h2{line-height:1.05;letter-spacing:-.045em}h1{font-size:clamp(46px,8.7vw,92px);font-weight:640}h2{font-size:clamp(30px,4.5vw,46px)}h3{font-size:21px;line-height:1.3}header,section{padding:36px 0;border-bottom:1px solid var(--line)}nav,.label,summary,button{font:600 13px/1.5 ui-monospace,monospace;letter-spacing:.055em}nav,.split,.grid{display:flex;gap:22px;justify-content:space-between;flex-wrap:wrap}nav,.label{color:var(--cool);text-transform:uppercase}a{color:var(--cool);text-underline-offset:4px}em{font-style:normal;color:var(--hot)}.intro{font-size:clamp(19px,2.4vw,25px);max-width:790px}.split>div{flex:1 1 310px}.grid>article{flex:1 1 245px;padding:18px;background:var(--sheet);border-top:2px solid var(--cool)}article p,details p,small,.note{color:var(--soft)}article b{display:block;font-size:30px}p:last-child{margin-bottom:0}.bar{margin:8px 0 22px;background:var(--cool);height:14px;border-radius:2px;overflow:hidden}.bar i{display:block;height:100%;background:var(--hot)}.key{color:var(--hot);font-weight:700}button{background:transparent;border:1px solid var(--line);color:var(--ink);padding:10px 15px;cursor:pointer;border-radius:5px}button[aria-pressed=true]{background:var(--ink);color:#091619}button:hover{border-color:var(--cool)}#controls{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}#readout{font-size:20px;margin-bottom:18px}summary{cursor:pointer;font-size:16px;color:var(--ink);padding:15px 0}details{border-bottom:1px solid var(--line)}details p{padding-bottom:16px;max-width:840px}footer{padding-top:25px}footer a{display:inline-block;margin:0 15px 10px 0}table{width:100%;border-collapse:collapse;margin:18px 0;font-size:16px}td,th{border-bottom:1px solid var(--line);padding:10px 6px;text-align:left;vertical-align:top}th{color:var(--cool)}@media print{*{color:#111!important;background:white!important}#controls,.bar{display:none}section,article,details{break-inside:avoid}details>*{display:block}}
+
+.meter{height:13px;background:#30464b;border-radius:5px;overflow:hidden;margin-top:5px}.meter i{background:var(--cool);display:block;height:100%}.meter.fail i{background:var(--hot)}.counts{font-variant-numeric:tabular-nums}.counts td:nth-child(n+2){width:22%}.counts td:last-child{color:var(--cool);font-weight:650}
+.timeline{border-left:3px solid var(--hot);padding-left:18px;margin:24px 0}.timeline b{color:var(--hot)}.label{letter-spacing:.1em}.case{background:var(--sheet);padding:18px;border-radius:5px;margin-top:20px}
+@media(max-width:580px){.counts{font-size:13px}.counts td,.counts th{padding:9px 3px}h1{font-size:43px}.counts th{overflow-wrap:anywhere}nav{gap:5px}#controls{gap:5px}#controls button{padding:9px 13px}}
+
+#controls{gap:8px}.case{border-top:2px solid var(--cool)}#caseResult{padding:20px;background:#203237;border-left:4px solid var(--hot);margin:18px 0}#caseResult b{color:var(--hot)}.case p{margin-bottom:6px}.case h3{font-size:30px}button{min-height:45px}a{overflow-wrap:anywhere}
+
+select,input{font:inherit;color:var(--ink);background:#091619;border:1px solid var(--line);border-radius:4px;padding:8px;max-width:100%;accent-color:var(--cool)}
+label{display:grid;gap:5px;flex:1 1 180px;color:var(--soft);font-size:16px}input{width:100%;padding:0;cursor:pointer}.case{padding:clamp(12px,3vw,28px)}.case .grid{gap:10px}.case .grid article{background:#1c3035;flex:1 1 145px}output{color:var(--ink);font-weight:700}.case .split{gap:14px}h1{max-width:800px}#result{font-size:22px;color:var(--hot)}@media(max-width:520px){.case .grid article{flex:1 1 110px;padding:10px}.case .grid b{font-size:22px}td,th{font-size:14px;padding:9px 3px}}
+
+
+.choice{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}.choice button{flex:1 1 130px}
+#answer{font-size:26px;margin-bottom:8px;color:var(--hot)}#comparison{padding:18px;background:#172d31;border-left:4px solid var(--cool)}
+.bars{display:grid;gap:7px;max-width:780px;margin:22px 0}.bars div{display:flex;justify-content:space-between;gap:10px;align-items:baseline}.bars progress{appearance:none;-webkit-appearance:none;height:16px;width:100%;background:#23383d;border:none;border-radius:4px;overflow:hidden;margin-bottom:10px;color:var(--cool)}progress::-webkit-progress-bar{background:#23383d}progress::-webkit-progress-value{background:var(--cool)}#cache::-webkit-progress-value{background:var(--hot)}progress::-moz-progress-bar{background:var(--cool)}#cache::-moz-progress-bar{background:var(--hot)}
+figure{margin:24px 0}figcaption{font-size:15px;color:var(--soft)}td:not(:first-child),th:not(:first-child){text-align:right}.grid article b{font-size:28px}
+@media(max-width:520px){#answer{font-size:22px}button{min-height:48px}.case{padding:13px}.choice button{padding:9px 6px}}
+</style></head><body><main>
+<nav><a href="jane-environment.html">← JS–009 / Environment</a><span>JS–010 · 22 DEC 2026</span></nav>
+<header><p class="label">Jane / Redundant self-improvement</p><h1>One byte,<br>two memories</h1>
+<p class="intro">The saved state was identical. The button was START. One changed byte in the cartridge sent Jane to the title instead of the map.</p></header>
+<section><h2>Same save, different game</h2>
+<p>At frame 1,285, Jane already remembers the map from cartridge A. Cartridge B moves the exception one frame later. Step through the recorded requests to see which memory she uses.</p>
+<div class="case">
+<div class="label">Recorded sequence · START at frame 1,285</div>
+<div id="sequence" class="choice" role="group" aria-label="Choose a recorded request">
+<button>1 · First A</button><button>2 · First B</button><button>3 · Return to A</button><button>4 · Return to B</button></div>
+<div id="comparison" aria-live="polite"><p id="answer"></p><p id="reason"></p><p id="unsafe"></p></div>
+</div><noscript>The interactive steps need JavaScript. A returned the map. B returned the title. Both were recalled correctly when revisited.</noscript>
+<p class="note" style="margin-top:16px">The test compares the exact cartridge, serialized save and button under fixed emulator and viewer settings. It remembers the observed destination and duration. It cannot advance the running game from a stored answer.</p></section>
+<section><p class="label">Seven worlds · 770 distinct requests</p><h2>When does memory pay?</h2>
+<p>Jane checks a new result in both JavaScript and WASM. That costs twice as many simulated frames as one replay. Each exact repeat needs a lookup.</p>
+<div id="round" class="choice" role="group" aria-label="Include passes through the panel"><button>First pass</button><button>Through second</button><button>Through third</button></div>
+<figure aria-live="polite"><div class="bars"><div><span>Replay every time</span><b id="baselineValue"></b></div><progress id="baseline" aria-label="Frames for fresh replay" max="23100" value="23100"></progress>
+<div><span>Verify and reuse</span><b id="cacheValue"></b></div><progress id="cache" aria-label="Frames for verification and reuse" max="23100" value="15400"></progress></div>
+<p class="intro" id="delta"></p><figcaption id="caption"></figcaption></figure>
+<table><thead><tr><th>Order</th><th>New</th><th>Reused</th><th>Wrong</th></tr></thead><tbody><tr><td>Original</td><td>770</td><td>0</td><td>0</td></tr><tr><td>Reversed</td><td>0</td><td>770</td><td>0</td></tr><tr><td>Interleaved</td><td>0</td><td>770</td><td>0</td></tr></tbody></table>
+<p class="note">Fewer frames did not make the timed sections faster. In a separate run, lookup and dual verification took 9.552 seconds together versus 9.328 seconds for fresh WASM replay. Keys alone occupied 15.41 MiB of encoded data, excluding the table and result objects.</p></section>
+<section><p class="label">First pass / 770 cases</p><h2>What if Jane forgets the cartridge?</h2>
+<p>Compare four ways to find an old answer. The first answer under each key stays in memory. A match can be wrong if two different requests look the same.</p>
+<table><thead><tr><th>Button plus</th><th>Reuses</th><th>Wrong</th></tr></thead><tbody>
+<tr><td>Visual address</td><td>769</td><td>533</td></tr><tr><td>Age and history</td><td>660</td><td>50</td></tr><tr><td>Full saved state</td><td>566</td><td>8</td></tr>
+<tr><td>Cartridge and state</td><td>0</td><td>0</td></tr></tbody></table>
+<details><summary>Can Jane refuse an uncertain answer?</summary><p>On an empty table, simulated unavailability and a forced disagreement each left zero entries. Once both emulators agreed, the next request was admitted and the following request reused it. Changing the button also required a new check.</p></details>
+<details><summary>What the result covers</summary><p>Each of the seven generated worlds supplied 55 ages with two button histories. Reversing and interleaving those requests tests exact reuse. A separate emulator replayed all 2,310 requests for scoring. The two engines share a viewer. Live play, eviction, persistent storage and changes within a loaded cartridge remain untested.</p></details></section>
+<footer><a href="https://github.com/DavidWise01/jane-skydive/blob/daae961ea9d5392f1545d351b4f729226ff704eb/evidence/JS-010.md">Research note</a><a href="https://github.com/DavidWise01/jane-skydive/blob/daae961ea9d5392f1545d351b4f729226ff704eb/tests/check_reuse.cjs">Runner</a><a href="https://github.com/DavidWise01/jane-skydive/blob/daae961ea9d5392f1545d351b4f729226ff704eb/evidence/JS-010.json">Measurements</a><a href="evidence/candidates/2026-12-22-jane-reuse.json">Evidence</a></footer></main>
+<script>
+const trace=[["original exception",8,"admit","map"],["shifted exception",8,"admit","title"],["original exception",8,"hit","map"],["shifted exception",8,"hit","title"]],passes=[{"name":"cold","requests":770,"hit":0,"admit":770,"wrong":0,"baselineFrames":7700,"dualFrames":15400},{"name":"reverse","requests":770,"hit":770,"admit":0,"wrong":0,"baselineFrames":7700,"dualFrames":0},{"name":"interleaved","requests":770,"hit":770,"admit":0,"wrong":0,"baselineFrames":7700,"dualFrames":0}];
+const el=id=>document.getElementById(id), put=(id,v)=>el(id).textContent=v,fmt=x=>x.toLocaleString('en-US');
+function choose(id,i){
+ Array.from(el(id).children).forEach((button,j)=>button.setAttribute('aria-pressed',String(i===j)));
+}
+function request(i){
+ choose('sequence',i);
+ const [world,button,status,out]=trace[i],cart=i%2?'B':'A';
+ put('answer',cart+' · '+(status==='hit'?'Reused':'Verified')+' → '+out);
+ put('reason',[
+ 'The table starts empty. JavaScript and WASM both reach the map, so Jane stores A’s result.',
+ 'The save and button match A, but the cartridge differs by one byte. Jane checks B separately. Both emulators reach the title.',
+ 'Jane returns to A. Its own result survived the visit to B.',
+ 'Jane returns to B. The matching entry takes her prediction back to the title.'
+ ][i]);
+ put('unsafe',i%2?'A lookup by save and button alone would incorrectly return A’s map.':'A sends START to the map at exactly this frame.');
+}
+function round(i){
+ choose('round',i);
+ const sum=k=>passes.slice(0,i+1).reduce((s,x)=>s+x[k],0);
+ const b=sum('baselineFrames'),c=sum('dualFrames'),d=b-c;
+ el('baseline').value=b;el('cache').value=c;
+ put('baselineValue',fmt(b));put('cacheValue',fmt(c));
+ put('delta',d===0?'Break-even in simulated frames':fmt(Math.abs(d))+(d<0?' extra frames for verification':' frames saved through reuse'));
+ put('caption',fmt(sum('requests'))+' requests · '+fmt(sum('hit'))+' reused · '+fmt(sum('wrong'))+' wrong. Bars show cumulative simulated frames.');
+}
+for(const [id,fn] of [['sequence',request],['round',round]]){
+ Array.from(el(id).children).forEach((button,i)=>button.onclick=()=>fn(i));
+}
+request(1);round(2);
+</script></body></html>

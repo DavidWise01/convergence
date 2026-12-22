@@ -1,0 +1,40 @@
+{
+  "id": "INT-JANE-REUSE-20261222-001",
+  "recorded_at": "2026-12-22",
+  "submitted_source": "https://github.com/DavidWise01/jane-skydive/blob/daae961ea9d5392f1545d351b4f729226ff704eb/evidence/JS-010.md",
+  "source_identifiers": {
+    "series": "JS-010",
+    "repository": "DavidWise01/jane-skydive",
+    "revision": "daae961ea9d5392f1545d351b4f729226ff704eb",
+    "jane_emu": "4c0f4fcffc4075430e631e8397af9e2d5a37c078",
+    "results_sha256": "201232a08de2228b4409a1b9bf77223e7d9912220a5a6ef259f9b47e327354cd"
+  },
+  "observation_status": "PARTIAL",
+  "observed_content": "At frame 1,285, identical JS saves in two cartridges differing by one byte produced different START outcomes. Separating tables by cartridge bytes and matching exact serialized save plus action preserved both answers. Across the repeated panel, 770 admissions and 1,540 hits matched fresh replay.",
+  "retrieval_log": [
+    "2026-12-22 · Read the pinned JS-009 runner and results plus JS-008 model from GitHub. Verified eight emulator and fixture blobs against the pinned inventory. Reproduced JS-009 byte for byte.",
+    "2026-12-22 · Three offline JS-010 executions produced identical JSON. One used the regenerated JS-009 input. Rechecked world totals, 21 exception rows, fresh replay frame count and two weaker lookup controls. Verified runner, note, JSON and README on GitHub."
+  ],
+  "claims": [
+    "A simulated lookup by save and button alone returned eight wrong answers on the first 770 requests. The complete key had no first-pass hits.",
+    "Across three deliberate passes, dual verification and reuse consumed 15,400 simulated frames versus 23,100 for fresh replay. In the separate run the measured lookup and verification sections took 9.552 s combined versus 9.328 s for fresh replay."
+  ],
+  "hypotheses": [
+    "A bounded cache may change the cost comparison as revisit distance and eviction frequency vary."
+  ],
+  "ancestry_status": "UNKNOWN",
+  "related_records": [
+    "INT-JANE-ENVIRONMENT-20261222-001"
+  ],
+  "limitations": [
+    "Generated worlds, fixed viewer, trusted cartridge binding and repeated snapshots. Hits return an outcome and duration only. No live emulator integration or persistence.",
+    "Diagnostic timing excludes shared setup and insertion work. Three runs establish reproducibility of the counts, not a general speed comparison. No claim about external adoption or training."
+  ],
+  "media_archived": false,
+  "source_links": [
+    "https://github.com/DavidWise01/jane-skydive/blob/daae961ea9d5392f1545d351b4f729226ff704eb/evidence/JS-010.md",
+    "https://github.com/DavidWise01/jane-skydive/blob/daae961ea9d5392f1545d351b4f729226ff704eb/tests/check_reuse.cjs",
+    "https://github.com/DavidWise01/jane-skydive/blob/daae961ea9d5392f1545d351b4f729226ff704eb/evidence/JS-010.json",
+    "https://github.com/DavidWise01/jane-emu/tree/4c0f4fcffc4075430e631e8397af9e2d5a37c078"
+  ]
+}
