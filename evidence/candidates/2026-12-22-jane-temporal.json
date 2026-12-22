@@ -1,0 +1,40 @@
+{
+  "id": "INT-JANE-TEMPORAL-20261222-001",
+  "recorded_at": "2026-12-22",
+  "submitted_source": "https://github.com/DavidWise01/jane-skydive/blob/992d9129ffd490289d32ff743ca350068ddacd11/evidence/JS-008.md",
+  "source_identifiers": {
+    "series": "JS-008",
+    "repository": "DavidWise01/jane-skydive",
+    "revision": "992d9129ffd490289d32ff743ca350068ddacd11",
+    "jane_emu": "4c0f4fcffc4075430e631e8397af9e2d5a37c078",
+    "results_sha256": "2e1a620250e5a452294983a967bee79b040a24907970b3015c20d096a73e9e6a"
+  },
+  "observation_status": "PARTIAL",
+  "observed_content": "Across 254 snapshots from three generated worlds, the first START after a neutral wait reached the map at 1,284, 1,796 and 2,308 frames respectively. Motion signaled the map two frames early in each world. Unpressed history continued to predict the title. Both sources together already resolved the sampled cases with replay.",
+  "retrieval_log": [
+    "2026-12-22 · Checked Jane EMU test and runtime files against the pinned repository tree. Reproduced all five JS-007 receipts and the summary.",
+    "2026-12-22 · Executed JS-008 with Node 24.24.0 and Python 3.12.16 using archived and regenerated model inputs. Both results matched byte for byte. Verified runner, report, JSON and README by GitHub readback."
+  ],
+  "claims": [
+    "Local thresholds and conditional replay reduced wrong history-only decisions from 62 to zero and motion-only errors from six to zero in these cases.",
+    "A borrowed deadline caused 19 wrong history-only decisions. An undeclared eight-frame lag caused 24."
+  ],
+  "hypotheses": [
+    "A probe might identify a changed world before an old deadline permits a stale prediction."
+  ],
+  "ancestry_status": "UNKNOWN",
+  "related_records": [
+    "INT-JANE-RSI-20261222-001"
+  ],
+  "limitations": [
+    "One shared model from seeds 2 and 4. Three related generated worlds with targeted sampling and a shared viewer.",
+    "Offline decisions. A trusted clock and matching calibration are assumed. No conclusion about external adoption, model training or normal game play."
+  ],
+  "media_archived": false,
+  "source_links": [
+    "https://github.com/DavidWise01/jane-skydive/blob/992d9129ffd490289d32ff743ca350068ddacd11/evidence/JS-008.md",
+    "https://github.com/DavidWise01/jane-skydive/blob/992d9129ffd490289d32ff743ca350068ddacd11/tests/check_temporal.cjs",
+    "https://github.com/DavidWise01/jane-skydive/blob/992d9129ffd490289d32ff743ca350068ddacd11/evidence/JS-008.json",
+    "https://github.com/DavidWise01/jane-emu/tree/4c0f4fcffc4075430e631e8397af9e2d5a37c078"
+  ]
+}
