@@ -1,0 +1,41 @@
+{
+  "id": "INT-JANE-FORGETTING-20261222-001",
+  "recorded_at": "2026-12-22",
+  "submitted_source": "https://github.com/DavidWise01/jane-skydive/blob/1fedff19854b718b6b1da1dc430a261c50d18925/evidence/JS-011.md",
+  "source_identifiers": {
+    "series": "JS-011",
+    "repository": "DavidWise01/jane-skydive",
+    "revision": "1fedff19854b718b6b1da1dc430a261c50d18925",
+    "jane_emu": "4c0f4fcffc4075430e631e8397af9e2d5a37c078",
+    "results_sha256": "81951cc0bdb25cd3d844d980b1517c4148c4b5b0afcd1f456bc7c749a2c89632"
+  },
+  "observation_status": "PARTIAL",
+  "observed_content": "In a repeating schedule grouped by 55, least-recently-used eviction at 54 slots yielded no hits. At 55 it yielded all 1,540 possible hits. Both online policies kept an existing answer after an unavailable or conflicting candidate and rechecked after eviction.",
+  "retrieval_log": [
+    "2026-12-22 · Read the JS-010 runner and archived JS-008 through JS-010 inputs on GitHub. Verified eight local emulator and generator blobs. Reproduced JS-010 byte for byte.",
+    "2026-12-22 · Ran JS-011 twice with identical JSON. A separate Python implementation checked 6,930 simulated hit counts. Four bounded configurations exercised 9,240 requests with the full emulator checks on misses. Verified five JS-011 project files by GitHub readback."
+  ],
+  "claims": [
+    "Original request order first saved simulated frames at 607 entries for FIFO and 663 for LRU. With three full forward passes both needed 770 entries.",
+    "The four emulator checks returned zero wrong answers. The one-slot control restored A's result by fresh verification after eviction, including after a one-byte change."
+  ],
+  "hypotheses": [
+    "Using past visits to decide when to bypass admission may reduce repeated rechecks at small capacities."
+  ],
+  "ancestry_status": "UNKNOWN",
+  "related_records": [
+    "INT-JANE-REUSE-20261222-001"
+  ],
+  "limitations": [
+    "Slot limits apply to resident outcomes. Lookup and bookkeeping costs are excluded from simulated frames. No wall-clock result. The offline reference sees future visits.",
+    "Seven related generated worlds, shared viewer, fixed exact keys and deliberate repeats. No live play or external adoption claim."
+  ],
+  "media_archived": false,
+  "source_links": [
+    "https://github.com/DavidWise01/jane-skydive/blob/1fedff19854b718b6b1da1dc430a261c50d18925/evidence/JS-011.md",
+    "https://github.com/DavidWise01/jane-skydive/blob/1fedff19854b718b6b1da1dc430a261c50d18925/tests/check_retention.cjs",
+    "https://github.com/DavidWise01/jane-skydive/blob/1fedff19854b718b6b1da1dc430a261c50d18925/tests/audit_retention.py",
+    "https://github.com/DavidWise01/jane-skydive/blob/1fedff19854b718b6b1da1dc430a261c50d18925/evidence/JS-011.json",
+    "https://github.com/DavidWise01/jane-emu/tree/4c0f4fcffc4075430e631e8397af9e2d5a37c078"
+  ]
+}
