@@ -1,0 +1,165 @@
+{
+  "id": "INT-JANE-RSI-20261222-001",
+  "recorded_at": "2026-12-22",
+  "timezone": "America/Chicago",
+  "submitted_source": "https://github.com/DavidWise01/jane-skydive/blob/241962009085c2a064e5b02222f5837453d5bb66/evidence/JS-007.md",
+  "source_identifiers": {
+    "experiment": "JS-007",
+    "definition": "RSI = redundant self-improvement",
+    "research_commit": "241962009085c2a064e5b02222f5837453d5bb66",
+    "emulator_revision": "4c0f4fcffc4075430e631e8397af9e2d5a37c078"
+  },
+  "observation_status": "PARTIAL",
+  "observed_content": {
+    "seeds": [
+      {
+        "seed": 1,
+        "pairs": 1062,
+        "edits": 0,
+        "models": 0,
+        "activeSaved": 130,
+        "activeTargets": 13
+      },
+      {
+        "seed": 2,
+        "pairs": 578,
+        "edits": 2,
+        "models": 1,
+        "activeSaved": 34,
+        "activeTargets": 1
+      },
+      {
+        "seed": 3,
+        "pairs": 709,
+        "edits": 0,
+        "models": 0,
+        "activeSaved": 101,
+        "activeTargets": 11
+      },
+      {
+        "seed": 4,
+        "pairs": 578,
+        "edits": 2,
+        "models": 1,
+        "activeSaved": 34,
+        "activeTargets": 1
+      },
+      {
+        "seed": 5,
+        "pairs": 754,
+        "edits": 0,
+        "models": 0,
+        "activeSaved": 103,
+        "activeTargets": 9
+      }
+    ],
+    "metrics": {
+      "trials": 3681,
+      "originalWrong": 4,
+      "wrong": 0,
+      "context": 68,
+      "hWrong": 0,
+      "vWrong": 0,
+      "held": 0
+    },
+    "active": {
+      "saved": 402,
+      "paths": 35,
+      "visionOnly": 2,
+      "routeCalls": 0
+    },
+    "faults": {
+      "trials": 68,
+      "noH": 68,
+      "noV": 68,
+      "flipHolds": 136,
+      "flipRecovers": 136,
+      "bothLostHold": 68,
+      "commonWrong": 68,
+      "commonRejected": 68
+    },
+    "validation": {
+      "candidates": 2,
+      "promoted": 2,
+      "corruptedPromoted": 0,
+      "trials": 12,
+      "before": 6,
+      "after": 0
+    },
+    "gaps": [
+      {
+        "gap": 0,
+        "depth": 1,
+        "trials": 16,
+        "correct": 16
+      },
+      {
+        "gap": 1,
+        "depth": 2,
+        "trials": 16,
+        "correct": 16
+      },
+      {
+        "gap": 2,
+        "depth": 3,
+        "trials": 16,
+        "correct": 16
+      },
+      {
+        "gap": 4,
+        "depth": 5,
+        "trials": 16,
+        "correct": 16
+      },
+      {
+        "gap": 8,
+        "depth": 9,
+        "trials": 16,
+        "correct": 16
+      }
+    ],
+    "timeouts": 2,
+    "correctReplays": 2
+  },
+  "retrieval_log": [
+    "Used JS-006 at 24b125fbe1ae589d26a97fcb4567a1ae8065fc95 and the matching v3.9.1 fixture. Recovered the frozen map, planned walks and targets.",
+    "Replayed five seeds in Node 24.24 with a locally generated test cartridge. Two executions produced identical raw results and summary. Re-read all ten research files from GitHub."
+  ],
+  "claims": [
+    {
+      "status": "VERIFIED",
+      "text": "The new context rule applied to 68 of 3,681 ordered pairs. Four predictions changed and all matched."
+    },
+    {
+      "status": "VERIFIED",
+      "text": "All 402 saved moves and 35 paths reproduced. The original routes did not require this correction."
+    },
+    {
+      "status": "OBSERVED",
+      "text": "Agreement accepted 68 injected common errors. A separate replay check detected all of them. After automatic advancement, history and visible motion disagreed twice."
+    }
+  ],
+  "hypotheses": [
+    {
+      "status": "UNKNOWN",
+      "text": "Can Jane recognize when a memory expires if motion evidence becomes unavailable?"
+    }
+  ],
+  "ancestry_status": "UNKNOWN",
+  "related_records": [
+    "JS-006",
+    "INT-JANE-MEMORY-20261221-001"
+  ],
+  "limitations": [
+    "One generated world. Features and START probe selected after the earlier failures. No inference about external labs or training data.",
+    "Researchers supplied the rule choices. Learned outcomes are local to the fixture. The channels share an observer and emulator semantics. No runtime release."
+  ],
+  "media_archived": false,
+  "source_links": [
+    "https://github.com/DavidWise01/jane-skydive/blob/241962009085c2a064e5b02222f5837453d5bb66/evidence/JS-007.md",
+    "https://github.com/DavidWise01/jane-skydive/blob/241962009085c2a064e5b02222f5837453d5bb66/tests/check_redundancy.cjs",
+    "https://github.com/DavidWise01/jane-skydive/blob/241962009085c2a064e5b02222f5837453d5bb66/evidence/JS-007/summary.json",
+    "https://github.com/DavidWise01/jane-emu/blob/4c0f4fcffc4075430e631e8397af9e2d5a37c078/jane/src/nav.js",
+    "https://github.com/DavidWise01/jane-emu/blob/4c0f4fcffc4075430e631e8397af9e2d5a37c078/jane/tests/make_world.py"
+  ]
+}

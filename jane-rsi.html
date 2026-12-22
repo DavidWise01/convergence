@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jane · Redundant self-improvement | Convergence</title>
+<style>
+:root{color-scheme:dark;--ink:#f4f0df;--soft:#afc0c1;--hot:#ffaf72;--cool:#77e7c7;--line:#334549;--sheet:#112227}
+*{box-sizing:border-box}body{margin:0;background:#091619;color:var(--ink);font:17px/1.57 system-ui,sans-serif}main{max-width:1070px;margin:auto;padding:26px clamp(18px,5vw,60px) 56px}h1,h2,h3,p{margin:0 0 14px}h1,h2{line-height:1.05;letter-spacing:-.045em}h1{font-size:clamp(46px,8.7vw,92px);font-weight:640}h2{font-size:clamp(30px,4.5vw,46px)}h3{font-size:21px;line-height:1.3}header,section{padding:36px 0;border-bottom:1px solid var(--line)}nav,.label,summary,button{font:600 13px/1.5 ui-monospace,monospace;letter-spacing:.055em}nav,.split,.grid{display:flex;gap:22px;justify-content:space-between;flex-wrap:wrap}nav,.label{color:var(--cool);text-transform:uppercase}a{color:var(--cool);text-underline-offset:4px}em{font-style:normal;color:var(--hot)}.intro{font-size:clamp(19px,2.4vw,25px);max-width:790px}.split>div{flex:1 1 310px}.grid>article{flex:1 1 245px;padding:18px;background:var(--sheet);border-top:2px solid var(--cool)}article p,details p,small,.note{color:var(--soft)}article b{display:block;font-size:30px}p:last-child{margin-bottom:0}.bar{margin:8px 0 22px;background:var(--cool);height:14px;border-radius:2px;overflow:hidden}.bar i{display:block;height:100%;background:var(--hot)}.key{color:var(--hot);font-weight:700}button{background:transparent;border:1px solid var(--line);color:var(--ink);padding:10px 15px;cursor:pointer;border-radius:5px}button[aria-pressed=true]{background:var(--ink);color:#091619}button:hover{border-color:var(--cool)}#controls{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}#readout{font-size:20px;margin-bottom:18px}summary{cursor:pointer;font-size:16px;color:var(--ink);padding:15px 0}details{border-bottom:1px solid var(--line)}details p{padding-bottom:16px;max-width:840px}footer{padding-top:25px}footer a{display:inline-block;margin:0 15px 10px 0}table{width:100%;border-collapse:collapse;margin:18px 0;font-size:16px}td,th{border-bottom:1px solid var(--line);padding:10px 6px;text-align:left;vertical-align:top}th{color:var(--cool)}@media print{*{color:#111!important;background:white!important}#controls,.bar{display:none}section,article,details{break-inside:avoid}details>*{display:block}}
+
+.meter{height:13px;background:#30464b;border-radius:5px;overflow:hidden;margin-top:5px}.meter i{background:var(--cool);display:block;height:100%}.meter.fail i{background:var(--hot)}.counts{font-variant-numeric:tabular-nums}.counts td:nth-child(n+2){width:22%}.counts td:last-child{color:var(--cool);font-weight:650}
+.timeline{border-left:3px solid var(--hot);padding-left:18px;margin:24px 0}.timeline b{color:var(--hot)}.label{letter-spacing:.1em}.case{background:var(--sheet);padding:18px;border-radius:5px;margin-top:20px}
+@media(max-width:580px){.counts{font-size:13px}.counts td,.counts th{padding:9px 3px}h1{font-size:43px}.counts th{overflow-wrap:anywhere}nav{gap:5px}#controls{gap:5px}#controls button{padding:9px 13px}}
+
+#controls{gap:8px}.case{border-top:2px solid var(--cool)}#caseResult{padding:20px;background:#203237;border-left:4px solid var(--hot);margin:18px 0}#caseResult b{color:var(--hot)}.case p{margin-bottom:6px}.case h3{font-size:30px}button{min-height:45px}a{overflow-wrap:anywhere}
+</style></head><body><main>
+<nav><a href="jane-memory.html">← JS–006 / Memory</a><span>JS–007 · Dec 22, 2026</span></nav>
+<header><p class="label">Jane / RSI</p><h1>Redundant self-improvement</h1>
+<p class="intro">Jane learned two ways to tell the intro from the title. One remembers a button. The other watches motion. Waiting long enough makes them disagree.</p>
+<div class="grid"><article><span class="label">Previous conflicts</span><b>4 / 4</b><p>Corrected across 3,681 ordered pairs.</p></article><article><span class="label">Saved moves</span><b>402 / 402</b><p>Still matched their recorded destinations.</p></article><article><span class="label">Original paths</span><b>35 / 35</b><p>Still reached their targets from power-on.</p></article></div></header>
+<section><p class="label">01 / Explore the recorded cases</p><h2>What will START do next?</h2>
+<p>Jane gave two screens the same address. Select a test to compare the predictions with what the game actually did.</p>
+<div id="controls" role="group" aria-label="Recorded cases"><button aria-pressed="false">Idle first</button><button aria-pressed="false">START first</button><button aria-pressed="true">Wait 1,800 frames</button><button aria-pressed="false">Same wrong answer</button></div>
+<div aria-live="polite">
+<div class="split"><div class="case"><p class="label">History predicts</p><h3 id="h">Title</h3><p id="ha">No START recorded.</p></div><div class="case"><p class="label">Motion predicts</p><h3 id="v">Map</h3><p id="va">16 changed pixels in the median frame comparison.</p></div></div>
+<div id="caseResult"><b id="decision">Hold and replay</b><p id="reason">The intro ended on its own. The next START opened the map. Replaying the action confirmed the motion prediction.</p></div></div>
+<p class="note">These are selected outcomes from a generated cartridge, including a deliberate fault. This page displays the results without running an emulator.</p></section>
+<section><p class="label">02 / What changed</p><h2>Two ways to learn one correction</h2><p>The history test used the JavaScript console. The motion test advanced a separate WASM simulation by six idle frames and counted pixels that changed. Both learned from the next observed destination. Neither received the internal stage byte.</p>
+<p>On seeds 2 and 4, the original rule missed six of twelve validation cases. Both learners predicted all twelve correctly. Reversing both sets of answers failed validation. The other seeds kept their original rules.</p>
+<table><thead><tr><th>Test</th><th>Observed outcome</th></tr></thead><tbody>
+<tr><td>One learner missing</td><td>68/68 correct with each remaining learner</td></tr>
+<tr><td>Both missing</td><td>68/68 withheld</td></tr>
+<tr><td>One gives a wrong answer</td><td>136/136 conflicts detected. Replay supplied the answer.</td></tr>
+<tr><td>Both give the same wrong answer</td><td>Agreement accepted all 68 errors. The replay audit caught all 68.</td></tr>
+</tbody></table>
+<p class="note">The ordinary predictor can accept a shared mistake. The separate replay audit tested that risk. The two learners share a viewer, game and action rules.</p></section>
+<section><p class="label">03 / Time and memory</p><h2>How far back does Jane need to look?</h2>
+<p>After eight idle actions, the last eight buttons look identical in both histories. The ninth tells them apart. A single bit remembering START also worked until the game advanced on its own.</p>
+<table><thead><tr><th>Idle actions</th><th>Shortest useful history</th><th>Correct</th></tr></thead><tbody><tr><td>0</td><td>1 action<div class="meter"><i style="width:11.11111111111111%"></i></div></td><td>16 / 16</td></tr><tr><td>1</td><td>2 actions<div class="meter"><i style="width:22.22222222222222%"></i></div></td><td>16 / 16</td></tr><tr><td>2</td><td>3 actions<div class="meter"><i style="width:33.333333333333336%"></i></div></td><td>16 / 16</td></tr><tr><td>4</td><td>5 actions<div class="meter"><i style="width:55.55555555555556%"></i></div></td><td>16 / 16</td></tr><tr><td>8</td><td>9 actions<div class="meter"><i style="width:100%"></i></div></td><td>16 / 16</td></tr></tbody></table>
+<p>After 1,800 idle frames, history alone was stale in both tests. The motion signal and a fresh replay identified the map as the next destination.</p>
+<details><summary>Scope and limits</summary><p>Five seeds share one generated world. The extra rule applied to 68 paired predictions. The 35 original routes did not exercise it. This targeted test preserves the JS-006 map, uses Jane EMU v3.9.1, and leaves the playable emulator unchanged.</p></details></section>
+<footer><h3>Inspect the experiment</h3><a href="https://github.com/DavidWise01/jane-skydive/blob/241962009085c2a064e5b02222f5837453d5bb66/evidence/JS-007.md">Research report</a><a href="https://github.com/DavidWise01/jane-skydive/blob/241962009085c2a064e5b02222f5837453d5bb66/tests/check_redundancy.cjs">Test code</a><a href="https://github.com/DavidWise01/jane-skydive/blob/241962009085c2a064e5b02222f5837453d5bb66/evidence/JS-007/summary.json">Results</a><a href="evidence/candidates/2026-12-22-jane-rsi.json">Evidence record</a></footer>
+</main><script>
+const cases=[
+['Title','No START recorded.','Title','32 changed pixels in the median frame comparison.','Both predict the title','The intro was playing. Pressing START reached the title.'],
+['Map','A prior START was recorded.','Map','16 changed pixels in the median frame comparison.','Both predict the map','The first START skipped the intro. The second opened the map.'],
+['Title','No START recorded.','Map','16 changed pixels in the median frame comparison.','Hold and replay','The intro ended on its own. The next START opened the map. Replaying the action confirmed the motion prediction.'],
+['Title','Deliberately substituted answer.','Title','Deliberately substituted answer.','Agreement failed','In this fault example, the actual destination was the map. Only a replay exposed the shared mistake.']
+];
+const controls=[...document.querySelectorAll('button')];
+controls.forEach((b,i)=>b.addEventListener('click',()=>{
+controls.forEach((other,j)=>other.setAttribute('aria-pressed',String(i===j)));
+['h','ha','v','va','decision','reason'].forEach((id,j)=>document.getElementById(id).textContent=cases[i][j]);
+}));
+</script></body></html>
