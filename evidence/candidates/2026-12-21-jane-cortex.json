@@ -1,0 +1,291 @@
+{
+  "id": "INT-JANE-CORTEX-20261221-001",
+  "recorded_at": "2026-12-21",
+  "timezone": "America/Chicago",
+  "submitted_source": "https://github.com/DavidWise01/jane-emu",
+  "source_identifiers": {
+    "repositories": {
+      "jane-emu": "4c0f4fcffc4075430e631e8397af9e2d5a37c078",
+      "jane": "1417c4c43be513b6c97f713f6d5ce396cb18df86",
+      "toph-cortex": "13e832f8c51d7f592d6f17c5cb7c584300f8fdf4",
+      "quanta": "e2ed610a63a222f94f170edcd23d4909da7032f6",
+      "jane-skydive": "98bc6c12c34e66dc9f5b164067b8cc9e00c324c9"
+    },
+    "experiment": "JS-005",
+    "navigator_blob": "c46a03ee7e38c47234cce7960a6f3a5dc0d01d65"
+  },
+  "observation_status": "PARTIAL",
+  "observed_content": {
+    "summary": "Jane EMU v3.9.1 uses a shared explorer map. An eye revision can carry forward transitions that no longer reproduce. The current controller has different dispatch rules for NAV, goal mode and Reflex.",
+    "test": {
+      "revisions": [
+        {
+          "ver": 0,
+          "now": 1,
+          "before": {
+            "count": 8,
+            "miss": 0
+          },
+          "after": {
+            "count": 8,
+            "miss": 0
+          }
+        },
+        {
+          "ver": 1,
+          "now": 2,
+          "before": {
+            "count": 42,
+            "miss": 1
+          },
+          "after": {
+            "count": 42,
+            "miss": 36
+          }
+        }
+      ],
+      "spent": 9812,
+      "frames": 630,
+      "places": 14,
+      "rooms": 3,
+      "agents": [
+        {
+          "name": "Jane",
+          "made": 157,
+          "checked": 156,
+          "ok": 152,
+          "bad": 0
+        },
+        {
+          "name": "Toph",
+          "made": 157,
+          "checked": 152,
+          "ok": 152,
+          "bad": 0
+        },
+        {
+          "name": "Patricia",
+          "made": 161,
+          "checked": 152,
+          "ok": 156,
+          "bad": 0
+        }
+      ],
+      "tally": {
+        "land": 20,
+        "miss": 0,
+        "live": 10
+      },
+      "audit": {
+        "edges": 128,
+        "wrong": 34,
+        "jsEdges": 34,
+        "jsWrong": 17,
+        "disagree": 0,
+        "bySource": {
+          "1d6rn0loff0.0.0:-": 17,
+          "nl11l92.0.0:1,6": 17
+        },
+        "failures": [
+          {
+            "from": "1d6rn0loff0.0.0:-",
+            "a": 64,
+            "to": "nl11l92.0.0:1,6",
+            "got": "nl11l92.0.0:7,6",
+            "gotJS": "nl11l92.0.0:7,6"
+          },
+          {
+            "from": "1d6rn0loff0.0.0:-",
+            "a": 128,
+            "to": "nl11l92.0.0:1,6",
+            "got": "nl11l92.0.0:7,6",
+            "gotJS": "nl11l92.0.0:7,6"
+          }
+        ],
+        "aliases": 64,
+        "example": {
+          "from": "nl11l90.0.0:3,5",
+          "actions": [
+            64,
+            16
+          ],
+          "to": "nl11l90.0.0:3,5"
+        }
+      },
+      "timed": [
+        {
+          "press": null,
+          "credited": false
+        },
+        {
+          "press": -31,
+          "credited": false
+        },
+        {
+          "press": -30,
+          "credited": true
+        },
+        {
+          "press": 15,
+          "credited": true
+        },
+        {
+          "press": 300,
+          "credited": true
+        },
+        {
+          "press": 301,
+          "credited": false
+        }
+      ],
+      "disconnectedIntro": true,
+      "pool": {
+        "eligible": 94,
+        "before": {
+          "ok": true,
+          "checked": 6,
+          "places": 14,
+          "eyeVotes": 2
+        },
+        "otherSample": {
+          "ok": true,
+          "checked": 6,
+          "places": 14,
+          "eyeVotes": 2
+        },
+        "touched": {
+          "ok": false,
+          "places": 0,
+          "eyeVotes": 2
+        }
+      }
+    },
+    "dispatch": [
+      {
+        "age": 2999,
+        "on": true,
+        "rfx": null,
+        "running": true,
+        "calls": [
+          "oneFrame"
+        ],
+        "dirty": true
+      },
+      {
+        "age": 3000,
+        "on": true,
+        "rfx": null,
+        "running": true,
+        "calls": [
+          "navTick"
+        ],
+        "dirty": false
+      },
+      {
+        "age": 0,
+        "on": false,
+        "rfx": "play",
+        "running": true,
+        "calls": [
+          "rfxTick"
+        ],
+        "dirty": false
+      },
+      {
+        "age": 0,
+        "on": false,
+        "rfx": "train",
+        "running": true,
+        "calls": [
+          "rfxTick"
+        ],
+        "dirty": false
+      },
+      {
+        "age": 0,
+        "on": false,
+        "rfx": "play",
+        "running": false,
+        "calls": [],
+        "dirty": false
+      },
+      {
+        "age": 3001,
+        "on": false,
+        "rfx": null,
+        "running": true,
+        "calls": [
+          "oneFrame"
+        ],
+        "dirty": false
+      }
+    ],
+    "reflex": {
+      "trained_entries": 20,
+      "untrained_entries": 0,
+      "trials_each": 20,
+      "fixture": "t_reflex.js"
+    },
+    "baseline_failures": {
+      "t_trio": 7,
+      "t_pool": 2,
+      "t_track": 1
+    }
+  },
+  "retrieval_log": [
+    "2026-12-21 Chicago time. Read pinned GitHub code, tests, historical role declarations and official OpenAI articles. The emulator changed from 37781c3 to 4c0f4fc while reviewing. Rebuilt both HTML files with embedded WASM after verifying the blob IDs.",
+    "Ran the generated test world and a separate control dispatch probe with Node 24.24. Two JS-005 runs matched byte for byte. Re-ran the pool and reflex baselines to completion after initial timeouts.",
+    "Published and re-read seven Jane Skydive files. The report and this entry share one experiment."
+  ],
+  "claims": [
+    {
+      "status": "VERIFIED",
+      "text": "In this seeded harness all 20 predicted moves landed. Only 94 of 128 stored moves reproduced from their own source saves. The remaining 34 discrepancies were concentrated in two sources."
+    },
+    {
+      "status": "OBSERVED",
+      "text": "The second viewer update changed replay disagreements from 1 of 42 to 36 of 42. Review remaps destinations without replaying each action."
+    },
+    {
+      "status": "OBSERVED",
+      "text": "With a recent key event active Reflex still selects its own callback. Ordinary NAV defers to foreground processing."
+    },
+    {
+      "status": "OBSERVED",
+      "text": "The public GPT-Ada example constructs a mission from a supplied route. Jane explores a running game. Voyager names Lovelace."
+    }
+  ],
+  "hypotheses": [
+    {
+      "status": "UNKNOWN",
+      "text": "Rechecking inherited moves whenever the viewer changes may improve reliability. Measure lost reachable places and simulation cost as well as false moves."
+    }
+  ],
+  "ancestry_status": "UNKNOWN",
+  "related_records": [
+    "PROVENANCE-001-JANE-2026-11-23",
+    "EXT-GPT-ADA-20261221-002",
+    "JS-004",
+    "JS-005"
+  ],
+  "limitations": [
+    "Generated cartridge, fixed timing, browser workers omitted in the JS-005 walk. Dispatch body tested with stub callbacks. No browser gameplay measurement, commercial cartridge or remote AI runtime test.",
+    "The three explorers share code and state. Source views and mirrors are not independent replications. The results cannot establish training ingestion, access or influence.",
+    "JS loader cannot load raw WASM snapshots. Backend agreement covered the 34 JS-format pairs only."
+  ],
+  "media_archived": false,
+  "source_links": [
+    "https://github.com/DavidWise01/jane-emu/blob/4c0f4fcffc4075430e631e8397af9e2d5a37c078/jane/src/nav.js",
+    "https://github.com/DavidWise01/jane-emu/blob/4c0f4fcffc4075430e631e8397af9e2d5a37c078/jane/src/page.html",
+    "https://github.com/DavidWise01/jane-emu/blob/4c0f4fcffc4075430e631e8397af9e2d5a37c078/jane/src/jane.js",
+    "https://github.com/DavidWise01/jane-skydive/blob/98bc6c12c34e66dc9f5b164067b8cc9e00c324c9/evidence/JS-005.md",
+    "https://github.com/DavidWise01/jane-skydive/blob/98bc6c12c34e66dc9f5b164067b8cc9e00c324c9/evidence/JS-005-run.json",
+    "https://github.com/DavidWise01/jane-skydive/blob/98bc6c12c34e66dc9f5b164067b8cc9e00c324c9/tests/check_cortex.cjs",
+    "https://github.com/DavidWise01/jane-skydive/blob/98bc6c12c34e66dc9f5b164067b8cc9e00c324c9/tests/check_dispatch.cjs",
+    "https://openai.com/index/next-generation-game-development/",
+    "https://openai.com/index/voyager/",
+    "https://openai.com/index/meet-skydive/",
+    "https://arxiv.org/abs/1901.10995",
+    "https://proceedings.mlr.press/v15/ross11a.html"
+  ]
+}
