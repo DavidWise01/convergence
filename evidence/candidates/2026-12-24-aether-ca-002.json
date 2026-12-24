@@ -1,0 +1,29 @@
+{
+  "id": "AETHER-CA-002",
+  "date": "2026-12-24",
+  "rules": [
+    "A+B=C",
+    "C+A=D",
+    "C+B=E",
+    "D+E=F"
+  ],
+  "grid": "3x3 periodic von Neumann",
+  "initialConfigurations": 512,
+  "generations": 6,
+  "assertions": 55296,
+  "failures": 0,
+  "saturatedByGeneration": [
+    0,
+    0,
+    0,
+    510,
+    510,
+    510,
+    510
+  ],
+  "checks": [
+    "retention",
+    "F local prerequisite"
+  ],
+  "limitations": "Synthetic rule, no empirical internet inference"
+}
