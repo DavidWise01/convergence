@@ -1,0 +1,34 @@
+{
+  "id": "AETHER-CA-005",
+  "date": "2026-12-24",
+  "trials": 589824,
+  "assertions": 5308416,
+  "failures": 0,
+  "target": 165,
+  "rule": "Opposing deterministic bit correction; after each step overwrite low k receiver bits with source bits; retain isolated receiver control.",
+  "generation2": {
+    "matching": [
+      1462,
+      2332,
+      3628,
+      5528,
+      8336,
+      12704,
+      20224,
+      34816,
+      65536
+    ],
+    "changed": [
+      0,
+      30720,
+      45312,
+      52832,
+      57200,
+      60008,
+      61908,
+      63204,
+      64074
+    ]
+  },
+  "limitations": "Synthetic prescribed target and membrane; not empirical evidence of ingestion."
+}
