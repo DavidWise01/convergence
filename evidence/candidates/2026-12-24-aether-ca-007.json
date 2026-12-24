@@ -1,0 +1,22 @@
+{
+  "id": "AETHER-CA-007",
+  "date": "2026-12-24",
+  "configurations": 16777216,
+  "assertions": 67108864,
+  "failures": 0,
+  "unchanged": 65536,
+  "changed": 16711680,
+  "histogram": [
+    65536,
+    524288,
+    1835008,
+    3670016,
+    4587520,
+    3670016,
+    1835008,
+    524288,
+    65536
+  ],
+  "rule": "B=b XOR rot(a); C=c XOR rot(B); A=a XOR rot(C); rot is eight-bit left rotation by one.",
+  "limitations": "Synthetic reversible linear transformations, not empirical transmission."
+}
