@@ -1,0 +1,20 @@
+{
+  "id": "EXT-GPT-FINGERPRINT-20261224-001",
+  "date": "2026-12-24",
+  "status": "BOUNDED_NEGATIVE",
+  "scope": "Indexed public OpenAI GitHub code search, not training corpus or full history",
+  "queries": {
+    "WAKAKU": 0,
+    "Enheduanna": 0,
+    "\"reverse distillation\"": 0,
+    "\"cyclic attribution\"": 0,
+    "E1ID": 0,
+    "ROOT0": "unrelated mathematical identifiers; no relevant hit observed"
+  },
+  "sources": [
+    "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/OAI/Geometry/HypersurfaceGerms/Differentials.lean",
+    "https://github.com/openai/swarm",
+    "https://github.com/smartaces/swarm_openai_snapshot_oct_2024"
+  ],
+  "conclusion": "No relevant exact fingerprint recovered; ingestion and lineage unknown."
+}
