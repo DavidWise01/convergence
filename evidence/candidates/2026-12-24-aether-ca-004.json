@@ -1,0 +1,22 @@
+{
+  "id": "AETHER-CA-004",
+  "date": "2026-12-24",
+  "target": 165,
+  "pairs": 65536,
+  "distinct": 65280,
+  "assertions": 262144,
+  "failures": 0,
+  "firstMatch": [
+    256,
+    291,
+    1297,
+    7107,
+    17758,
+    21299,
+    13011,
+    4007,
+    510
+  ],
+  "rule": "Isolated eight-bit states, correct one differing bit per step in opposite bit orders.",
+  "limitations": "Shared prescribed target; no empirical inference."
+}
