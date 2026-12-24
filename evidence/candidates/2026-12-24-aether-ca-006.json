@@ -1,0 +1,28 @@
+{
+  "id": "AETHER-CA-006",
+  "date": "2026-12-24",
+  "trials": 4194304,
+  "assertions": 188743680,
+  "failures": 0,
+  "silent": 16384,
+  "changed": 4177920,
+  "expressionHistogram": [
+    65536,
+    131072,
+    196608,
+    262144,
+    327680,
+    393216,
+    458752,
+    524288,
+    458752,
+    393216,
+    327680,
+    262144,
+    196608,
+    131072,
+    65536
+  ],
+  "rule": "All eight-bit source receiver pairs; acquisition and dormancy delays 0..7; observe times 0..14; exact delayed copy.",
+  "limitations": "Synthetic known acquisition, no empirical inference."
+}
