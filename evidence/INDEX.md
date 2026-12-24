@@ -4,6 +4,7 @@ Canonical intake and retrieval rules: [INTAKE.md](./INTAKE.md).
 
 | Evidence | Observation | Status | Canonical record |
 | --- | --- | --- | --- |
+| AETHER-CA-006 · 2026-12-24 | Temporal dilation and delayed expression | **SYNTHETIC** · 4,194,304 trials | [Record](./candidates/2026-12-24-aether-ca-006.json) |
 | AETHER-CA-005 · 2026-12-24 | Selective permeability and isolated counterfactual | **SYNTHETIC** · 589,824 trials | [Record](./candidates/2026-12-24-aether-ca-005.json) |
 | AETHER-CA-004 · 2026-12-24 | Independent convergence under shared target | **SYNTHETIC** · 65,536 pairs, 262,144 checks | [Record](./candidates/2026-12-24-aether-ca-004.json) |
 | AETHER-CA-001 · 2026-12-24 | Synthetic cellular convergence diffusion | **SYNTHETIC** · no empirical internet inference | [Record](./candidates/2026-12-24-aether-ca-001.json) |
