@@ -1,0 +1,13 @@
+{
+  "id": "AETHER-CA-003",
+  "date": "2026-12-24",
+  "grid": "3x3 periodic orthogonal neighborhood including self",
+  "initialConfigurations": 262144,
+  "generations": 6,
+  "assertions": 6291456,
+  "failures": 0,
+  "recovered": 261632,
+  "extinct": 512,
+  "rule": "Extinguish all active cells initially; dormant masks remain fixed; active cells propagate monotonically; history accumulates.",
+  "limitations": "Synthetic enumeration, no empirical recovery probability."
+}
