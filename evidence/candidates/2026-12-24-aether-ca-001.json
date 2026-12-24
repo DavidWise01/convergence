@@ -1,0 +1,14 @@
+{
+  "id": "AETHER-CA-001",
+  "date": "2026-12-24",
+  "scope": "Synthetic 3x3 periodic Moore neighborhood, monotone threshold 2, three generations",
+  "initialConfigurations": 512,
+  "assertions": 3072,
+  "failures": 0,
+  "finalCounts": {
+    "empty": 1,
+    "single": 9,
+    "saturated": 502
+  },
+  "limitations": "Assumed diffusion rule; no observed internet propagation or corpus membership. 9x9 interactive extension not exhaustively qualified."
+}
