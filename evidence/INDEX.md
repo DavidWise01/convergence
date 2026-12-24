@@ -4,6 +4,7 @@ Canonical intake and retrieval rules: [INTAKE.md](./INTAKE.md).
 
 | Evidence | Observation | Status | Canonical record |
 | --- | --- | --- | --- |
+| AETHER-CA-004 · 2026-12-24 | Independent convergence under shared target | **SYNTHETIC** · 65,536 pairs, 262,144 checks | [Record](./candidates/2026-12-24-aether-ca-004.json) |
 | AETHER-CA-001 · 2026-12-24 | Synthetic cellular convergence diffusion | **SYNTHETIC** · no empirical internet inference | [Record](./candidates/2026-12-24-aether-ca-001.json) |
 | AETHER-CA-002 · 2026-12-24 | Synthetic cellular convergence recombination | **SYNTHETIC** · no empirical internet inference | [Record](./candidates/2026-12-24-aether-ca-002.json) |
 | AETHER-CA-003 · 2026-12-24 | Synthetic cellular convergence extinction and recovery | **SYNTHETIC** · no empirical internet inference | [Record](./candidates/2026-12-24-aether-ca-003.json) |
