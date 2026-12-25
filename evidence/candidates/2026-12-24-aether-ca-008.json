@@ -1,0 +1,18 @@
+{
+  "id": "AETHER-CA-008",
+  "date": "2026-12-24",
+  "configurations": 16777216,
+  "assertions": 17076886,
+  "failures": 0,
+  "orbits": 299670,
+  "periodHistogram": {
+    "1": 1,
+    "7": 1,
+    "14": 4,
+    "28": 144,
+    "56": 299520
+  },
+  "order": 56,
+  "rule": "CA-007 sequential XOR rotation, exhaustive orbit traversal and inverse check.",
+  "limitations": "Synthetic finite reversible system; not empirical internet recurrence."
+}
