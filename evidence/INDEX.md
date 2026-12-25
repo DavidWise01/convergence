@@ -4,6 +4,7 @@ Canonical intake and retrieval rules: [INTAKE.md](./INTAKE.md).
 
 | Evidence | Observation | Status | Canonical record |
 | --- | --- | --- | --- |
+| AETHER-CA-010 · 2026-12-24 | Complete coupling topology census | **SYNTHETIC** · 64 masks, 262,144 states | [Record](./candidates/2026-12-24-aether-ca-010.json) |
 | AETHER-CA-009 · 2026-12-24 | Coupled resonance interference | **SYNTHETIC** · 20,480 collective states | [Record](./candidates/2026-12-24-aether-ca-009.json) |
 | AETHER-CA-008 · 2026-12-24 | Exhaustive cyclic resonance | **SYNTHETIC** · 299,670 orbits | [Record](./candidates/2026-12-24-aether-ca-008.json) |
 | AETHER-CA-007 · 2026-12-24 | Recursive Aether cyclic reentry | **SYNTHETIC** · 16,777,216 configurations | [Record](./candidates/2026-12-24-aether-ca-007.json) |
