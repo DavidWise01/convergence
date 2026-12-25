@@ -4,6 +4,7 @@ Canonical intake and retrieval rules: [INTAKE.md](./INTAKE.md).
 
 | Evidence | Observation | Status | Canonical record |
 | --- | --- | --- | --- |
+| AETHER-CA-013 · 2026-12-25 | Constitutional diversity selection | **SYNTHETIC** · six objective weights | [Record](./candidates/2026-12-25-aether-ca-013.json) |
 | AETHER-CA-012 · 2026-12-24 | Adaptive topology selection and attractors | **SYNTHETIC** · 262,144 states | [Record](./candidates/2026-12-24-aether-ca-012.json) |
 | AETHER-CA-011 · 2026-12-24 | Living topology autonomous recurrence | **SYNTHETIC** · 262,144 states | [Record](./candidates/2026-12-24-aether-ca-011.json) |
 | AETHER-CA-010 · 2026-12-24 | Complete coupling topology census | **SYNTHETIC** · 64 masks, 262,144 states | [Record](./candidates/2026-12-24-aether-ca-010.json) |
