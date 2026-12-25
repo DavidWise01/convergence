@@ -1,0 +1,26 @@
+{
+  "id": "AETHER-CA-014",
+  "date": "2026-12-25",
+  "states": 262144,
+  "successors": 133120,
+  "hist": {
+    "1": 62464,
+    "2": 33792,
+    "3": 20992,
+    "4": 11136,
+    "5": 3904,
+    "6": 768,
+    "7": 64
+  },
+  "max": 7,
+  "checks": 786432,
+  "fail": 0,
+  "bits": 356352,
+  "admitted": [
+    133120,
+    203776,
+    256512,
+    262144
+  ],
+  "rule": "CA-012 successor map; predecessor rank in ascending state order; fixed budget admits ranks below 2^budget, otherwise refuses without committing."
+}
