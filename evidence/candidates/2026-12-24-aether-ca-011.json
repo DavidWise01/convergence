@@ -1,0 +1,29 @@
+{
+  "id": "AETHER-CA-011",
+  "date": "2026-12-24",
+  "states": 262144,
+  "checks": 262230,
+  "fail": 0,
+  "changes": 258048,
+  "max": 160468,
+  "orbits": 86,
+  "hist": {
+    "1": 64,
+    "4": 3,
+    "5": 1,
+    "18": 3,
+    "21": 1,
+    "26": 1,
+    "32": 1,
+    "44": 3,
+    "97": 2,
+    "398": 1,
+    "1008": 1,
+    "1818": 1,
+    "16626": 2,
+    "64660": 1,
+    "160468": 1
+  },
+  "rule": "CA-010 coupling followed by m XOR a XOR b using updated fields; invert mask first.",
+  "limitations": "Synthetic reversible state-dependent topology."
+}
