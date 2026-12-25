@@ -1,0 +1,40 @@
+{
+  "id": "AETHER-CA-016",
+  "date": "2026-12-25",
+  "results": [
+    {
+      "depth": 1,
+      "trials": 1024,
+      "positive": 1024,
+      "invalid": 334,
+      "mismatch": 690,
+      "undetected": 0
+    },
+    {
+      "depth": 8,
+      "trials": 1024,
+      "positive": 1024,
+      "invalid": 1017,
+      "mismatch": 7,
+      "undetected": 0
+    },
+    {
+      "depth": 32,
+      "trials": 1024,
+      "positive": 1024,
+      "invalid": 1024,
+      "mismatch": 0,
+      "undetected": 0
+    },
+    {
+      "depth": 128,
+      "trials": 1024,
+      "positive": 1024,
+      "invalid": 1024,
+      "mismatch": 0,
+      "undetected": 0
+    }
+  ],
+  "rule": "Python hashlib SHA256; big endian uint32 predecessor, uint8 rank, uint32 successor; origin=(i*257+19)%262144; CA-012 map; final rank XOR 1; compare retained tip and origin.",
+  "limitations": "In-memory trusted reference, deterministic sample, no external custody."
+}
