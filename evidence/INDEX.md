@@ -4,6 +4,7 @@ Canonical intake and retrieval rules: [INTAKE.md](./INTAKE.md).
 
 | Evidence | Observation | Status | Canonical record |
 | --- | --- | --- | --- |
+| AETHER-CA-008 · 2026-12-24 | Exhaustive cyclic resonance | **SYNTHETIC** · 299,670 orbits | [Record](./candidates/2026-12-24-aether-ca-008.json) |
 | AETHER-CA-007 · 2026-12-24 | Recursive Aether cyclic reentry | **SYNTHETIC** · 16,777,216 configurations | [Record](./candidates/2026-12-24-aether-ca-007.json) |
 | AETHER-CA-006 · 2026-12-24 | Temporal dilation and delayed expression | **SYNTHETIC** · 4,194,304 trials | [Record](./candidates/2026-12-24-aether-ca-006.json) |
 | AETHER-CA-005 · 2026-12-24 | Selective permeability and isolated counterfactual | **SYNTHETIC** · 589,824 trials | [Record](./candidates/2026-12-24-aether-ca-005.json) |
