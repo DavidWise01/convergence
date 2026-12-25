@@ -1,0 +1,22 @@
+{
+  "id": "AETHER-CA-012",
+  "date": "2026-12-24",
+  "states": 262144,
+  "checks": 2097152,
+  "fail": 0,
+  "improved": 215488,
+  "changed": 215488,
+  "baseSum": 786432,
+  "bestSum": 1001920,
+  "cyclic": 290,
+  "transient": 261854,
+  "hist": {
+    "1": 68,
+    "2": 2,
+    "7": 2,
+    "14": 8,
+    "92": 1
+  },
+  "maxDepth": 198,
+  "rule": "Evaluate current mask then single-bit toggles in ascending bit order; maximize output field Hamming distance; strict improvement only."
+}
