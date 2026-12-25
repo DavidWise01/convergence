@@ -4,6 +4,7 @@ Canonical intake and retrieval rules: [INTAKE.md](./INTAKE.md).
 
 | Evidence | Observation | Status | Canonical record |
 | --- | --- | --- | --- |
+| AETHER-CA-016 · 2026-12-25 | Akashic SHA256 integrity | **SYNTHETIC** · 8,192 controls | [Record](./candidates/2026-12-25-aether-ca-016.json) |
 | AETHER-CA-015 · 2026-12-25 | Akashic cumulative recovery | **SYNTHETIC** · four trajectory lengths | [Record](./candidates/2026-12-25-aether-ca-015.json) |
 | AETHER-CA-014 · 2026-12-25 | Recoverable admission and refusal | **SYNTHETIC** · 262,144 states | [Record](./candidates/2026-12-25-aether-ca-014.json) |
 | AETHER-CA-013 · 2026-12-25 | Constitutional diversity selection | **SYNTHETIC** · six objective weights | [Record](./candidates/2026-12-25-aether-ca-013.json) |
