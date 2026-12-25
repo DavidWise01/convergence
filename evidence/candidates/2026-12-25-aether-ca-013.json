@@ -1,0 +1,57 @@
+{
+  "id": "AETHER-CA-013",
+  "date": "2026-12-25",
+  "results": [
+    {
+      "lambda": 0,
+      "distinct": 133120,
+      "cyclic": 290,
+      "cycles": 81,
+      "max": 92,
+      "mean": 3.822021484375
+    },
+    {
+      "lambda": 0.25,
+      "distinct": 133120,
+      "cyclic": 298,
+      "cycles": 88,
+      "max": 50,
+      "mean": 3.72607421875
+    },
+    {
+      "lambda": 0.5,
+      "distinct": 140672,
+      "cyclic": 598,
+      "cycles": 169,
+      "max": 110,
+      "mean": 3.328857421875
+    },
+    {
+      "lambda": 1,
+      "distinct": 111616,
+      "cyclic": 359,
+      "cycles": 148,
+      "max": 118,
+      "mean": 3.16748046875
+    },
+    {
+      "lambda": 2,
+      "distinct": 133120,
+      "cyclic": 321,
+      "cycles": 154,
+      "max": 43,
+      "mean": 2.837646484375
+    },
+    {
+      "lambda": 4,
+      "distinct": 133120,
+      "cyclic": 321,
+      "cycles": 154,
+      "max": 43,
+      "mean": 2.837646484375
+    }
+  ],
+  "checks": 11010048,
+  "fail": 0,
+  "rule": "Score=4*Hamming-l*baseline indegree; baseline CA-012 predecessor counts frozen; current mask then ascending toggles; strict improvement."
+}
