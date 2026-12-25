@@ -1,0 +1,52 @@
+{
+  "id": "AETHER-CA-017",
+  "date": "2026-12-25",
+  "states": 262144,
+  "results": [
+    {
+      "t": 0,
+      "distinct": 262144,
+      "max": 1,
+      "pairs": 0,
+      "probability": 0
+    },
+    {
+      "t": 1,
+      "distinct": 133120,
+      "max": 7,
+      "pairs": 215488,
+      "probability": 0.000006271550141525808
+    },
+    {
+      "t": 8,
+      "distinct": 16478,
+      "max": 472,
+      "pairs": 7223745,
+      "probability": 0.00021023945174253948
+    },
+    {
+      "t": 32,
+      "distinct": 2928,
+      "max": 1758,
+      "pairs": 64827964,
+      "probability": 0.0018867492704885192
+    },
+    {
+      "t": 128,
+      "distinct": 552,
+      "max": 6051,
+      "pairs": 421094046,
+      "probability": 0.012255496472132905
+    },
+    {
+      "t": 256,
+      "distinct": 290,
+      "max": 7197,
+      "pairs": 570965407,
+      "probability": 0.01661734379212388
+    }
+  ],
+  "checks": 6,
+  "fail": 0,
+  "rule": "CA-012 deterministic map; propagate counts of distinct initial states; unordered distinct-origin collision pairs; no cryptographic hashes executed."
+}
