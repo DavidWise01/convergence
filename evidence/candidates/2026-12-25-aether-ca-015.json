@@ -1,0 +1,39 @@
+{
+  "id": "AETHER-CA-015",
+  "date": "2026-12-25",
+  "states": 262144,
+  "checks": 44302336,
+  "fail": 0,
+  "results": [
+    {
+      "n": 1,
+      "transitions": 262144,
+      "bits": 356352,
+      "invalid": 87424,
+      "validWrong": 174720
+    },
+    {
+      "n": 8,
+      "transitions": 2097152,
+      "bits": 2883741,
+      "invalid": 84559,
+      "validWrong": 177585
+    },
+    {
+      "n": 32,
+      "transitions": 8388608,
+      "bits": 12513634,
+      "invalid": 64069,
+      "validWrong": 198075
+    },
+    {
+      "n": 128,
+      "transitions": 33554432,
+      "bits": 58158507,
+      "invalid": 22541,
+      "validWrong": 239603
+    }
+  ],
+  "rule": "CA-012 map; ascending predecessor rank; reverse ordered ranks from final state; final rank low-bit flip control.",
+  "limitations": "In-memory trajectories and shared recovery table; no durable archive or authentication."
+}
