@@ -1,0 +1,46 @@
+{
+  "id": "AETHER-CA-009",
+  "date": "2026-12-24",
+  "states": 20480,
+  "assertions": 21950,
+  "failures": 0,
+  "orbitHistograms": {
+    "0": {
+      "1": 1,
+      "7": 9,
+      "14": 288
+    },
+    "1": {
+      "1": 2,
+      "2": 1,
+      "4": 3,
+      "7": 18,
+      "8": 6,
+      "14": 9,
+      "28": 27,
+      "56": 54
+    },
+    "2": {
+      "1": 4,
+      "2": 6,
+      "3": 20,
+      "4": 60,
+      "6": 30,
+      "12": 300
+    },
+    "4": {
+      "1": 4,
+      "2": 6,
+      "4": 12,
+      "8": 120,
+      "16": 192
+    },
+    "6": {
+      "1": 1,
+      "7": 9,
+      "14": 288
+    }
+  },
+  "rule": "Two three-cell fields with two-bit cells; A evolves forward, B inverse; B XOR A masked, then A XOR B masked.",
+  "limitations": "Synthetic reversible coupling, same isolated order, selected contiguous masks."
+}
