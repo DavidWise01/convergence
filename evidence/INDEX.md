@@ -4,6 +4,7 @@ Canonical intake and retrieval rules: [INTAKE.md](./INTAKE.md).
 
 | Evidence | Observation | Status | Canonical record |
 | --- | --- | --- | --- |
+| AETHER-CA-023 · 2026-12-26 | Ancestral entropy | **SYNTHETIC** · five evolutionary families | [Record](./candidates/2026-12-26-aether-ca-023.json) |
 | AETHER-CA-022 · 2026-12-26 | Polygenesis | **SYNTHETIC** · five evolutionary objectives | [Record](./candidates/2026-12-26-aether-ca-022.json) |
 | AETHER-CA-021 · 2026-12-26 | Architectural symmetry | **SYNTHETIC** · three transformations | [Record](./candidates/2026-12-26-aether-ca-021.json) |
 | AETHER-CA-020 · 2026-12-26 | Spectral influence geometry | **SYNTHETIC** · six full matrices | [Record](./candidates/2026-12-26-aether-ca-020.json) |
