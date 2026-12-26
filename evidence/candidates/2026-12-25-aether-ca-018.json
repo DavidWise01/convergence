@@ -1,0 +1,64 @@
+{
+  "id": "AETHER-CA-018",
+  "date": "2026-12-25",
+  "pairs": 131072,
+  "results": [
+    {
+      "t": 0,
+      "unseeded": 0,
+      "seeded": 131072,
+      "equal": 0,
+      "other": 0,
+      "hamming": 131072,
+      "delta": 1
+    },
+    {
+      "t": 1,
+      "unseeded": 49152,
+      "seeded": 49152,
+      "equal": 0,
+      "other": 131072,
+      "hamming": 916352,
+      "delta": 0
+    },
+    {
+      "t": 8,
+      "unseeded": 46240,
+      "seeded": 48504,
+      "equal": 120,
+      "other": 130952,
+      "hamming": 1134046,
+      "delta": 0.01727294921875
+    },
+    {
+      "t": 32,
+      "unseeded": 37202,
+      "seeded": 37328,
+      "equal": 333,
+      "other": 130739,
+      "hamming": 1084688,
+      "delta": 0.0009613037109375
+    },
+    {
+      "t": 128,
+      "unseeded": 12968,
+      "seeded": 13010,
+      "equal": 1638,
+      "other": 129434,
+      "hamming": 723802,
+      "delta": 0.0003204345703125
+    },
+    {
+      "t": 256,
+      "unseeded": 7441,
+      "seeded": 6766,
+      "equal": 2191,
+      "other": 128881,
+      "hamming": 579018,
+      "delta": -0.00514984130859375
+    }
+  ],
+  "checks": 6,
+  "fail": 0,
+  "rule": "CA-012 deterministic map; pair every bit-zero origin with its bit-one counterpart; measure marker prevalence and paired differences; check monotone coalescence at six observation boundaries."
+}
