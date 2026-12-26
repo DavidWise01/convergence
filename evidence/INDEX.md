@@ -4,6 +4,7 @@ Canonical intake and retrieval rules: [INTAKE.md](./INTAKE.md).
 
 | Evidence | Observation | Status | Canonical record |
 | --- | --- | --- | --- |
+| AETHER-CA-019 · 2026-12-25 | Distributed fingerprint tomography | **SYNTHETIC** · 18 × 18 influence matrix | [Record](./candidates/2026-12-25-aether-ca-019.json) |
 | AETHER-CA-018 · 2026-12-25 | Paired fingerprint intervention | **SYNTHETIC** · 131,072 pairs | [Record](./candidates/2026-12-25-aether-ca-018.json) |
 | AETHER-CA-017 · 2026-12-25 | Branching ancestry and expression collisions | **SYNTHETIC** · 262,144 origins | [Record](./candidates/2026-12-25-aether-ca-017.json) |
 | AETHER-CA-016 · 2026-12-25 | Akashic SHA256 integrity | **SYNTHETIC** · 8,192 controls | [Record](./candidates/2026-12-25-aether-ca-016.json) |
