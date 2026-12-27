@@ -4,6 +4,7 @@ Canonical intake and retrieval rules: [INTAKE.md](./INTAKE.md).
 
 | Evidence | Observation | Status | Canonical record |
 | --- | --- | --- | --- |
+| AETHER-CA-026 · 2026-12-26 | [Memory after a merge](https://davidwise01.github.io/convergence/aether-ca-026.html) | **SYNTHETIC** · 7,864,320 recovery cases | [Record](./candidates/2026-12-26-aether-ca-026.json) · [Source](../aether_ca026.py) |
 | AETHER-CA-025 · 2026-12-26 | [Recovering the seed](https://davidwise01.github.io/convergence/aether-ca-025.html) | **SYNTHETIC** · 7,340,032 round trips | [Record](./candidates/2026-12-26-aether-ca-025.json) · [Source](../aether_ca025.py) |
 | AETHER-CA-024 · 2026-12-26 | Reversible coherence frontier | **SYNTHETIC** · fourteen configurations | [Record](./candidates/2026-12-26-aether-ca-024.json) |
 | AETHER-CA-023 · 2026-12-26 | Ancestral entropy | **SYNTHETIC** · five evolutionary families | [Record](./candidates/2026-12-26-aether-ca-023.json) |

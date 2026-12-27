@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AETHER 026 · Memory after a merge</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0c1319;color:#f6f2e7;font:16px/1.55 system-ui,sans-serif;--mint:#79edd0;--muted:#b4c2cb;--line:#31414c;--gold:#ffc286;color-scheme:dark}
+main{max-width:990px;margin:auto;padding:28px clamp(16px,5vw,52px) 50px}
+nav,header,footer,.row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+nav,small,label,footer,th{font:600 12px/1.6 ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase}
+a,b,output{color:var(--mint)}nav{border-bottom:1px solid var(--line);padding-bottom:16px}
+h1{font:normal clamp(38px,6vw,68px)/1.04 Georgia,serif;letter-spacing:-.045em;margin:32px 0 12px}
+h2{font-size:21px;letter-spacing:-.02em;margin:0}p{max-width:73ch;margin:10px 0;color:var(--muted)}
+section{border:1px solid var(--line);padding:clamp(14px,3vw,26px);border-radius:16px;background:#121e27;margin:22px 0}
+label,small,th{color:var(--muted)}select,button{padding:8px 12px;border:1px solid #465966;border-radius:7px;background:#0c1319;color:inherit;font:16px ui-monospace,monospace}
+button{cursor:pointer;color:var(--mint)}select{display:block;width:100%;margin-top:5px;color:#fff}header label{flex:1;min-width:168px}header{align-items:end;margin-bottom:18px}
+input{width:100%;accent-color:var(--mint);margin:10px 0 20px;cursor:pointer}
+#bars{display:grid;gap:12px;margin:12px 0 20px}
+.bar{display:grid;grid-template-columns:130px 1fr 86px;align-items:center;gap:12px;font:14px ui-monospace,monospace;color:var(--muted)}
+.bar.active{color:var(--mint);font-weight:bold}.bar span:last-child{text-align:right}
+.track{border-radius:4px;background:var(--gold);height:14px;overflow:hidden}
+.track i{background:var(--mint);height:100%;display:block}
+#verdict{font:normal clamp(23px,4vw,36px)/1.25 Georgia,serif;color:var(--gold);margin-top:18px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;margin:14px 0}
+th,td{text-align:right;border-bottom:1px solid var(--line);padding:9px 2px}
+th:first-child,td:first-child{text-align:left}td code{color:var(--mint)}
+#cost td:last-child{color:var(--gold)}.key{display:flex;gap:18px;flex-wrap:wrap}
+.key small:before{content:"";display:inline-block;width:10px;height:10px;background:var(--mint);margin-right:6px}
+.key small+small:before{background:var(--gold)}
+footer{border-top:1px solid var(--line);margin-top:24px;padding-top:20px}
+@media(max-width:560px){nav,small,label,footer,th{font-size:10px}.bar{grid-template-columns:1fr auto;gap:5px}.track{grid-column:1/3;grid-row:2;height:10px}td{font-size:13px}button{font-size:13px}}
+</style>
+<main>
+<nav><a href="./aether-ca-025.html">← CA–025 / Recovery</a><span>Aether / CA–026 · 26 Dec 2026</span></nav>
+<h1>Memory after a merge</h1>
+<p>When several seeds reach the same final state, how many extra bits let us tell them apart? Choose a generation and a label budget to compare all 262,144 seeds across five rules.</p>
+<section>
+<header>
+<label>Generation<select id="time"><option>0</option><option>1</option><option>8</option><option>32</option><option>128</option><option selected>256</option></select></label>
+<label>Focus rule<select id="mode"><option value="0">Differentiation</option><option value="1" selected>Assimilation</option><option value="2">Continuity</option><option value="3">Variation</option><option value="4">Reversibility</option></select></label>
+<button id="fit">Fit every seed</button>
+</header>
+<label for="budget">Fixed budget &nbsp; <output id="bits"></output></label>
+<input id="budget" type="range" min="0" max="18" value="14">
+<div class="key"><small>Uniquely labeled seeds</small><small>Beyond budget</small></div>
+<div id="bars"></div>
+<div aria-live="polite"><p id="verdict"></p><p id="why"></p></div>
+</section>
+<section>
+<h2 id="detail">Inside the largest group</h2>
+<p id="group"></p>
+<table><thead><tr><th>Seed</th><th>Rank</th><th>Prefix label</th></tr></thead><tbody id="examples"></tbody></table>
+<p>Sort the seeds for one endpoint in ascending order. A binary prefix label encodes each rank so the decoder knows where the label ends. The table shows samples from that group. A singleton needs no label.</p>
+</section>
+<h2 id="costHeading">Additional bits per seed</h2>
+<table><thead><tr><th>Rule</th><th>Fixed</th><th>Mean prefix</th><th>Entropy</th></tr></thead><tbody id="cost"></tbody></table>
+<p>Fixed width must cover the largest group. The prefix mean weights all seeds equally and uses a separate balanced code for each endpoint. Conditional entropy gives the theoretical lower bound on that mean.</p>
+<p>All figures assume the final state, rule, generation and shared lookup procedure are available. They exclude the cost of storing those inputs and reconstructing the groups. Variation always toggles bit zero under the original tie rule.</p>
+<p><b>7,864,320 recovery cases verified.</b> Five synthetic families, six generations and all 18-bit origins. All 30 archived counts and entropy summaries matched, along with 4,860 earlier influence counts.</p>
+<footer><a href="./evidence/candidates/2026-12-26-aether-ca-026.json">Census data ↗</a><a href="https://github.com/DavidWise01/convergence/blob/main/aether_ca026.py">Python source ↗</a><a href="./evidence/candidates/2026-12-26-aether-ca-023.json">CA–023 archive ↗</a></footer>
+<noscript>Enable JavaScript for the budget calculator or use the census data link above.</noscript>
+</main>
+<script>
+const el=id=>document.getElementById(id),fmt=n=>n.toLocaleString('en-US'),N=262144;
+const current=()=>rows.filter(r=>r.generation===+el('time').value);
+function render(){
+ const all=current(),r=all[+el('mode').value],b=+el('budget').value;
+ el('bits').textContent=b+' / 18 bits';
+ el('bars').innerHTML=all.map(row=>{
+   const n=row.recoverable_by_budget[b];
+   return '<div class="bar '+(row===r?'active':'')+'"><span>'+row.family+'</span><div class="track"><i style="width:'+(100*n/N)+'%"></i></div><span>'+fmt(n)+'</span></div>';
+ }).join('');
+ const missing=N-r.recoverable_by_budget[b];
+ el('verdict').textContent=missing?fmt(missing)+' seeds exceed the budget.':'All '+fmt(N)+' seeds fit.';
+ el('why').textContent=r.family+' needs '+r.fixed_bits+' fixed bits for complete recovery. With '+b+' bits, each final state can label up to '+fmt(2**b)+' seeds. The largest group contains '+fmt(r.largest_group)+'.';
+ el('detail').textContent=r.family+' · Generation '+r.generation;
+ el('group').textContent=fmt(r.distinct)+' distinct endpoints remain. Endpoint '+fmt(r.example_endpoint)+' is shared by '+fmt(r.largest_group)+(r.largest_group===1?' seed.':' seeds.');
+ el('examples').innerHTML=r.examples.map(e=>'<tr><td>'+fmt(e.seed)+'</td><td>'+fmt(e.rank)+'</td><td><code>'+(e.code||'empty')+'</code></td></tr>').join('');
+ el('costHeading').textContent='Bits per seed at generation '+r.generation;
+ el('cost').innerHTML=all.map(x=>'<tr><td>'+x.family+'</td><td>'+x.fixed_bits+'</td><td>'+(x.prefix_total_bits/N).toFixed(3)+'</td><td>'+x.conditional_entropy.toFixed(3)+'</td></tr>').join('');
+}
+async function start(){
+ const res=await fetch('./evidence/candidates/2026-12-26-aether-ca-026.json');
+ if(!res.ok)throw Error('Census unavailable');
+ const data=await res.json();
+ if(data.id!=='AETHER-CA-026'||data.states!==N||data.observed_content.results.length!==30)throw Error('Unexpected record');
+ rows=data.observed_content.results;
+ for(const id of ['budget','time','mode'])el(id).oninput=render;
+ el('fit').onclick=()=>{el('budget').value=current()[+el('mode').value].fixed_bits;render()};
+ render();
+}
+let rows;
+start().catch(()=>{el('verdict').textContent='Census unavailable. Reload this page or open the GitHub record.';el('fit').disabled=true});
+</script>
+</html>

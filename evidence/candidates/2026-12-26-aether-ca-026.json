@@ -1,0 +1,1403 @@
+{
+  "id": "AETHER-CA-026",
+  "recorded_at": "2026-12-26",
+  "observation_status": "VERIFIED",
+  "submitted_source": "https://github.com/DavidWise01/convergence/blob/8dc6f741caeab830784667799a0b411084dda0fd/evidence/candidates/2026-12-26-aether-ca-023.json",
+  "source_links": [
+    "https://github.com/DavidWise01/convergence/blob/8dc6f741caeab830784667799a0b411084dda0fd/evidence/candidates/2026-12-26-aether-ca-022.json",
+    "https://github.com/DavidWise01/convergence/blob/8dc6f741caeab830784667799a0b411084dda0fd/evidence/candidates/2026-12-26-aether-ca-023.json",
+    "https://github.com/DavidWise01/convergence/blob/8dc6f741caeab830784667799a0b411084dda0fd/aether_ca025.py"
+  ],
+  "source_identifiers": {
+    "evidence/candidates/2026-12-26-aether-ca-022.json": "936aa26e66c0f2e23397154fbca8160c9a20d5c9",
+    "evidence/candidates/2026-12-26-aether-ca-023.json": "a93e795f58a0a9493f2774d72dc9024014b723a0",
+    "aether_ca025.py": "a6ee489f81603028d7d28ee75a5bb56d493675d2"
+  },
+  "related_records": [
+    "AETHER-CA-014",
+    "AETHER-CA-022",
+    "AETHER-CA-023",
+    "AETHER-CA-025"
+  ],
+  "retrieval_log": [
+    "Read CA-022, CA-023 and the CA-025 helpers at 8dc6f741caeab830784667799a0b411084dda0fd. Checked Git blob IDs."
+  ],
+  "ancestry_status": "Synthetic continuation within the same repository.",
+  "media_archived": false,
+  "states": 262144,
+  "checks": 7864320,
+  "check_unit": "one origin at one family and generation, all recovery tests",
+  "fail": 0,
+  "observed_content": {
+    "matrix_entries_matched": 4860,
+    "census_rows_matched": 30,
+    "results": [
+      {
+        "mode": 0,
+        "family": "Differentiation",
+        "generation": 0,
+        "distinct": 262144,
+        "largest_group": 1,
+        "fixed_bits": 0,
+        "conditional_entropy": 0.0,
+        "indexed_total_bits": 0,
+        "prefix_total_bits": 0,
+        "recoverable_by_budget": [
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144
+        ],
+        "example_endpoint": 0,
+        "examples": [
+          {
+            "seed": 0,
+            "rank": 0,
+            "code": ""
+          }
+        ]
+      },
+      {
+        "mode": 0,
+        "family": "Differentiation",
+        "generation": 1,
+        "distinct": 133120,
+        "largest_group": 7,
+        "fixed_bits": 3,
+        "conditional_entropy": 1.2015527232,
+        "indexed_total_bits": 356352,
+        "prefix_total_bits": 322048,
+        "recoverable_by_budget": [
+          133120,
+          203776,
+          256512,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144
+        ],
+        "example_endpoint": 4032,
+        "examples": [
+          {
+            "seed": 3072,
+            "rank": 0,
+            "code": "00"
+          },
+          {
+            "seed": 19456,
+            "rank": 3,
+            "code": "100"
+          },
+          {
+            "seed": 134144,
+            "rank": 6,
+            "code": "111"
+          }
+        ]
+      },
+      {
+        "mode": 0,
+        "family": "Differentiation",
+        "generation": 8,
+        "distinct": 16478,
+        "largest_group": 472,
+        "fixed_bits": 9,
+        "conditional_entropy": 4.9021387117,
+        "indexed_total_bits": 1406729,
+        "prefix_total_bits": 1299773,
+        "recoverable_by_budget": [
+          16478,
+          31506,
+          57701,
+          98315,
+          151024,
+          203368,
+          237140,
+          250992,
+          258665,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144
+        ],
+        "example_endpoint": 192,
+        "examples": [
+          {
+            "seed": 123,
+            "rank": 0,
+            "code": "00000000"
+          },
+          {
+            "seed": 91110,
+            "rank": 236,
+            "code": "100010100"
+          },
+          {
+            "seed": 260691,
+            "rank": 471,
+            "code": "111111111"
+          }
+        ]
+      },
+      {
+        "mode": 0,
+        "family": "Differentiation",
+        "generation": 32,
+        "distinct": 2928,
+        "largest_group": 1758,
+        "fixed_bits": 11,
+        "conditional_entropy": 7.8784485093,
+        "indexed_total_bits": 2193903,
+        "prefix_total_bits": 2080809,
+        "recoverable_by_budget": [
+          2928,
+          5666,
+          10893,
+          20624,
+          37824,
+          66012,
+          107325,
+          155276,
+          193000,
+          215462,
+          246981,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144
+        ],
+        "example_endpoint": 2304,
+        "examples": [
+          {
+            "seed": 738,
+            "rank": 0,
+            "code": "0000000000"
+          },
+          {
+            "seed": 157633,
+            "rank": 879,
+            "code": "10010010001"
+          },
+          {
+            "seed": 261991,
+            "rank": 1757,
+            "code": "11111111111"
+          }
+        ]
+      },
+      {
+        "mode": 0,
+        "family": "Differentiation",
+        "generation": 128,
+        "distinct": 552,
+        "largest_group": 6051,
+        "fixed_bits": 13,
+        "conditional_entropy": 10.927558253,
+        "indexed_total_bits": 2973616,
+        "prefix_total_bits": 2881776,
+        "recoverable_by_budget": [
+          552,
+          974,
+          1805,
+          3426,
+          6544,
+          12454,
+          23224,
+          41636,
+          64894,
+          94330,
+          128282,
+          171624,
+          237943,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144
+        ],
+        "example_endpoint": 1024,
+        "examples": [
+          {
+            "seed": 82,
+            "rank": 0,
+            "code": "000000000000"
+          },
+          {
+            "seed": 140312,
+            "rank": 3025,
+            "code": "1010000101110"
+          },
+          {
+            "seed": 262113,
+            "rank": 6050,
+            "code": "1111111111111"
+          }
+        ]
+      },
+      {
+        "mode": 0,
+        "family": "Differentiation",
+        "generation": 256,
+        "distinct": 290,
+        "largest_group": 7197,
+        "fixed_bits": 13,
+        "conditional_entropy": 11.6434109418,
+        "indexed_total_bits": 3173978,
+        "prefix_total_bits": 3066075,
+        "recoverable_by_budget": [
+          290,
+          453,
+          775,
+          1411,
+          2671,
+          5167,
+          10130,
+          19959,
+          37207,
+          65613,
+          99574,
+          142916,
+          217485,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144
+        ],
+        "example_endpoint": 2304,
+        "examples": [
+          {
+            "seed": 105,
+            "rank": 0,
+            "code": "000000000000"
+          },
+          {
+            "seed": 143565,
+            "rank": 3598,
+            "code": "1000111110001"
+          },
+          {
+            "seed": 262130,
+            "rank": 7196,
+            "code": "1111111111111"
+          }
+        ]
+      },
+      {
+        "mode": 1,
+        "family": "Assimilation",
+        "generation": 0,
+        "distinct": 262144,
+        "largest_group": 1,
+        "fixed_bits": 0,
+        "conditional_entropy": 0.0,
+        "indexed_total_bits": 0,
+        "prefix_total_bits": 0,
+        "recoverable_by_budget": [
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144
+        ],
+        "example_endpoint": 0,
+        "examples": [
+          {
+            "seed": 0,
+            "rank": 0,
+            "code": ""
+          }
+        ]
+      },
+      {
+        "mode": 1,
+        "family": "Assimilation",
+        "generation": 1,
+        "distinct": 133120,
+        "largest_group": 7,
+        "fixed_bits": 3,
+        "conditional_entropy": 1.2015527232,
+        "indexed_total_bits": 356352,
+        "prefix_total_bits": 322048,
+        "recoverable_by_budget": [
+          133120,
+          203776,
+          256512,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144
+        ],
+        "example_endpoint": 4095,
+        "examples": [
+          {
+            "seed": 3084,
+            "rank": 0,
+            "code": "00"
+          },
+          {
+            "seed": 19468,
+            "rank": 3,
+            "code": "100"
+          },
+          {
+            "seed": 134156,
+            "rank": 6,
+            "code": "111"
+          }
+        ]
+      },
+      {
+        "mode": 1,
+        "family": "Assimilation",
+        "generation": 8,
+        "distinct": 15825,
+        "largest_group": 190,
+        "fixed_bits": 8,
+        "conditional_entropy": 4.7912047297,
+        "indexed_total_bits": 1376149,
+        "prefix_total_bits": 1270489,
+        "recoverable_by_budget": [
+          15825,
+          30418,
+          56255,
+          97259,
+          152386,
+          209882,
+          249258,
+          261699,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144
+        ],
+        "example_endpoint": 241367,
+        "examples": [
+          {
+            "seed": 3289,
+            "rank": 0,
+            "code": "0000000"
+          },
+          {
+            "seed": 174428,
+            "rank": 95,
+            "code": "10100001"
+          },
+          {
+            "seed": 261698,
+            "rank": 189,
+            "code": "11111111"
+          }
+        ]
+      },
+      {
+        "mode": 1,
+        "family": "Assimilation",
+        "generation": 32,
+        "distinct": 3338,
+        "largest_group": 2019,
+        "fixed_bits": 11,
+        "conditional_entropy": 7.2565835141,
+        "indexed_total_bits": 2030877,
+        "prefix_total_bits": 1917159,
+        "recoverable_by_budget": [
+          3338,
+          6508,
+          12681,
+          24340,
+          45073,
+          79369,
+          129370,
+          187751,
+          230771,
+          249820,
+          256210,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144
+        ],
+        "example_endpoint": 147420,
+        "examples": [
+          {
+            "seed": 522,
+            "rank": 0,
+            "code": "0000000000"
+          },
+          {
+            "seed": 143674,
+            "rank": 1009,
+            "code": "10000001110"
+          },
+          {
+            "seed": 261877,
+            "rank": 2018,
+            "code": "11111111111"
+          }
+        ]
+      },
+      {
+        "mode": 1,
+        "family": "Assimilation",
+        "generation": 128,
+        "distinct": 889,
+        "largest_group": 20127,
+        "fixed_bits": 15,
+        "conditional_entropy": 10.9402928037,
+        "indexed_total_bits": 3014207,
+        "prefix_total_bits": 2885249,
+        "recoverable_by_budget": [
+          889,
+          1650,
+          3151,
+          6050,
+          11139,
+          19918,
+          34050,
+          54789,
+          76450,
+          96817,
+          133415,
+          171812,
+          208530,
+          234305,
+          255201,
+          262144,
+          262144,
+          262144,
+          262144
+        ],
+        "example_endpoint": 48628,
+        "examples": [
+          {
+            "seed": 80,
+            "rank": 0,
+            "code": "00000000000000"
+          },
+          {
+            "seed": 126551,
+            "rank": 10063,
+            "code": "10011101001111"
+          },
+          {
+            "seed": 262138,
+            "rank": 20126,
+            "code": "111111111111111"
+          }
+        ]
+      },
+      {
+        "mode": 1,
+        "family": "Assimilation",
+        "generation": 256,
+        "distinct": 453,
+        "largest_group": 26232,
+        "fixed_bits": 15,
+        "conditional_entropy": 12.3078002645,
+        "indexed_total_bits": 3340819,
+        "prefix_total_bits": 3243164,
+        "recoverable_by_budget": [
+          453,
+          779,
+          1413,
+          2597,
+          4352,
+          6890,
+          11038,
+          17957,
+          28820,
+          47464,
+          84277,
+          132922,
+          169677,
+          204640,
+          237408,
+          262144,
+          262144,
+          262144,
+          262144
+        ],
+        "example_endpoint": 48628,
+        "examples": [
+          {
+            "seed": 80,
+            "rank": 0,
+            "code": "00000000000000"
+          },
+          {
+            "seed": 130536,
+            "rank": 13116,
+            "code": "100110011000100"
+          },
+          {
+            "seed": 262138,
+            "rank": 26231,
+            "code": "111111111111111"
+          }
+        ]
+      },
+      {
+        "mode": 2,
+        "family": "Continuity",
+        "generation": 0,
+        "distinct": 262144,
+        "largest_group": 1,
+        "fixed_bits": 0,
+        "conditional_entropy": 0.0,
+        "indexed_total_bits": 0,
+        "prefix_total_bits": 0,
+        "recoverable_by_budget": [
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144
+        ],
+        "example_endpoint": 0,
+        "examples": [
+          {
+            "seed": 0,
+            "rank": 0,
+            "code": ""
+          }
+        ]
+      },
+      {
+        "mode": 2,
+        "family": "Continuity",
+        "generation": 1,
+        "distinct": 189536,
+        "largest_group": 5,
+        "fixed_bits": 3,
+        "conditional_entropy": 0.586480718,
+        "indexed_total_bits": 164972,
+        "prefix_total_bits": 155932,
+        "recoverable_by_budget": [
+          189536,
+          251504,
+          262068,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144
+        ],
+        "example_endpoint": 15612,
+        "examples": [
+          {
+            "seed": 7372,
+            "rank": 0,
+            "code": "00"
+          },
+          {
+            "seed": 15564,
+            "rank": 2,
+            "code": "10"
+          },
+          {
+            "seed": 48332,
+            "rank": 4,
+            "code": "111"
+          }
+        ]
+      },
+      {
+        "mode": 2,
+        "family": "Continuity",
+        "generation": 8,
+        "distinct": 61316,
+        "largest_group": 69,
+        "fixed_bits": 7,
+        "conditional_entropy": 2.6027964052,
+        "indexed_total_bits": 770459,
+        "prefix_total_bits": 694662,
+        "recoverable_by_budget": [
+          61316,
+          106707,
+          168227,
+          225567,
+          255511,
+          261707,
+          262139,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144
+        ],
+        "example_endpoint": 128737,
+        "examples": [
+          {
+            "seed": 68,
+            "rank": 0,
+            "code": "000000"
+          },
+          {
+            "seed": 120545,
+            "rank": 34,
+            "code": "100010"
+          },
+          {
+            "seed": 261793,
+            "rank": 68,
+            "code": "1111111"
+          }
+        ]
+      },
+      {
+        "mode": 2,
+        "family": "Continuity",
+        "generation": 32,
+        "distinct": 18967,
+        "largest_group": 466,
+        "fixed_bits": 9,
+        "conditional_entropy": 4.5507122719,
+        "indexed_total_bits": 1309687,
+        "prefix_total_bits": 1207499,
+        "recoverable_by_budget": [
+          18967,
+          35806,
+          65358,
+          111374,
+          169628,
+          221855,
+          250442,
+          259780,
+          261764,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144
+        ],
+        "example_endpoint": 170308,
+        "examples": [
+          {
+            "seed": 123,
+            "rank": 0,
+            "code": "00000000"
+          },
+          {
+            "seed": 66152,
+            "rank": 233,
+            "code": "100010111"
+          },
+          {
+            "seed": 261583,
+            "rank": 465,
+            "code": "111111111"
+          }
+        ]
+      },
+      {
+        "mode": 2,
+        "family": "Continuity",
+        "generation": 128,
+        "distinct": 7499,
+        "largest_group": 1882,
+        "fixed_bits": 11,
+        "conditional_entropy": 6.7249503966,
+        "indexed_total_bits": 1887774,
+        "prefix_total_bits": 1777767,
+        "recoverable_by_budget": [
+          7499,
+          13969,
+          25629,
+          45218,
+          75349,
+          116279,
+          161056,
+          195284,
+          221544,
+          243279,
+          255356,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144
+        ],
+        "example_endpoint": 245413,
+        "examples": [
+          {
+            "seed": 89,
+            "rank": 0,
+            "code": "0000000000"
+          },
+          {
+            "seed": 106632,
+            "rank": 941,
+            "code": "10001010011"
+          },
+          {
+            "seed": 261797,
+            "rank": 1881,
+            "code": "11111111111"
+          }
+        ]
+      },
+      {
+        "mode": 2,
+        "family": "Continuity",
+        "generation": 256,
+        "distinct": 5587,
+        "largest_group": 5356,
+        "fixed_bits": 13,
+        "conditional_entropy": 8.1728335686,
+        "indexed_total_bits": 2276305,
+        "prefix_total_bits": 2157063,
+        "recoverable_by_budget": [
+          5587,
+          10186,
+          18258,
+          31233,
+          50378,
+          76346,
+          107219,
+          139479,
+          167097,
+          194521,
+          218533,
+          235849,
+          252680,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144
+        ],
+        "example_endpoint": 212589,
+        "examples": [
+          {
+            "seed": 112,
+            "rank": 0,
+            "code": "000000000000"
+          },
+          {
+            "seed": 128108,
+            "rank": 2678,
+            "code": "101001110110"
+          },
+          {
+            "seed": 262123,
+            "rank": 5355,
+            "code": "1111111111111"
+          }
+        ]
+      },
+      {
+        "mode": 3,
+        "family": "Variation",
+        "generation": 0,
+        "distinct": 262144,
+        "largest_group": 1,
+        "fixed_bits": 0,
+        "conditional_entropy": 0.0,
+        "indexed_total_bits": 0,
+        "prefix_total_bits": 0,
+        "recoverable_by_budget": [
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144
+        ],
+        "example_endpoint": 0,
+        "examples": [
+          {
+            "seed": 0,
+            "rank": 0,
+            "code": ""
+          }
+        ]
+      },
+      {
+        "mode": 3,
+        "family": "Variation",
+        "generation": 1,
+        "distinct": 262144,
+        "largest_group": 1,
+        "fixed_bits": 0,
+        "conditional_entropy": 0.0,
+        "indexed_total_bits": 0,
+        "prefix_total_bits": 0,
+        "recoverable_by_budget": [
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144
+        ],
+        "example_endpoint": 0,
+        "examples": [
+          {
+            "seed": 4096,
+            "rank": 0,
+            "code": ""
+          }
+        ]
+      },
+      {
+        "mode": 3,
+        "family": "Variation",
+        "generation": 8,
+        "distinct": 262144,
+        "largest_group": 1,
+        "fixed_bits": 0,
+        "conditional_entropy": 0.0,
+        "indexed_total_bits": 0,
+        "prefix_total_bits": 0,
+        "recoverable_by_budget": [
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144
+        ],
+        "example_endpoint": 0,
+        "examples": [
+          {
+            "seed": 0,
+            "rank": 0,
+            "code": ""
+          }
+        ]
+      },
+      {
+        "mode": 3,
+        "family": "Variation",
+        "generation": 32,
+        "distinct": 262144,
+        "largest_group": 1,
+        "fixed_bits": 0,
+        "conditional_entropy": 0.0,
+        "indexed_total_bits": 0,
+        "prefix_total_bits": 0,
+        "recoverable_by_budget": [
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144
+        ],
+        "example_endpoint": 0,
+        "examples": [
+          {
+            "seed": 0,
+            "rank": 0,
+            "code": ""
+          }
+        ]
+      },
+      {
+        "mode": 3,
+        "family": "Variation",
+        "generation": 128,
+        "distinct": 262144,
+        "largest_group": 1,
+        "fixed_bits": 0,
+        "conditional_entropy": 0.0,
+        "indexed_total_bits": 0,
+        "prefix_total_bits": 0,
+        "recoverable_by_budget": [
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144
+        ],
+        "example_endpoint": 0,
+        "examples": [
+          {
+            "seed": 0,
+            "rank": 0,
+            "code": ""
+          }
+        ]
+      },
+      {
+        "mode": 3,
+        "family": "Variation",
+        "generation": 256,
+        "distinct": 262144,
+        "largest_group": 1,
+        "fixed_bits": 0,
+        "conditional_entropy": 0.0,
+        "indexed_total_bits": 0,
+        "prefix_total_bits": 0,
+        "recoverable_by_budget": [
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144
+        ],
+        "example_endpoint": 0,
+        "examples": [
+          {
+            "seed": 0,
+            "rank": 0,
+            "code": ""
+          }
+        ]
+      },
+      {
+        "mode": 4,
+        "family": "Reversibility",
+        "generation": 0,
+        "distinct": 262144,
+        "largest_group": 1,
+        "fixed_bits": 0,
+        "conditional_entropy": 0.0,
+        "indexed_total_bits": 0,
+        "prefix_total_bits": 0,
+        "recoverable_by_budget": [
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144
+        ],
+        "example_endpoint": 0,
+        "examples": [
+          {
+            "seed": 0,
+            "rank": 0,
+            "code": ""
+          }
+        ]
+      },
+      {
+        "mode": 4,
+        "family": "Reversibility",
+        "generation": 1,
+        "distinct": 262144,
+        "largest_group": 1,
+        "fixed_bits": 0,
+        "conditional_entropy": 0.0,
+        "indexed_total_bits": 0,
+        "prefix_total_bits": 0,
+        "recoverable_by_budget": [
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144
+        ],
+        "example_endpoint": 0,
+        "examples": [
+          {
+            "seed": 0,
+            "rank": 0,
+            "code": ""
+          }
+        ]
+      },
+      {
+        "mode": 4,
+        "family": "Reversibility",
+        "generation": 8,
+        "distinct": 262144,
+        "largest_group": 1,
+        "fixed_bits": 0,
+        "conditional_entropy": 0.0,
+        "indexed_total_bits": 0,
+        "prefix_total_bits": 0,
+        "recoverable_by_budget": [
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144
+        ],
+        "example_endpoint": 0,
+        "examples": [
+          {
+            "seed": 0,
+            "rank": 0,
+            "code": ""
+          }
+        ]
+      },
+      {
+        "mode": 4,
+        "family": "Reversibility",
+        "generation": 32,
+        "distinct": 262144,
+        "largest_group": 1,
+        "fixed_bits": 0,
+        "conditional_entropy": 0.0,
+        "indexed_total_bits": 0,
+        "prefix_total_bits": 0,
+        "recoverable_by_budget": [
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144
+        ],
+        "example_endpoint": 0,
+        "examples": [
+          {
+            "seed": 0,
+            "rank": 0,
+            "code": ""
+          }
+        ]
+      },
+      {
+        "mode": 4,
+        "family": "Reversibility",
+        "generation": 128,
+        "distinct": 262144,
+        "largest_group": 1,
+        "fixed_bits": 0,
+        "conditional_entropy": 0.0,
+        "indexed_total_bits": 0,
+        "prefix_total_bits": 0,
+        "recoverable_by_budget": [
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144
+        ],
+        "example_endpoint": 0,
+        "examples": [
+          {
+            "seed": 0,
+            "rank": 0,
+            "code": ""
+          }
+        ]
+      },
+      {
+        "mode": 4,
+        "family": "Reversibility",
+        "generation": 256,
+        "distinct": 262144,
+        "largest_group": 1,
+        "fixed_bits": 0,
+        "conditional_entropy": 0.0,
+        "indexed_total_bits": 0,
+        "prefix_total_bits": 0,
+        "recoverable_by_budget": [
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144,
+          262144
+        ],
+        "example_endpoint": 0,
+        "examples": [
+          {
+            "seed": 0,
+            "rank": 0,
+            "code": ""
+          }
+        ]
+      }
+    ]
+  },
+  "method": [
+    "Enumerate every 18-bit seed. Group by endpoint, then rank seeds in ascending order.",
+    "Fixed width equals ceil(log2(max group size)). An indexed label uses ceil(log2(group size)).",
+    "For n seeds with q=ceil(log2(n)), use q-1 bits for ranks below 2^q-n and q bits for the rest, adding 2^q-n to long ranks. Singleton codes are empty.",
+    "Verify decoding with both spare-bit values. At budget b, sum min(n,2^b) over groups. Array indices are budgets 0 through 18."
+  ],
+  "claims": [
+    "The minimum fixed budget distinguishes every seed in the largest group and all smaller groups.",
+    "Under a uniform seed prior, a balanced binary prefix tree minimizes mean single-seed prefix length within each known group."
+  ],
+  "hypotheses": [],
+  "limitations": [
+    "Costs are extra bits per seed given the exact endpoint, mode, time and shared rules. They exclude tables, decoding work, framing and storage of the endpoint.",
+    "Labels identify originals at a selected generation. Earlier paths can be replayed deterministically. No online log or external provenance is asserted.",
+    "Variation always toggles bit zero under the historical tie rule. Matching archival summaries does not establish a unique historical implementation."
+  ]
+}
