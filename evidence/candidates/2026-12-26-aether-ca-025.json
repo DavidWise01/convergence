@@ -1,0 +1,766 @@
+{
+  "id": "AETHER-CA-025",
+  "recorded_at": "2026-12-26",
+  "observation_status": "VERIFIED",
+  "submitted_source": "https://github.com/DavidWise01/convergence/blob/a3799a81bd1ba04a685336b7dae7a81a030d5ef9/evidence/candidates/2026-12-26-aether-ca-024.json",
+  "source_identifiers": {
+    "git_blob": "76c5389041f80fd3c24f76b23a6c8899dd078a29"
+  },
+  "source_links": [
+    "https://github.com/DavidWise01/convergence/blob/a3799a81bd1ba04a685336b7dae7a81a030d5ef9/evidence/candidates/2026-12-26-aether-ca-024.json"
+  ],
+  "related_records": [
+    "AETHER-CA-024"
+  ],
+  "retrieval_log": [
+    "Read the complete CA-024 JSON from GitHub and checked its Git blob ID."
+  ],
+  "ancestry_status": "Synthetic continuation of CA-024 in the same repository.",
+  "media_archived": false,
+  "states": 262144,
+  "configurations": 14,
+  "checks": 7340032,
+  "check_unit": "one composition on one state at one configuration",
+  "fail": 0,
+  "observed_content": {
+    "archived_integer_cells_matched": 4536,
+    "prefix_histograms_checked": 266,
+    "results": [
+      {
+        "rounds": 0,
+        "distinct": 262144,
+        "inverse_after_forward": 262144,
+        "forward_after_inverse": 262144,
+        "archived_cells_matched": 324,
+        "prefix_widths_checked": 19,
+        "examples": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            27
+          ],
+          [
+            169,
+            416
+          ],
+          [
+            511,
+            2800
+          ],
+          [
+            512,
+            1536
+          ],
+          [
+            131071,
+            128812
+          ],
+          [
+            131072,
+            131072
+          ],
+          [
+            262143,
+            261900
+          ]
+        ]
+      },
+      {
+        "rounds": 1,
+        "distinct": 262144,
+        "inverse_after_forward": 262144,
+        "forward_after_inverse": 262144,
+        "archived_cells_matched": 324,
+        "prefix_widths_checked": 19,
+        "examples": [
+          [
+            0,
+            37376
+          ],
+          [
+            1,
+            36864
+          ],
+          [
+            169,
+            114688
+          ],
+          [
+            511,
+            224256
+          ],
+          [
+            512,
+            33281
+          ],
+          [
+            131071,
+            27903
+          ],
+          [
+            131072,
+            252672
+          ],
+          [
+            262143,
+            79359
+          ]
+        ]
+      },
+      {
+        "rounds": 2,
+        "distinct": 262144,
+        "inverse_after_forward": 262144,
+        "forward_after_inverse": 262144,
+        "archived_cells_matched": 324,
+        "prefix_widths_checked": 19,
+        "examples": [
+          [
+            0,
+            26697
+          ],
+          [
+            1,
+            76872
+          ],
+          [
+            169,
+            94944
+          ],
+          [
+            511,
+            32694
+          ],
+          [
+            512,
+            248897
+          ],
+          [
+            131071,
+            193590
+          ],
+          [
+            131072,
+            213997
+          ],
+          [
+            262143,
+            29338
+          ]
+        ]
+      },
+      {
+        "rounds": 3,
+        "distinct": 262144,
+        "inverse_after_forward": 262144,
+        "forward_after_inverse": 262144,
+        "archived_cells_matched": 324,
+        "prefix_widths_checked": 19,
+        "examples": [
+          [
+            0,
+            97332
+          ],
+          [
+            1,
+            35990
+          ],
+          [
+            169,
+            78009
+          ],
+          [
+            511,
+            158783
+          ],
+          [
+            512,
+            224742
+          ],
+          [
+            131071,
+            12666
+          ],
+          [
+            131072,
+            156065
+          ],
+          [
+            262143,
+            204857
+          ]
+        ]
+      },
+      {
+        "rounds": 4,
+        "distinct": 262144,
+        "inverse_after_forward": 262144,
+        "forward_after_inverse": 262144,
+        "archived_cells_matched": 324,
+        "prefix_widths_checked": 19,
+        "examples": [
+          [
+            0,
+            97470
+          ],
+          [
+            1,
+            222278
+          ],
+          [
+            169,
+            159896
+          ],
+          [
+            511,
+            229686
+          ],
+          [
+            512,
+            38838
+          ],
+          [
+            131071,
+            70168
+          ],
+          [
+            131072,
+            167728
+          ],
+          [
+            262143,
+            29584
+          ]
+        ]
+      },
+      {
+        "rounds": 5,
+        "distinct": 262144,
+        "inverse_after_forward": 262144,
+        "forward_after_inverse": 262144,
+        "archived_cells_matched": 324,
+        "prefix_widths_checked": 19,
+        "examples": [
+          [
+            0,
+            39614
+          ],
+          [
+            1,
+            231858
+          ],
+          [
+            169,
+            1336
+          ],
+          [
+            511,
+            13760
+          ],
+          [
+            512,
+            224331
+          ],
+          [
+            131071,
+            204937
+          ],
+          [
+            131072,
+            193863
+          ],
+          [
+            262143,
+            20537
+          ]
+        ]
+      },
+      {
+        "rounds": 6,
+        "distinct": 262144,
+        "inverse_after_forward": 262144,
+        "forward_after_inverse": 262144,
+        "archived_cells_matched": 324,
+        "prefix_widths_checked": 19,
+        "examples": [
+          [
+            0,
+            8781
+          ],
+          [
+            1,
+            127940
+          ],
+          [
+            169,
+            109058
+          ],
+          [
+            511,
+            141338
+          ],
+          [
+            512,
+            135606
+          ],
+          [
+            131071,
+            147344
+          ],
+          [
+            131072,
+            9594
+          ],
+          [
+            262143,
+            15400
+          ]
+        ]
+      },
+      {
+        "rounds": 7,
+        "distinct": 262144,
+        "inverse_after_forward": 262144,
+        "forward_after_inverse": 262144,
+        "archived_cells_matched": 324,
+        "prefix_widths_checked": 19,
+        "examples": [
+          [
+            0,
+            86033
+          ],
+          [
+            1,
+            152313
+          ],
+          [
+            169,
+            223957
+          ],
+          [
+            511,
+            131860
+          ],
+          [
+            512,
+            135432
+          ],
+          [
+            131071,
+            153887
+          ],
+          [
+            131072,
+            233490
+          ],
+          [
+            262143,
+            11806
+          ]
+        ]
+      },
+      {
+        "rounds": 8,
+        "distinct": 262144,
+        "inverse_after_forward": 262144,
+        "forward_after_inverse": 262144,
+        "archived_cells_matched": 324,
+        "prefix_widths_checked": 19,
+        "examples": [
+          [
+            0,
+            160936
+          ],
+          [
+            1,
+            12585
+          ],
+          [
+            169,
+            95669
+          ],
+          [
+            511,
+            124161
+          ],
+          [
+            512,
+            258824
+          ],
+          [
+            131071,
+            112940
+          ],
+          [
+            131072,
+            20936
+          ],
+          [
+            262143,
+            104471
+          ]
+        ]
+      },
+      {
+        "rounds": 9,
+        "distinct": 262144,
+        "inverse_after_forward": 262144,
+        "forward_after_inverse": 262144,
+        "archived_cells_matched": 324,
+        "prefix_widths_checked": 19,
+        "examples": [
+          [
+            0,
+            157498
+          ],
+          [
+            1,
+            187928
+          ],
+          [
+            169,
+            57530
+          ],
+          [
+            511,
+            182514
+          ],
+          [
+            512,
+            155641
+          ],
+          [
+            131071,
+            191196
+          ],
+          [
+            131072,
+            102440
+          ],
+          [
+            262143,
+            24780
+          ]
+        ]
+      },
+      {
+        "rounds": 10,
+        "distinct": 262144,
+        "inverse_after_forward": 262144,
+        "forward_after_inverse": 262144,
+        "archived_cells_matched": 324,
+        "prefix_widths_checked": 19,
+        "examples": [
+          [
+            0,
+            23347
+          ],
+          [
+            1,
+            34159
+          ],
+          [
+            169,
+            192112
+          ],
+          [
+            511,
+            94052
+          ],
+          [
+            512,
+            26927
+          ],
+          [
+            131071,
+            35189
+          ],
+          [
+            131072,
+            16584
+          ],
+          [
+            262143,
+            28720
+          ]
+        ]
+      },
+      {
+        "rounds": 11,
+        "distinct": 262144,
+        "inverse_after_forward": 262144,
+        "forward_after_inverse": 262144,
+        "archived_cells_matched": 324,
+        "prefix_widths_checked": 19,
+        "examples": [
+          [
+            0,
+            26669
+          ],
+          [
+            1,
+            45122
+          ],
+          [
+            169,
+            130423
+          ],
+          [
+            511,
+            105143
+          ],
+          [
+            512,
+            196660
+          ],
+          [
+            131071,
+            142916
+          ],
+          [
+            131072,
+            81440
+          ],
+          [
+            262143,
+            176184
+          ]
+        ]
+      },
+      {
+        "rounds": 12,
+        "distinct": 262144,
+        "inverse_after_forward": 262144,
+        "forward_after_inverse": 262144,
+        "archived_cells_matched": 324,
+        "prefix_widths_checked": 19,
+        "examples": [
+          [
+            0,
+            39476
+          ],
+          [
+            1,
+            73816
+          ],
+          [
+            169,
+            186622
+          ],
+          [
+            511,
+            131277
+          ],
+          [
+            512,
+            28032
+          ],
+          [
+            131071,
+            146711
+          ],
+          [
+            131072,
+            159391
+          ],
+          [
+            262143,
+            11608
+          ]
+        ]
+      },
+      {
+        "rounds": 13,
+        "distinct": 262144,
+        "inverse_after_forward": 262144,
+        "forward_after_inverse": 262144,
+        "archived_cells_matched": 324,
+        "prefix_widths_checked": 19,
+        "examples": [
+          [
+            0,
+            75853
+          ],
+          [
+            1,
+            51856
+          ],
+          [
+            169,
+            223084
+          ],
+          [
+            511,
+            108800
+          ],
+          [
+            512,
+            185398
+          ],
+          [
+            131071,
+            109854
+          ],
+          [
+            131072,
+            5431
+          ],
+          [
+            262143,
+            97302
+          ]
+        ]
+      }
+    ],
+    "uniform_seed_views": [
+      {
+        "visible_high_bits": 0,
+        "classes": 1,
+        "seeds_per_class": 262144,
+        "conditional_entropy_bits": 18,
+        "mutual_information_bits": 0
+      },
+      {
+        "visible_high_bits": 1,
+        "classes": 2,
+        "seeds_per_class": 131072,
+        "conditional_entropy_bits": 17,
+        "mutual_information_bits": 1
+      },
+      {
+        "visible_high_bits": 2,
+        "classes": 4,
+        "seeds_per_class": 65536,
+        "conditional_entropy_bits": 16,
+        "mutual_information_bits": 2
+      },
+      {
+        "visible_high_bits": 3,
+        "classes": 8,
+        "seeds_per_class": 32768,
+        "conditional_entropy_bits": 15,
+        "mutual_information_bits": 3
+      },
+      {
+        "visible_high_bits": 4,
+        "classes": 16,
+        "seeds_per_class": 16384,
+        "conditional_entropy_bits": 14,
+        "mutual_information_bits": 4
+      },
+      {
+        "visible_high_bits": 5,
+        "classes": 32,
+        "seeds_per_class": 8192,
+        "conditional_entropy_bits": 13,
+        "mutual_information_bits": 5
+      },
+      {
+        "visible_high_bits": 6,
+        "classes": 64,
+        "seeds_per_class": 4096,
+        "conditional_entropy_bits": 12,
+        "mutual_information_bits": 6
+      },
+      {
+        "visible_high_bits": 7,
+        "classes": 128,
+        "seeds_per_class": 2048,
+        "conditional_entropy_bits": 11,
+        "mutual_information_bits": 7
+      },
+      {
+        "visible_high_bits": 8,
+        "classes": 256,
+        "seeds_per_class": 1024,
+        "conditional_entropy_bits": 10,
+        "mutual_information_bits": 8
+      },
+      {
+        "visible_high_bits": 9,
+        "classes": 512,
+        "seeds_per_class": 512,
+        "conditional_entropy_bits": 9,
+        "mutual_information_bits": 9
+      },
+      {
+        "visible_high_bits": 10,
+        "classes": 1024,
+        "seeds_per_class": 256,
+        "conditional_entropy_bits": 8,
+        "mutual_information_bits": 10
+      },
+      {
+        "visible_high_bits": 11,
+        "classes": 2048,
+        "seeds_per_class": 128,
+        "conditional_entropy_bits": 7,
+        "mutual_information_bits": 11
+      },
+      {
+        "visible_high_bits": 12,
+        "classes": 4096,
+        "seeds_per_class": 64,
+        "conditional_entropy_bits": 6,
+        "mutual_information_bits": 12
+      },
+      {
+        "visible_high_bits": 13,
+        "classes": 8192,
+        "seeds_per_class": 32,
+        "conditional_entropy_bits": 5,
+        "mutual_information_bits": 13
+      },
+      {
+        "visible_high_bits": 14,
+        "classes": 16384,
+        "seeds_per_class": 16,
+        "conditional_entropy_bits": 4,
+        "mutual_information_bits": 14
+      },
+      {
+        "visible_high_bits": 15,
+        "classes": 32768,
+        "seeds_per_class": 8,
+        "conditional_entropy_bits": 3,
+        "mutual_information_bits": 15
+      },
+      {
+        "visible_high_bits": 16,
+        "classes": 65536,
+        "seeds_per_class": 4,
+        "conditional_entropy_bits": 2,
+        "mutual_information_bits": 16
+      },
+      {
+        "visible_high_bits": 17,
+        "classes": 131072,
+        "seeds_per_class": 2,
+        "conditional_entropy_bits": 1,
+        "mutual_information_bits": 17
+      },
+      {
+        "visible_high_bits": 18,
+        "classes": 262144,
+        "seeds_per_class": 1,
+        "conditional_entropy_bits": 0,
+        "mutual_information_bits": 18
+      }
+    ]
+  },
+  "method": "Enumerate all 18-bit states in both directions. Label 0 is one fixed-mask update. Labels 1 through 13 use the CA-024 recurrence. Count each high-bit prefix for every configuration.",
+  "claims": [
+    "Both compositions return every input for each implemented map.",
+    "The global CA-024 matrix is identical for all seeds of a fixed map by definition.",
+    "Under a uniform prior, observing b high output bits leaves 18 minus b bits of uncertainty."
+  ],
+  "hypotheses": [],
+  "limitations": [
+    "The matrix describes the whole population. Seed-specific traces are outside this test.",
+    "The prior record archives counts, not individual state pairs. Matching counts alone cannot uniquely identify an implementation.",
+    "These are known synthetic maps. No external historical provenance is established."
+  ]
+}

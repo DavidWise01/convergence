@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AETHER 025 · Recovering the seed</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0c1319;color:#f6f2e7;font:16px/1.55 system-ui,sans-serif;--mint:#79edd0;--muted:#b4c2cb;--line:#31414c;--gold:#ffc286;color-scheme:dark}
+main{max-width:980px;margin:auto;padding:28px clamp(16px,5vw,52px) 50px}
+nav,header,footer,.row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+nav,small,label,.tag,footer{font:600 12px/1.6 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase}
+a{color:var(--mint);text-underline-offset:4px}nav{border-bottom:1px solid var(--line);padding-bottom:16px}
+h1{font:normal clamp(40px,7vw,72px)/1.05 Georgia,serif;letter-spacing:-.04em;margin:34px 0 12px}
+h2{font-size:21px;letter-spacing:-.02em;margin:0}p{max-width:70ch;margin:10px 0;color:var(--muted)}
+section{border:1px solid var(--line);padding:clamp(14px,3vw,26px);border-radius:16px;background:#121e27;margin:22px 0}
+label,.tag,small{color:var(--muted)}input,select,button{padding:8px 12px;border:1px solid #465966;border-radius:7px;background:#0c1319;color:inherit;font:16px ui-monospace,monospace}
+button{cursor:pointer;color:var(--mint)}input[type=number],select{display:block;width:100%;margin-top:5px}header>*{flex:1;min-width:134px}
+header{align-items:end}input[type=range]{width:100%;accent-color:var(--mint);padding:0;margin:12px 0;cursor:pointer}
+.trace{margin:22px 0;border-block:1px solid var(--line);padding:14px 0;display:grid;gap:6px}
+.step{display:grid;grid-template-columns:75px 1fr 74px;align-items:center;font:14px ui-monospace,monospace;color:var(--muted)}
+.step strong{text-align:right;font-weight:normal}.bits{display:flex;gap:3px}.bits i{flex:1;height:13px;border:1px solid #52616c;border-radius:2px;background:#1e2e39}
+.bits i:nth-child(10){margin-left:7px}.bits .on{background:var(--mint);border-color:var(--mint)}.bits .hidden{background:repeating-linear-gradient(120deg,#27313a 0 3px,#4b5860 3px 4px);border-color:#3f4d57}
+.step:last-child,.step:first-child,b,output{color:var(--mint)}#observed{margin:4px 0 18px}#observed i{height:24px}
+.metrics{display:grid;grid-template-columns:1fr 1fr;gap:10px}.metrics div{padding-top:12px;border-top:1px solid var(--line)}
+.metrics b{font:normal clamp(27px,5vw,46px) ui-monospace,monospace;display:block}#count{color:var(--gold)}
+footer{border-top:1px solid var(--line);margin-top:24px;padding-top:20px}
+@media(max-width:540px){.step{grid-template-columns:54px 1fr 52px;font-size:12px}.bits{gap:2px}nav,small,label,footer,.tag{font-size:11px}.bits i:nth-child(10){margin-left:3px}}
+</style>
+<main>
+<nav><a href="./">← Convergence</a><span>Aether / CA–025 &nbsp; · &nbsp; 26 Dec 2026</span></nav>
+<h1>Recovering the seed</h1>
+<p>Each row shows one 18-bit state. Follow the seed forward, then see how much of its history an observer can identify from the output.</p>
+<section>
+<header>
+<label>Starting seed<input id="seed" type="number" value="169" min="0" max="262143" required></label>
+<label>Transformation<select id="depth"><option value="0">Fixed mask</option></select></label>
+<button id="direction" type="button">Show inverse ↑</button>
+</header>
+<div class="trace" id="trace"></div>
+<div class="row"><small>Mint = 1 &nbsp; · &nbsp; Hollow = 0</small><output id="status"></output></div>
+</section>
+<section>
+<div class="row"><h2>What can the observer see?</h2><button id="all" type="button">Reveal all</button></div>
+<p>The observer knows the rule and its depth. Move the slider to reveal the output from left to right. Stripes mark hidden bits.</p>
+<label for="width">Visible output bits &nbsp; <output id="shown"></output></label>
+<input id="width" type="range" min="0" max="18" value="9">
+<div class="bits" id="observed"></div>
+<div class="metrics" aria-live="polite"><div><small>Compatible seeds</small><b id="count"></b></div><div><small>Uncertainty in bits</small><b id="entropy"></b></div></div>
+<p id="explain"></p>
+</section>
+<h2>What the census established</h2>
+<p>All 262,144 states returned exactly in both directions under the fixed mask and each of 13 round depths. All 7,340,032 checks passed. The forward rules also reproduced all 4,536 archived influence counts.</p>
+<p>Each map uses a single population matrix. It stays the same whichever seed you choose. With equally likely seeds and <em>b</em> visible bits, each observation fits exactly 2<sup>18 − b</sup> seeds. We counted every group at all 19 widths for all 14 maps.</p>
+<p>CA-024 archived aggregate counts. Matching those counts does not establish a unique historical implementation. The inverse here applies to the displayed synthetic rules.</p>
+<footer><a href="./evidence/candidates/2026-12-26-aether-ca-025.json">Census data ↗</a><a href="https://github.com/DavidWise01/convergence/blob/main/aether_ca025.py">Run the test ↗</a><a href="./evidence/candidates/2026-12-26-aether-ca-024.json">CA–024 archive ↗</a></footer>
+</main>
+<script>
+const el=id=>document.getElementById(id);
+for(let k=1;k<=13;k++) el('depth').add(new Option(k+(k===1?' round':' rounds'),k,false,k===9));
+function control(s,back){
+  const swap=t=>((t<<1)|(t>>1))&3, m=s>>12;
+  let x=s&63,y=(s>>6)&63;
+  if(back){x^=y&m;y^=x&m}
+  let a=x&3,b=(x>>2)&3,c=x>>4,d=y&3,e=(y>>2)&3,f=y>>4;
+  if(back){e^=swap(d);f^=swap(e);d^=swap(f);a^=swap(c);c^=swap(b);b^=swap(a)}
+  else{b^=swap(a);c^=swap(b);a^=swap(c);d^=swap(f);f^=swap(e);e^=swap(d)}
+  x=a|b<<2|c<<4;y=d|e<<2|f<<4;
+  if(!back){y^=x&m;x^=y&m}
+  return x|y<<6|m<<12;
+}
+function step(s,j,back){
+  const x=s&511,y=s>>9,v=back?x:y;
+  const term=((v*v+((v<<3)|(v>>6))+73*(j+1))^((v*157)>>>3))&511;
+  return back?((y^term)|(x<<9)):(y|((x^term)<<9));
+}
+function bits(s,n=18){
+  return Array.from(s.toString(2).padStart(18,'0'),(v,i)=>'<i class="'+(i>=n?'hidden':v==='1'?'on':'')+'"></i>').join('');
+}
+let reverse=false;
+function render(){
+  if(!el('seed').checkValidity()){
+    el('trace').textContent='Enter a whole number from 0 to 262143.';
+    for(const id of ['status','observed','count','entropy','explain','shown']) el(id).textContent='';
+    return;
+  }
+  const seed=+el('seed').value,k=+el('depth').value,b=+el('width').value;
+  const forward=[seed];
+  if(!k) forward.push(control(seed,false));
+  for(let j=0;j<k;j++) forward.push(step(forward.at(-1),j,false));
+  const y=forward.at(-1),inverse=[y];
+  if(!k) inverse.push(control(y,true));
+  for(let j=k-1;j>=0;j--) inverse.push(step(inverse.at(-1),j,true));
+  const seq=reverse?inverse:forward;
+  el('trace').innerHTML=seq.map((s,i)=>{
+    const r=reverse?seq.length-1-i:i;
+    const label=r===0?'Seed':r===seq.length-1?'Output':'R '+r;
+    return '<div class="step"><span>'+label+'</span><span class="bits">'+bits(s)+'</span><strong>'+s+'</strong></div>';
+  }).join('');
+  el('direction').textContent=reverse?'Show forward ↓':'Show inverse ↑';
+  el('status').textContent=inverse.every((s,i)=>s===forward.at(-1-i))?'Recovered '+seed+' ✓':'Trace mismatch';
+  el('observed').innerHTML=bits(y,b);
+  el('shown').textContent=b+' / 18';
+  el('count').textContent=(2**(18-b)).toLocaleString('en-US');
+  el('entropy').textContent=18-b;
+  el('explain').textContent=b===18?'Full output '+y+' uniquely identifies seed '+inverse.at(-1)+'.':
+    b===0?'The shared influence matrix alone leaves every seed possible.':
+    'The visible prefix '+y.toString(2).padStart(18,'0').slice(0,b)+' leaves '+(18-b)+' output bits unspecified. Each completion corresponds to one seed.';
+}
+for(const id of ['width','seed','depth']) el(id).oninput=render;
+el('direction').onclick=()=>{reverse=!reverse;render()};
+el('all').onclick=()=>{el('width').value=18;render()};
+render();
+</script>
+</html>
