@@ -4,6 +4,7 @@ Canonical intake and retrieval rules: [INTAKE.md](./INTAKE.md).
 
 | Evidence | Observation | Status | Canonical record |
 | --- | --- | --- | --- |
+| XQC-001A · 2026-12-27 | [Two workbenches](https://davidwise01.github.io/convergence/xqc-001.html) | **OBSERVED** · two published stills | [Record](./candidates/2026-12-27-xqc-001a.json) · [Source](https://outsidergaming.com/xqc-basement-to-the-sky/) |
 | XQC-001 · 2026-12-27 | [Design references in xQc’s prototypes](https://davidwise01.github.io/convergence/xqc-001.html) | **PARTIAL** · public stream chronology | [Record](./candidates/2026-12-27-xqc-001.json) · [Rocket chapter](https://www.youtube.com/watch?v=8JgklFfu6uU&t=6796s) |
 | AETHER-CA-030 · 2026-12-27 | [The cyclic clock](https://davidwise01.github.io/convergence/aether-ca-030.html) | **SYNTHETIC** · 1,310,720 paired returns | [Record](./candidates/2026-12-27-aether-ca-030.json) · [Source](../aether_ca030.py) |
 | AETHER-CA-029 · 2026-12-27 | [The minimum clock](https://davidwise01.github.io/convergence/aether-ca-029.html) | **SYNTHETIC** · 45,875,200 recovery cases | [Record](./candidates/2026-12-27-aether-ca-029.json) · [Source](../aether_ca029.py) |
