@@ -4,6 +4,7 @@ Canonical intake and retrieval rules: [INTAKE.md](./INTAKE.md).
 
 | Evidence | Observation | Status | Canonical record |
 | --- | --- | --- | --- |
+| AETHER-CA-028 · 2026-12-26 | [Without a clock](https://davidwise01.github.io/convergence/aether-ca-028.html) | **SYNTHETIC** · 110,154,429 distinct recovery cases | [Record](./candidates/2026-12-26-aether-ca-028.json) · [Source](../aether_ca028.py) |
 | AETHER-CA-027 · 2026-12-26 | [The last merge](https://davidwise01.github.io/convergence/aether-ca-027.html) | **SYNTHETIC** · 3,932,160 late recovery cases | [Record](./candidates/2026-12-26-aether-ca-027.json) · [Source](../aether_ca027.py) |
 | AETHER-CA-026 · 2026-12-26 | [Memory after a merge](https://davidwise01.github.io/convergence/aether-ca-026.html) | **SYNTHETIC** · 7,864,320 recovery cases | [Record](./candidates/2026-12-26-aether-ca-026.json) · [Source](../aether_ca026.py) |
 | AETHER-CA-025 · 2026-12-26 | [Recovering the seed](https://davidwise01.github.io/convergence/aether-ca-025.html) | **SYNTHETIC** · 7,340,032 round trips | [Record](./candidates/2026-12-26-aether-ca-025.json) · [Source](../aether_ca025.py) |

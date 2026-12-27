@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AETHER 028 · Without a clock</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0c1319;color:#f6f2e7;font:16px/1.55 system-ui,sans-serif;--mint:#79edd0;--muted:#b4c2cb;--line:#344550;--gold:#ffc286;color-scheme:dark}
+main{max-width:1000px;margin:auto;padding:28px clamp(15px,4vw,48px) 52px}
+nav,header,footer,.row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+nav,small,label,footer,th{font:600 12px/1.6 ui-monospace,monospace;letter-spacing:.05em;text-transform:uppercase}
+a,b,output{color:var(--mint)}nav{border-bottom:1px solid var(--line);padding-bottom:16px}
+h1{font:normal clamp(43px,7vw,74px)/1 Georgia,serif;letter-spacing:-.04em;margin:32px 0 12px}
+h2{font-size:21px;letter-spacing:-.02em;margin:0}p{max-width:75ch;margin:10px 0;color:var(--muted)}
+section{border:1px solid var(--line);padding:clamp(14px,3vw,26px);border-radius:15px;background:#121e27;margin:22px 0}
+label,small,th{color:var(--muted)}select,button{padding:8px 12px;border:1px solid #465966;border-radius:7px;background:#0c1319;color:inherit;font:15px ui-monospace,monospace}
+button{cursor:pointer;color:var(--mint)}button:hover{border-color:var(--mint)}select{color:#fff;margin:0 8px}
+header{margin-bottom:12px}input{width:100%;accent-color:var(--mint);cursor:pointer;margin:10px 0 16px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;margin:14px 0}
+th,td{text-align:right;border-bottom:1px solid var(--line);padding:10px 2px}
+th:first-child,td:first-child{text-align:left}.active{color:var(--mint);background:#152b32}
+footer{border-top:1px solid var(--line);margin-top:24px;padding-top:20px}
+header label{flex:1;min-width:155px}select,input[type=number]{display:block;margin:5px 0 0;width:100%}
+input[type=number]{background:#0c1319;color:#fff;padding:8px 12px;border:1px solid #465966;border-radius:7px;font:15px ui-monospace,monospace}
+header{align-items:end}#time{font:24px ui-monospace,monospace}#metrics{margin:16px 0}
+.item{display:grid;grid-template-columns:145px 1fr 88px 68px;align-items:center;gap:12px;margin:12px 0;font:15px ui-monospace,monospace}
+.item strong,.item small{text-align:right}.item:nth-child(2){color:var(--gold)}.item:last-child{color:var(--mint)}
+.track{height:13px;background:#283944;border-radius:4px;overflow:hidden}.track i{height:100%;display:block;background:currentColor}
+#note{font-size:14px}#summary td:last-child{color:var(--mint)}
+#examples{display:flex;gap:12px;flex-wrap:wrap}#examples div{flex:1;min-width:142px;border-top:1px solid var(--line);padding-top:9px}
+#examples b{display:block;font:23px ui-monospace,monospace}
+@media(max-width:630px){nav,small,label,footer,th{font-size:10px}.item{grid-template-columns:1fr 68px 59px;font-size:13px;gap:6px}.track{grid-column:1/4;grid-row:2;height:10px}button,td{font-size:13px}th{letter-spacing:0}}
+</style>
+<main>
+<nav><a href="./aether-ca-027.html">← CA–027 / The last merge</a><span>Aether / CA–028 · 26 Dec 2026</span></nav>
+<h1>Without a clock</h1>
+<p>You know the rule and the state you see. How many different seeds could have brought you here? Compare a precise observation time with a deadline, then remove the clock entirely.</p>
+<section>
+<header>
+<label>Rule<select id="mode"><option>Differentiation</option><option>Assimilation</option><option selected>Continuity</option><option>Variation</option><option>Reversibility</option></select></label>
+<label>Endpoint · 0 to 262143<input type="number" required min="0" max="262143" step="1" id="endpoint" value="209310"></label>
+<button id="reset">Largest group</button>
+</header>
+<div class="row"><label for="slider">Generation</label><output id="time">256</output></div>
+<input id="slider" type="range" min="0" max="1024" value="256">
+<div id="metrics" aria-live="polite"></div>
+<p id="note">Loading the census…</p>
+<div id="examples"></div>
+<p>Each bar counts distinct seeds. Bits give the shortest fixed label width for that row alone. The examples show one seed at each of three first arrival times when available.</p>
+</section>
+<h2>Worst case across all endpoints</h2>
+<p>The two bit columns compare the largest candidate groups across the whole rule. The endpoint with the most candidates can change when the clock disappears.</p>
+<table><thead><tr><th>Rule</th><th>Seeds<br>no clock</th><th>Timed<br>bits</th><th>No clock<br>bits</th><th>Extra<br>bits</th></tr></thead><tbody id="summary"></tbody></table>
+<section>
+<h2>One label works at every step</h2>
+<p>Each seed eventually enters a cycle. All seeds that enter the same cycle form its basin. Any one of those seeds can reach every endpoint on that cycle if we allow enough time. An endpoint outside a cycle has a smaller set of possible origins.</p>
+<p>Number the seeds in each basin in ascending order, starting at zero. The endpoint tells us which basin to use. The number then identifies the seed, even if we never recorded the generation.</p>
+<p><b>110,154,429 distinct cases verified.</b> The census includes generation zero and stops counting a seed’s path when a state repeats. The clockless count covers all nonnegative times, including times beyond the slider. Costs exclude the rule, endpoint and lookup storage. The label recovers the seed. It cannot count completed laps.</p>
+</section>
+<footer><a href="./evidence/candidates/2026-12-26-aether-ca-028.json">Census data ↗</a><a href="https://github.com/DavidWise01/convergence/blob/main/aether_ca028.py">Python source ↗</a><a href="./">Convergence ↗</a></footer>
+</main>
+<script>
+const N=1<<18,el=id=>document.getElementById(id),fmt=x=>x.toLocaleString('en-US');
+const pc=new Uint8Array(N),rot=x=>((x<<1)|(x>>1))&3;
+for(let i=1;i<N;i++)pc[i]=pc[i>>1]+(i&1);
+const head=new Int32Array(N),next=new Int32Array(N),queue=new Int32Array(N),dist=new Int32Array(N);
+function forward(s,mode){
+ let a=s&3,b=s>>2&3,c=s>>4&3,d=s>>6&3,e=s>>8&3,f=s>>10&3;
+ b^=rot(a);c^=rot(b);a^=rot(c);d^=rot(f);f^=rot(e);e^=rot(d);
+ const A=a|b<<2|c<<4,B=d|e<<2|f<<4;
+ let score=-100,result;
+ for(let j=-1;j<6;j++){
+  const mask=(s>>12)^(j<0?0:1<<j),y=B^(A&mask),x=A^(y&mask),u=x|y<<6|mask<<12;
+  if(mode===4||mode===3&&j===0)return u;
+  const value=mode===0?pc[x^y]:mode===1?-pc[x^y]:-pc[s^u];
+  if(value>score){score=value;result=u}
+ }
+ return result;
+}
+function build(mode){
+ head.fill(-1);
+ for(let i=N-1;i>=0;i--){const v=forward(i,mode);next[i]=head[v];head[v]=i}
+}
+function observe(y){
+ // A reverse breadth-first search visits each seed at its first arrival.
+ dist.fill(-1);dist[y]=0;queue[0]=y;
+ let count=1,period=0;
+ const first=[1],witness=[y];
+ for(let q=0;q<count;q++){
+  const u=queue[q],t=dist[u]+1;
+  for(let v=head[u];v!==-1;v=next[v]){
+   if(v===y)period=t;
+   if(dist[v]!==-1)continue;
+   dist[v]=t;queue[count++]=v;
+   if(!first[t]){first[t]=0;witness[t]=v}
+   first[t]++;
+  }
+ }
+ return {count,period,first,witness};
+}
+let data,view;
+function render(){
+ const t=+el('slider').value;
+ el('time').textContent=t;
+ if(!view)return;
+ const {first,count,period,witness}=view;
+ let exact=0,bounded=0;
+ for(let i=0;i<=t&&i<first.length;i++){
+  bounded+=first[i];if(i===t||(period&&(t-i)%period===0))exact+=first[i];
+ }
+ const groups=[['At '+fmt(t),exact],['By '+fmt(t),bounded],['Any time',count]];
+ el('metrics').innerHTML=groups.map(([label,n])=>'<div class="item"><span>'+label+'</span><div class="track"><i style="width:'+100*n/count+'%"></i></div><strong>'+fmt(n)+'</strong><small>'+(n?Math.ceil(Math.log2(n))+' bits':'N/A')+'</small></div>').join('');
+ el('note').textContent=(period?'This endpoint repeats every '+period+' steps. ':'This endpoint is transient. Each seed visits at most once. ')+
+ 'All possible seeds have reached it at least once by generation '+(first.length-1)+'.'+(exact?'':' No seed reaches it at this exact generation.');
+ el('examples').innerHTML=[...new Set([0,Math.floor(first.length/2),first.length-1])].map(i=>'<div><small>First at '+i+'</small><b>Seed '+fmt(witness[i])+'</b></div>').join('');
+}
+function inspect(){
+ if(!el('endpoint').checkValidity()){
+  view=null;el('note').textContent='Enter a whole number from 0 to 262143.';
+  el('metrics').innerHTML=el('examples').innerHTML='';return
+ }
+ view=observe(+el('endpoint').value);render();
+}
+function reset(){
+ el('endpoint').value=data[el('mode').selectedIndex].sample_endpoint;inspect()
+}
+function change(){
+ const mode=el('mode').selectedIndex;
+ build(mode);reset();
+ el('summary').innerHTML=data.map((r,i)=>'<tr class="'+(i===mode?'active':'')+'"><td>'+r.family+'</td><td>'+fmt(r.clockless_max)+'</td><td>'+r.known_bits+'</td><td>'+r.clockless_bits+'</td><td>+'+r.additional_bits+'</td></tr>').join('');
+}
+async function start(){
+ const response=await fetch('./evidence/candidates/2026-12-26-aether-ca-028.json');
+ if(!response.ok)throw Error('Census unavailable');
+ const record=await response.json();
+ if(record.id!=='AETHER-CA-028'||record.states!==N)throw Error('Archive mismatch');
+ data=record.observed_content.results;
+ el('mode').oninput=change;el('endpoint').oninput=inspect;el('reset').onclick=reset;el('slider').oninput=render;change();
+}
+start().catch(()=>{el('note').textContent='Census unavailable. Reload the page or open the data link below.'});
+</script>
+</html>
