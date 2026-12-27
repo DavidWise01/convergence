@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AETHER 029 · The minimum clock</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0c1319;color:#f6f2e7;font:16px/1.55 system-ui,sans-serif;--mint:#79edd0;--muted:#b4c2cb;--line:#344550;--gold:#ffc286;color-scheme:dark}
+main{max-width:1000px;margin:auto;padding:28px clamp(15px,4vw,48px) 52px}
+nav,header,footer,.row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+nav,small,label,footer,th{font:600 12px/1.6 ui-monospace,monospace;letter-spacing:.05em;text-transform:uppercase}
+a,b,output{color:var(--mint)}nav{border-bottom:1px solid var(--line);padding-bottom:16px}
+h1{font:normal clamp(43px,7vw,74px)/1 Georgia,serif;letter-spacing:-.04em;margin:32px 0 12px}
+h2{font-size:21px;letter-spacing:-.02em;margin:0}p{max-width:75ch;margin:10px 0;color:var(--muted)}
+section{border:1px solid var(--line);padding:clamp(14px,3vw,26px);border-radius:15px;background:#121e27;margin:22px 0}
+label,small,th{color:var(--muted)}select,button{padding:8px 12px;border:1px solid #465966;border-radius:7px;background:#0c1319;color:inherit;font:15px ui-monospace,monospace}
+button{cursor:pointer;color:var(--mint)}button:hover{border-color:var(--mint)}select{color:#fff;margin:0 8px}
+header{margin-bottom:12px}input{width:100%;accent-color:var(--mint);cursor:pointer;margin:10px 0 16px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;margin:14px 0}
+th,td{text-align:right;border-bottom:1px solid var(--line);padding:10px 2px}
+th:first-child,td:first-child{text-align:left}.active{color:var(--mint);background:#152b32}
+footer{border-top:1px solid var(--line);margin-top:24px;padding-top:20px}
+header label{flex:1;min-width:155px}select,input[type=number]{display:block;margin:5px 0 0;width:100%}
+input[type=number]{background:#0c1319;color:#fff;padding:8px 12px;border:1px solid #465966;border-radius:7px;font:15px ui-monospace,monospace}
+header{align-items:end}.choices{display:flex;gap:6px;flex-wrap:wrap;margin:16px 0 24px}
+.choices button{padding:6px 10px}.choices [aria-pressed=true]{background:var(--mint);color:#0c1319}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+.stats div{border-top:1px solid var(--line);padding-top:8px}
+.stats b{display:block;font:normal clamp(24px,4vw,38px) ui-monospace,monospace}
+.stats div:nth-child(2) b{color:var(--gold)}
+#bars{margin:14px 0 20px}.bar{display:grid;grid-template-columns:107px 1fr 76px;gap:9px;align-items:center;font:14px ui-monospace,monospace;margin:10px 0}
+.track{height:13px;background:#2b3b48;border-radius:4px;overflow:hidden}.track i{display:block;height:100%;background:#9cadc0}
+.bar:nth-child(2) i{background:var(--gold)}.bar:last-child i{background:var(--mint)}.bar span:last-child{text-align:right}
+.scroll{overflow:auto}.focus{background:#243d46;color:#fff}#status{color:#fff}
+#dial{display:flex;gap:6px;margin:16px 0}.tick{flex:1;background:#263845;color:var(--muted);text-align:center;border:1px solid #475c66;padding:10px 0;border-radius:5px;font:16px ui-monospace,monospace}
+.tick.hit{background:#23473f;color:var(--mint);border-color:var(--mint)}
+@media(max-width:620px){nav,small,label,footer,th{font-size:10px;letter-spacing:0}.bar{grid-template-columns:80px 1fr 58px;font-size:12px}.stats{gap:4px}.stats b{font-size:21px}button,td{font-size:13px}.choices button{padding:6px 9px}th,td{padding:9px 3px}}
+</style>
+<main>
+<nav><a href="./aether-ca-028.html">← CA–028 / Without a clock</a><span>Aether / CA–029 · 27 Dec 2026</span></nav>
+<h1>The minimum clock</h1>
+<p>Suppose the clock wraps after <em>m</em> steps. You know its reading, the rule and the endpoint. How many different seeds could explain that observation?</p>
+<section>
+<header>
+<label>Rule<select id="mode"><option>Differentiation</option><option>Assimilation</option><option selected>Continuity</option><option>Variation</option><option>Reversibility</option></select></label>
+<label>Clock positions<input id="m" type="number" value="8" min="1" max="1000000" required></label>
+<button id="best">Smallest matching width</button>
+</header>
+<div class="choices" id="choices"></div>
+<div aria-live="polite" id="results">
+<div class="stats"><div><small>Max seeds</small><b id="peak"></b></div><div><small>Label bits</small><b id="bits"></b></div><div><small>Bits saved</small><b id="saved"></b></div></div>
+<div id="bars"></div>
+<p id="status">Loading the census…</p><p id="why"></p>
+</div>
+<p id="error" role="alert"></p>
+</section>
+<h2>Worst-case seed label in bits</h2>
+<p>The numbers across the top are clock positions. The last column assumes the exact generation is available. Every column excludes the cost of storing the clock itself.</p>
+<div class="scroll"><table><thead><tr><th>Rule</th><th>None</th><th>2</th><th>3</th><th>6</th><th>9</th><th>12</th><th>24</th><th>360</th><th>Exact</th></tr></thead><tbody id="summary"></tbody></table></div>
+<section>
+<h2>Why eight beats nine for Continuity</h2>
+<p>Continuity’s largest basin contains 71,205 seeds and an eight-step cycle. The boxes show the cycle positions compatible with a clock reading of zero, starting at position zero. Change the clock above to see which positions remain possible on this cycle.</p>
+<div id="dial"></div><p id="demo"></p>
+<p>With eight positions, a full clock turn returns to the same cycle position. With nine, each turn advances one position around the cycle. All eight eventually fit the same reading.</p>
+</section>
+<h2>What exact recovery means</h2>
+<p>For a cycle of length <em>L</em>, a clock with <em>m</em> positions distinguishes gcd(<em>L</em>, <em>m</em>) phase classes. We count all seeds in each class and use the largest count across all cycles. Seeds outside a cycle can enter it later, so this count also bounds observations before the last merge.</p>
+<p>After the last merge, a clock reproduces every exact-time candidate set when its size is a multiple of every cycle length. Before then, a repeating clock can confuse time zero with a later visit. The observer may need a separate way to record the initial generations.</p>
+<p><b>45,875,200 recovery cases passed.</b> We tested all 262,144 seeds under five rules and seven clocks at generations 0, 1, 256, 1,024 and 1,000,000. The maximum counts cover every nonnegative generation. Other clock sizes use the same cycle calculation.</p>
+<footer><a href="./evidence/candidates/2026-12-27-aether-ca-029.json">Census data ↗</a><a href="https://github.com/DavidWise01/convergence/blob/main/aether_ca029.py">Python source ↗</a><a href="./">Convergence ↗</a></footer>
+</main>
+<script>
+const el=id=>document.getElementById(id),fmt=n=>n.toLocaleString('en-US');
+function gcd(a,b){while(b){[a,b]=[b,a%b]}return a}
+let rows;
+const current=()=>rows[el('mode').selectedIndex];
+function choose(n){el('m').value=n;render()}
+function render(){
+ const m=+el('m').value,r=current(),ok=el('m').checkValidity();
+ el('error').textContent=ok?'':'Choose a whole number from 1 to 1,000,000.';
+ el('results').hidden=!ok;
+ for(const b of el('choices').children)b.setAttribute('aria-pressed',String(ok&&+b.textContent===m));
+ el('summary').innerHTML=rows.map(row=>'<tr class="'+(row===r?'active':'')+'"><td>'+row.family+'</td><td>'+row.clockless_bits+'</td>'+row.clocks.map(c=>'<td class="'+(ok&&c.modulus===m?'focus':'')+'">'+c.label_bits+'</td>').join('')+'<td>'+row.known_bits+'</td></tr>').join('');
+ el('dial').innerHTML='';el('demo').textContent='';
+ if(!ok)return;
+ const divisor=gcd(m,r.period),peak=r.peak_by_period_divisor.find(v=>v[0]===divisor)[1],width=Math.ceil(Math.log2(peak));
+ el('peak').textContent=fmt(peak);el('bits').textContent=width;el('saved').textContent=r.clockless_bits-width;
+ el('bars').innerHTML=[['No clock',r.clockless_max],['Modular',peak],['Exact time',r.known_max]].map(([label,n])=>'<div class="bar"><span>'+label+'</span><div class="track"><i style="width:'+100*n/r.clockless_max+'%"></i></div><span>'+fmt(n)+'</span></div>').join('');
+ el('status').textContent=r.family+' needs at least '+fmt(r.minimum_for_width)+' positions to match the exact clock’s worst-case label width. '+(width===r.known_bits?'This clock matches it.':'This clock needs '+(width-r.known_bits)+' extra bits per seed in the worst case.');
+ const exact=m%r.period===0;
+ el('why').textContent=(exact?'This clock distinguishes all cycle phases. ':'Some cycle phases still share a reading. ')+
+ 'The smallest clock that reproduces all exact candidate sets '+(r.last_merge?'from generation '+r.last_merge:'from generation zero')+' has '+fmt(r.period)+' positions.'+(r.last_merge?' No pure repeating clock matches every earlier set as well.':'');
+ const g=gcd(m,8);
+ el('dial').innerHTML=Array.from({length:8},(_,i)=>'<div class="tick '+(i%g===0?'hit':'')+'">'+i+'</div>').join('');
+ el('demo').textContent='On the eight-step cycle, '+fmt(m)+' clock positions leave '+8/g+' of 8 positions possible at reading zero.';
+}
+async function start(){
+ const res=await fetch('./evidence/candidates/2026-12-27-aether-ca-029.json');
+ if(!res.ok)throw Error('missing census');
+ const d=await res.json();
+ if(d.id!=='AETHER-CA-029')throw Error('archive mismatch');
+ rows=d.observed_content.results;
+ for(const n of [1,2,3,6,8,9,12,24,360]){
+  const b=document.createElement('button');b.textContent=n;b.onclick=()=>choose(n);el('choices').append(b)
+ }
+ el('mode').oninput=el('m').oninput=render;
+ el('best').onclick=()=>choose(current().minimum_for_width);
+ render();
+}
+start().catch(()=>{el('status').textContent='Census unavailable. Reload the page or use the census link below.'});
+</script>
+</html>
