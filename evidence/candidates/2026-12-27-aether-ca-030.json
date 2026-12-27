@@ -1,0 +1,651 @@
+{
+  "id": "AETHER-CA-030",
+  "recorded_at": "2026-12-27",
+  "observation_status": "VERIFIED",
+  "submitted_source": "https://github.com/DavidWise01/convergence/blob/970da3d48ff8c37ccbda06d905636def1460641e/evidence/candidates/2026-12-27-aether-ca-029.json",
+  "source_identifiers": {
+    "evidence/candidates/2026-12-27-aether-ca-029.json": "864333d3b4de22695b51566213167d3f46b69cf5",
+    "aether_ca027.py": "9ee73122d0ca72d79884c3ab16b7b83eb8a87f7c",
+    "aether_ca026.py": "5e0278568f479ff481ab939f9a2281752782a335",
+    "aether_ca025.py": "a6ee489f81603028d7d28ee75a5bb56d493675d2"
+  },
+  "source_links": [
+    "https://github.com/DavidWise01/convergence/blob/970da3d48ff8c37ccbda06d905636def1460641e/evidence/candidates/2026-12-27-aether-ca-029.json",
+    "https://github.com/DavidWise01/convergence/blob/970da3d48ff8c37ccbda06d905636def1460641e/aether_ca027.py",
+    "https://github.com/DavidWise01/convergence/blob/970da3d48ff8c37ccbda06d905636def1460641e/aether_ca026.py",
+    "https://github.com/DavidWise01/convergence/blob/970da3d48ff8c37ccbda06d905636def1460641e/aether_ca025.py"
+  ],
+  "related_records": [
+    "AETHER-CA-029"
+  ],
+  "ancestry_status": "Synthetic continuation in convergence.",
+  "retrieval_log": [
+    "Rechecked pinned inputs at 970da3d48ff8c37ccbda06d905636def1460641e. Verified Git blob IDs."
+  ],
+  "media_archived": false,
+  "states": 262144,
+  "checks": 10485760,
+  "fail": 0,
+  "check_unit": "one seed, rule and paired phase checked against its target state",
+  "observed_content": {
+    "ring": "{[(<>)]}",
+    "depth_after_symbol": [
+      1,
+      2,
+      3,
+      4,
+      3,
+      2,
+      1,
+      0
+    ],
+    "closed_orbits": 1310720,
+    "results": [
+      {
+        "family": "Differentiation",
+        "paired": {
+          "center_peak": 185,
+          "rank_bits": 8,
+          "distinct_after_phase": [
+            133120,
+            74475,
+            49396,
+            36204,
+            49396,
+            74475,
+            133120,
+            262144
+          ],
+          "closed": 262144,
+          "samples": [
+            {
+              "seed": 0,
+              "rank": 0,
+              "states": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "seed": 1,
+              "rank": 0,
+              "states": [
+                27,
+                52,
+                22,
+                16,
+                22,
+                52,
+                27,
+                1
+              ]
+            },
+            {
+              "seed": 169,
+              "rank": 0,
+              "states": [
+                416,
+                131233,
+                141594,
+                146317,
+                141594,
+                131233,
+                416,
+                169
+              ]
+            },
+            {
+              "seed": 511,
+              "rank": 0,
+              "states": [
+                131824,
+                138643,
+                134990,
+                163992,
+                134990,
+                138643,
+                131824,
+                511
+              ]
+            },
+            {
+              "seed": 8192,
+              "rank": 0,
+              "states": [
+                8192,
+                8192,
+                8192,
+                8192,
+                8192,
+                8192,
+                8192,
+                8192
+              ]
+            },
+            {
+              "seed": 262143,
+              "rank": 32,
+              "states": [
+                245512,
+                239170,
+                243975,
+                242953,
+                243975,
+                239170,
+                245512,
+                262143
+              ]
+            }
+          ]
+        },
+        "forward": {
+          "after_eight_returns": 72,
+          "phase_peak": 49314,
+          "phase_label_bits": 16,
+          "last_merge": 198,
+          "trajectory_period": 644,
+          "lap_modulus": 161,
+          "joint_period": 1288,
+          "early_ambiguity": {
+            "endpoint": 1088,
+            "extra_seed": 105,
+            "second_time": 1288,
+            "candidates_at_zero": 1,
+            "candidates_at_return": 7197
+          }
+        }
+      },
+      {
+        "family": "Assimilation",
+        "paired": {
+          "center_peak": 98,
+          "rank_bits": 7,
+          "distinct_after_phase": [
+            133120,
+            74291,
+            48891,
+            35350,
+            48891,
+            74291,
+            133120,
+            262144
+          ],
+          "closed": 262144,
+          "samples": [
+            {
+              "seed": 0,
+              "rank": 0,
+              "states": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "seed": 1,
+              "rank": 0,
+              "states": [
+                27,
+                52,
+                22,
+                16,
+                22,
+                52,
+                27,
+                1
+              ]
+            },
+            {
+              "seed": 169,
+              "rank": 0,
+              "states": [
+                8610,
+                2182,
+                7107,
+                14014,
+                7107,
+                2182,
+                8610,
+                169
+              ]
+            },
+            {
+              "seed": 511,
+              "rank": 0,
+              "states": [
+                6897,
+                16298,
+                12637,
+                48125,
+                12637,
+                16298,
+                6897,
+                511
+              ]
+            },
+            {
+              "seed": 8192,
+              "rank": 0,
+              "states": [
+                8192,
+                8192,
+                8192,
+                8192,
+                8192,
+                8192,
+                8192,
+                8192
+              ]
+            },
+            {
+              "seed": 262143,
+              "rank": 3,
+              "states": [
+                261900,
+                257859,
+                225162,
+                208205,
+                225162,
+                257859,
+                261900,
+                262143
+              ]
+            }
+          ]
+        },
+        "forward": {
+          "after_eight_returns": 285,
+          "phase_peak": 60843,
+          "phase_label_bits": 16,
+          "last_merge": 253,
+          "trajectory_period": 83720,
+          "lap_modulus": 10465,
+          "joint_period": 83720,
+          "early_ambiguity": {
+            "endpoint": 48628,
+            "extra_seed": 80,
+            "second_time": 83720,
+            "candidates_at_zero": 1,
+            "candidates_at_return": 26232
+          }
+        }
+      },
+      {
+        "family": "Continuity",
+        "paired": {
+          "center_peak": 30,
+          "rank_bits": 5,
+          "distinct_after_phase": [
+            189536,
+            148109,
+            120138,
+            101176,
+            120138,
+            148109,
+            189536,
+            262144
+          ],
+          "closed": 262144,
+          "samples": [
+            {
+              "seed": 0,
+              "rank": 0,
+              "states": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "seed": 1,
+              "rank": 0,
+              "states": [
+                27,
+                52,
+                22,
+                16,
+                22,
+                52,
+                27,
+                1
+              ]
+            },
+            {
+              "seed": 169,
+              "rank": 0,
+              "states": [
+                416,
+                2209,
+                3066,
+                18314,
+                3066,
+                2209,
+                416,
+                169
+              ]
+            },
+            {
+              "seed": 511,
+              "rank": 0,
+              "states": [
+                2800,
+                8178,
+                4884,
+                8054,
+                4884,
+                8178,
+                2800,
+                511
+              ]
+            },
+            {
+              "seed": 8192,
+              "rank": 0,
+              "states": [
+                8192,
+                8192,
+                8192,
+                8192,
+                8192,
+                8192,
+                8192,
+                8192
+              ]
+            },
+            {
+              "seed": 262143,
+              "rank": 26,
+              "states": [
+                261900,
+                261891,
+                262083,
+                261132,
+                262083,
+                261891,
+                261900,
+                262143
+              ]
+            }
+          ]
+        },
+        "forward": {
+          "after_eight_returns": 1425,
+          "phase_peak": 9029,
+          "phase_label_bits": 14,
+          "last_merge": 579,
+          "trajectory_period": 186480,
+          "lap_modulus": 23310,
+          "joint_period": 186480,
+          "early_ambiguity": {
+            "endpoint": 209962,
+            "extra_seed": 73,
+            "second_time": 186480,
+            "candidates_at_zero": 1,
+            "candidates_at_return": 9029
+          }
+        }
+      },
+      {
+        "family": "Variation",
+        "paired": {
+          "center_peak": 1,
+          "rank_bits": 0,
+          "distinct_after_phase": [
+            262144,
+            262144,
+            262144,
+            262144,
+            262144,
+            262144,
+            262144,
+            262144
+          ],
+          "closed": 262144,
+          "samples": [
+            {
+              "seed": 0,
+              "rank": 0,
+              "states": [
+                4096,
+                0,
+                4096,
+                0,
+                4096,
+                0,
+                4096,
+                0
+              ]
+            },
+            {
+              "seed": 1,
+              "rank": 0,
+              "states": [
+                4186,
+                623,
+                5219,
+                2013,
+                5219,
+                623,
+                4186,
+                1
+              ]
+            },
+            {
+              "seed": 169,
+              "rank": 0,
+              "states": [
+                4512,
+                2209,
+                7163,
+                1685,
+                7163,
+                2209,
+                4512,
+                169
+              ]
+            },
+            {
+              "seed": 511,
+              "rank": 0,
+              "states": [
+                6897,
+                4008,
+                4411,
+                2325,
+                4411,
+                4008,
+                6897,
+                511
+              ]
+            },
+            {
+              "seed": 8192,
+              "rank": 0,
+              "states": [
+                12288,
+                8192,
+                12288,
+                8192,
+                12288,
+                8192,
+                12288,
+                8192
+              ]
+            },
+            {
+              "seed": 262143,
+              "rank": 0,
+              "states": [
+                257804,
+                261891,
+                257986,
+                260812,
+                257986,
+                261891,
+                257804,
+                262143
+              ]
+            }
+          ]
+        },
+        "forward": {
+          "after_eight_returns": 1924,
+          "phase_peak": 51,
+          "phase_label_bits": 6,
+          "last_merge": 0,
+          "trajectory_period": 85680,
+          "lap_modulus": 10710,
+          "joint_period": 85680,
+          "early_ambiguity": null
+        }
+      },
+      {
+        "family": "Reversibility",
+        "paired": {
+          "center_peak": 1,
+          "rank_bits": 0,
+          "distinct_after_phase": [
+            262144,
+            262144,
+            262144,
+            262144,
+            262144,
+            262144,
+            262144,
+            262144
+          ],
+          "closed": 262144,
+          "samples": [
+            {
+              "seed": 0,
+              "rank": 0,
+              "states": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "seed": 1,
+              "rank": 0,
+              "states": [
+                27,
+                52,
+                22,
+                16,
+                22,
+                52,
+                27,
+                1
+              ]
+            },
+            {
+              "seed": 169,
+              "rank": 0,
+              "states": [
+                416,
+                2209,
+                3066,
+                1678,
+                3066,
+                2209,
+                416,
+                169
+              ]
+            },
+            {
+              "seed": 511,
+              "rank": 0,
+              "states": [
+                2800,
+                4019,
+                335,
+                2883,
+                335,
+                4019,
+                2800,
+                511
+              ]
+            },
+            {
+              "seed": 8192,
+              "rank": 0,
+              "states": [
+                8192,
+                8192,
+                8192,
+                8192,
+                8192,
+                8192,
+                8192,
+                8192
+              ]
+            },
+            {
+              "seed": 262143,
+              "rank": 0,
+              "states": [
+                261900,
+                261891,
+                262083,
+                261132,
+                262083,
+                261891,
+                261900,
+                262143
+              ]
+            }
+          ]
+        },
+        "forward": {
+          "after_eight_returns": 7873,
+          "phase_peak": 63,
+          "phase_label_bits": 6,
+          "last_merge": 0,
+          "trajectory_period": 942480,
+          "lap_modulus": 117810,
+          "joint_period": 942480,
+          "early_ambiguity": null
+        }
+      }
+    ]
+  },
+  "method": [
+    "Advance the phase modulo eight. The opening half applies the rule four times. Matching closers restore one level per phase.",
+    "Keep a fixed ascending seed rank within each fourth-image group. Recompute the center from the current state and use its group lookup and rank to reverse each edge.",
+    "As a control, run the original rule forward eight times. Verify its cycle census and eight-phase ambiguity against CA-029.",
+    "With uninterrupted forward evolution the minimum lap modulus for exact post-merge sets with the eight-symbol display is P/gcd(P,8), where P is the LCM of cycle lengths."
+  ],
+  "claims": [
+    "Each paired traversal closes on its seed and its starting phase.",
+    "For the same visible forward states, the largest fourth-image group sets the minimum fixed supplementary rank width.",
+    "In the uninterrupted forward control, the glyph can repeat without the state repeating."
+  ],
+  "hypotheses": [],
+  "limitations": [
+    "The paired rule deliberately retraces four edges. It changes the original forward-only dynamics.",
+    "Widths exclude the known phase, rule and shared table. Recovery assumes valid labels.",
+    "The additional lap counter is for the forward control only. Purely cyclic time cannot distinguish every transient generation in merging families."
+  ]
+}

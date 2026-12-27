@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AETHER 030 · The cyclic clock</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0c1319;color:#f6f2e7;font:16px/1.55 system-ui,sans-serif;--mint:#79edd0;--muted:#b4c2cb;--line:#344550;--gold:#ffc286;color-scheme:dark}
+main{max-width:1000px;margin:auto;padding:28px clamp(15px,4vw,48px) 52px}
+nav,header,footer,.row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+nav,small,label,footer,th{font:600 12px/1.6 ui-monospace,monospace;letter-spacing:.05em;text-transform:uppercase}
+a,b,output{color:var(--mint)}nav{border-bottom:1px solid var(--line);padding-bottom:16px}
+h1{font:normal clamp(43px,7vw,74px)/1 Georgia,serif;letter-spacing:-.04em;margin:32px 0 12px}
+h2{font-size:21px;letter-spacing:-.02em;margin:0}p{max-width:75ch;margin:10px 0;color:var(--muted)}
+section{border:1px solid var(--line);padding:clamp(14px,3vw,26px);border-radius:15px;background:#121e27;margin:22px 0}
+label,small,th{color:var(--muted)}select,button{padding:8px 12px;border:1px solid #465966;border-radius:7px;background:#0c1319;color:inherit;font:15px ui-monospace,monospace}
+button{cursor:pointer;color:var(--mint)}button:hover{border-color:var(--mint)}select{color:#fff;margin:0 8px}
+header{margin-bottom:12px}input{width:100%;accent-color:var(--mint);cursor:pointer;margin:10px 0 16px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;margin:14px 0}
+th,td{text-align:right;border-bottom:1px solid var(--line);padding:10px 2px}
+th:first-child,td:first-child{text-align:left}.active{color:var(--mint);background:#152b32}
+footer{border-top:1px solid var(--line);margin-top:24px;padding-top:20px}
+header label{flex:1;min-width:155px}select,input[type=number]{display:block;margin:5px 0 0;width:100%}
+input[type=number]{background:#0c1319;color:#fff;padding:8px 12px;border:1px solid #465966;border-radius:7px;font:15px ui-monospace,monospace}
+h1 code{color:var(--mint);font:normal .72em ui-monospace,monospace;letter-spacing:0;white-space:nowrap}
+header{align-items:end}#stage{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:20px}
+#ring{aspect-ratio:1;position:relative;width:100%;max-width:430px;margin:auto}
+#ring svg{position:absolute;width:100%;height:100%}
+#ring button{position:absolute;transform:translate(-50%,-50%);width:14%;aspect-ratio:1;padding:0;font-size:clamp(24px,4vw,34px);border-radius:50%;color:var(--pair);border:1px solid var(--pair);background:#101c25}
+#ring button[aria-pressed=true]{background:var(--pair);color:#0c1319;box-shadow:0 0 21px #82ffde33}
+#hub{position:absolute;inset:23%;display:grid;align-content:center;text-align:center;pointer-events:none}
+#hub strong{font:normal clamp(25px,4vw,42px) ui-monospace,monospace}#hub small{font-size:11px}
+#readout{border-top:1px solid var(--line);margin:14px 0;padding-top:12px}
+.pair{display:flex;align-items:baseline;justify-content:space-between;gap:6px;margin:8px 0}
+.pair b{font:normal 21px ui-monospace,monospace}.controls{display:flex;flex-wrap:wrap;gap:7px}
+#play{background:var(--mint);color:#08151b}#desc{min-height:74px}
+#code{font:24px ui-monospace,monospace;letter-spacing:2px;color:#f9c784}
+#msg{color:var(--gold)}#msg:empty{display:none}
+@media(max-width:700px){#stage{grid-template-columns:1fr;gap:5px}#ring{max-width:340px}#desc{min-height:0}nav,small,label,footer,th{font-size:10px;letter-spacing:0}td,button{font-size:13px}h1{font-size:36px}}
+</style>
+<main>
+<nav><a href="./aether-ca-029.html">← CA–029 / The minimum clock</a><span>AETHER / CA–030 · 27 Dec 2026</span></nav>
+<h1>The cyclic clock <code>{[(&lt;&gt;)]}</code></h1>
+<p>Four openings take the state inward. Each closing symbol reverses its matching step. The last brace returns to the first, and the clock continues.</p>
+<section>
+<header>
+<label>Rule<select id="mode"><option>Differentiation</option><option>Assimilation</option><option selected>Continuity</option><option>Variation</option><option>Reversibility</option></select></label>
+<label>Seed · 0 to 262143<input id="seed" type="number" min="0" max="262143" required step="1" value="169"></label>
+<button id="crowded">Largest group</button>
+</header>
+<p id="msg" role="alert"></p>
+<div id="stage">
+<div id="ring">
+<svg viewBox="0 0 400 400" aria-hidden="true">
+<defs><marker id="arrow" orient="auto" markerWidth="6" markerHeight="6" refX="4" refY="3"><path fill="#adc6ce" d="M0 0L6 3L0 6Z"/></marker></defs>
+<circle cx="200" cy="200" r="160" stroke="#50717e" fill="none" stroke-width="2"/>
+<circle cx="200" cy="200" r="112" stroke="#425563" stroke-dasharray="2 6" fill="#0c161d"/>
+<g id="arrows"></g>
+</svg>
+<div id="hub"><small id="phase">Ready</small><strong id="state">169</strong><small id="depth">Depth 0</small></div>
+</div>
+<div>
+<h2 id="action">Paired traversal</h2>
+<p id="desc">Loading the verified rules…</p>
+<div id="readout">
+<div class="pair"><small>Paired state</small><b id="paired"></b></div>
+<div class="pair"><small>Forward only</small><b id="direct"></b></div>
+<div class="pair"><small>Center group</small><b id="count"></b></div>
+<div class="pair"><small>Retained rank</small><b id="code"></b></div>
+</div>
+<div class="controls"><button id="play">Play</button><button id="step">Step ↻</button><button id="reset">Reset</button></div>
+</div>
+</div>
+</section>
+<h2>What returns after eight ticks?</h2>
+<p>Each row starts with all 262,144 seeds. The paired rule retraces its path using a short rank. The forward rule keeps advancing on every tick, including the closing symbols.</p>
+<table><thead><tr><th>Rule</th><th>Rank<br>bits</th><th>Paired<br>returns</th><th>Forward<br>returns</th></tr></thead><tbody id="summary"></tbody></table>
+<section>
+<h2>Where the memory lives</h2>
+<p>Sort the seeds that reach the same state after four steps. Each seed keeps its position in that list, starting at zero. To reverse a step, the decoder finds the center again, looks up the original seed by rank and replays one fewer level. The label stays the same throughout the cycle.</p>
+<p id="proof"></p>
+<p>The bit counts exclude the three-bit clock phase, the shared rule and the lookup table. These are synthetic tests. Across five rules, all 10,485,760 paired phase checks passed.</p>
+</section>
+<h2>Keeping the original rule moving forward</h2>
+<p id="forwardNote"></p>
+<footer><a href="./evidence/candidates/2026-12-27-aether-ca-030.json">Census data ↗</a><a href="https://github.com/DavidWise01/convergence/blob/main/aether_ca030.py">Python source ↗</a><a href="./">Convergence ↗</a></footer>
+</main>
+<script>
+const N=1<<18,el=id=>document.getElementById(id),fmt=x=>x.toLocaleString('en-US');
+const pc=new Uint8Array(N),rot=x=>((x<<1)|(x>>1))&3;
+for(let i=1;i<N;i++)pc[i]=pc[i>>1]+(i&1);
+function forward(s,mode){
+ let a=s&3,b=s>>2&3,c=s>>4&3,d=s>>6&3,e=s>>8&3,f=s>>10&3;
+ b^=rot(a);c^=rot(b);a^=rot(c);d^=rot(f);f^=rot(e);e^=rot(d);
+ const A=a|b<<2|c<<4,B=d|e<<2|f<<4;
+ let score=-100,result;
+ for(let j=-1;j<6;j++){
+  const mask=(s>>12)^(j<0?0:1<<j),y=B^(A&mask),x=A^(y&mask),u=x|y<<6|mask<<12;
+  if(mode===4||mode===3&&j===0)return u;
+  const value=mode===0?pc[x^y]:mode===1?-pc[x^y]:-pc[s^u];
+  if(value>score){score=value;result=u}
+ }
+ return result;
+}
+const glyphs='{[(<>)]}',colors=['#79edd0','#aabaff','#dfa9fc','#ffc286'];
+const step=new Int32Array(N),count=new Int32Array(N),offset=new Int32Array(N),order=new Int32Array(N),rank=new Int32Array(N);
+let rows,timer=null,tick=0,direct=0,paired=0,tag=0,size=0,seed=0,mode=2,largest=0;
+const buttons=[];
+function power(x,d){for(let j=0;j<d;j++)x=step[x];return x}
+function restore(y,d,tag){return power(order[offset[power(y,4-d)]+tag],d-1)}
+function build(){
+ count.fill(0);
+ for(let i=0;i<N;i++)step[i]=forward(i,mode);
+ for(let i=0;i<N;i++){const v=power(i,4);rank[i]=count[v]++}
+ largest=0;
+ for(let i=0,total=0;i<N;i++){offset[i]=total;total+=count[i];if(count[i]>count[largest])largest=i}
+ for(let i=0;i<N;i++)order[offset[power(i,4)]+rank[i]]=i;
+}
+function stop(){clearInterval(timer);timer=null;el('play').textContent='Play'}
+function advance(){
+ const i=tick%8;
+ paired=i<4?step[paired]:restore(paired,8-i,tag);
+ direct=step[direct];tick++;
+}
+function show(){
+ const i=(tick+7)%8,d=i<4?i+1:7-i,bits=rows[mode].paired.rank_bits;
+ buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(tick>0&&j===i)));
+ el('phase').textContent=tick?'Tick '+fmt(tick):'Start';
+ el('depth').textContent='Depth '+d;
+ el('state').textContent=el('paired').textContent=fmt(paired);
+ el('direct').textContent=fmt(direct);
+ el('count').textContent=fmt(size);
+ el('code').textContent=bits?tag.toString(2).padStart(bits,'0'):'0 bits';
+ el('action').textContent=tick?glyphs[i]+'   '+(i<4?'Open':'Close')+' level '+(i<4?d:d+1):'Start at the seed';
+ el('desc').textContent=!tick?'Select a symbol to inspect its first pass, or play to follow both rules across turns.':i===7?'The paired state has returned to seed '+fmt(seed)+'. The next tick opens the outer brace.':i===3?'At the center, '+fmt(size)+' possible origins share this state. This seed has rank '+fmt(tag)+'.':i<4?'Apply one forward step. Its matching closer is '+glyphs[7-i]+'.':'Restore the state just before '+glyphs[7-i]+' opened.';
+}
+function reset(){
+ stop();
+ const ok=el('seed').checkValidity();
+ el('msg').textContent=ok?'':'Enter a whole number from 0 to 262143.';
+ el('stage').style.display=ok?'':'none';
+ if(!ok)return;
+ tick=0;direct=paired=seed=+el('seed').value;tag=rank[seed];size=count[power(seed,4)];show();
+}
+function change(){
+ mode=el('mode').selectedIndex;build();reset();
+ const r=rows[mode],p=r.paired,f=r.forward;
+ if(count[largest]!==p.center_peak)throw Error('Peak mismatch');
+ el('summary').innerHTML=rows.map((a,i)=>'<tr class="'+(i===mode?'active':'')+'"><td>'+a.family+'</td><td>'+a.paired.rank_bits+'</td><td>'+fmt(a.paired.closed)+'</td><td>'+fmt(a.forward.after_eight_returns)+'</td></tr>').join('');
+ el('proof').textContent=r.family+' has a largest center group of '+p.center_peak+'. That sets the minimum fixed rank width at '+p.rank_bits+' bits.';
+ el('forwardNote').textContent='For '+r.family+', an eight-symbol wheel plus a second wheel advancing once per lap repeats every '+fmt(f.lap_modulus)+' laps. Together they reproduce the exact-time candidate sets from generation '+fmt(f.last_merge)+' onward.'+(f.early_ambiguity?' At endpoint '+fmt(f.early_ambiguity.endpoint)+', both wheels read zero at the start and again at tick '+fmt(f.joint_period)+'. The candidate count changes from 1 to '+fmt(f.early_ambiguity.candidates_at_return)+'.':'');
+}
+async function start(){
+ const res=await fetch('./evidence/candidates/2026-12-27-aether-ca-030.json');
+ if(!res.ok)throw Error('census unavailable');
+ const data=await res.json();
+ if(data.observed_content.ring!==glyphs)throw Error('ring mismatch');
+ rows=data.observed_content.results;
+ for(let j=0;j<8;j++){
+  const a=j*Math.PI/4,b=document.createElement('button');
+  b.style.left=(50+40*Math.sin(a))+'%';b.style.top=(50-40*Math.cos(a))+'%';
+  b.style.setProperty('--pair',colors[Math.min(j,7-j)]);
+  b.textContent=glyphs[j];b.setAttribute('aria-label','Tick '+(j+1)+' '+glyphs[j]);
+  b.onclick=()=>{reset();for(let t=0;t<=j;t++)advance();show()};
+  buttons.push(b);el('ring').append(b);
+  el('arrows').innerHTML+='<path transform="rotate('+(45*j+22.5)+' 200 200)" d="M194 40H206" stroke="#adc6ce" stroke-width="2" marker-end="url(#arrow)"/>';
+ }
+ el('mode').oninput=change;el('seed').oninput=el('reset').onclick=reset;
+ el('crowded').onclick=()=>{el('seed').value=order[offset[largest]+count[largest]-1];reset()};
+ el('step').onclick=()=>{stop();advance();show()};
+ el('play').onclick=()=>{if(timer!==null)return stop();el('play').textContent='Pause';advance();show();timer=setInterval(()=>{advance();show()},900)};
+ change();buttons[0].onclick();
+}
+start().catch(()=>{el('msg').textContent='Unable to verify census. Reload or use the data link below.'});
+</script>
+</html>
