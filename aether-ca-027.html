@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AETHER 027 · The last merge</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0c1319;color:#f6f2e7;font:16px/1.55 system-ui,sans-serif;--mint:#79edd0;--muted:#b4c2cb;--line:#344550;--gold:#ffc286;color-scheme:dark}
+main{max-width:1000px;margin:auto;padding:28px clamp(15px,4vw,48px) 52px}
+nav,header,footer,.row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+nav,small,label,footer,th{font:600 12px/1.6 ui-monospace,monospace;letter-spacing:.05em;text-transform:uppercase}
+a,b,output{color:var(--mint)}nav{border-bottom:1px solid var(--line);padding-bottom:16px}
+h1{font:normal clamp(43px,7vw,74px)/1 Georgia,serif;letter-spacing:-.04em;margin:32px 0 12px}
+h2{font-size:21px;letter-spacing:-.02em;margin:0}p{max-width:75ch;margin:10px 0;color:var(--muted)}
+section{border:1px solid var(--line);padding:clamp(14px,3vw,26px);border-radius:15px;background:#121e27;margin:22px 0}
+label,small,th{color:var(--muted)}select,button{padding:8px 12px;border:1px solid #465966;border-radius:7px;background:#0c1319;color:inherit;font:15px ui-monospace,monospace}
+button{cursor:pointer;color:var(--mint)}button:hover{border-color:var(--mint)}select{color:#fff;margin:0 8px}
+header{margin-bottom:12px}input{width:100%;accent-color:var(--mint);cursor:pointer;margin:10px 0 16px}
+#time{font:26px ui-monospace,monospace}#metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0}
+#metrics div{border-top:1px solid var(--line);padding-top:8px}#metrics strong{display:block;font:normal clamp(23px,4vw,32px) ui-monospace,monospace}
+.gold,#metrics div:nth-child(2) strong{color:var(--gold)}#metrics div:first-child strong{color:var(--mint)}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;margin:14px 0}
+th,td{text-align:right;border-bottom:1px solid var(--line);padding:10px 2px}
+th:first-child,td:first-child{text-align:left}.active{color:var(--mint);background:#152b32}
+#chart{display:block;width:100%;height:clamp(205px,28vw,295px);margin:6px 0}
+svg text{font:12px ui-monospace,monospace;fill:#b4c2cb}
+footer{border-top:1px solid var(--line);margin-top:24px;padding-top:20px}
+.key{display:flex;gap:14px;flex-wrap:wrap}.key small:before{content:"";display:inline-block;width:16px;height:3px;vertical-align:middle;background:var(--mint);margin-right:6px}
+.key small+small:before{background:var(--gold)}.buttons{display:flex;flex-wrap:wrap;gap:7px}
+@media(max-width:620px){#metrics{grid-template-columns:1fr 1fr}nav,small,label,footer,th{font-size:10px}button,select,td{font-size:13px}button{padding:8px}.key{gap:9px}th{letter-spacing:0}svg text{font-size:10px}}
+</style>
+<main>
+<nav><a href="./aether-ca-026.html">← CA–026 / Compression</a><span>Aether / CA–027 · 26 Dec 2026</span></nav>
+<h1>The last merge</h1>
+<p>For Continuity, 13 extra bits still identify every seed at generation 448. One step later, 52 seeds exceed that budget. The final merge occurs 130 generations later, leaving 4,718 distinct groups.</p>
+<section>
+<header><label>Rule <select id="mode"><option value="0">Differentiation</option><option value="1">Assimilation</option><option value="2" selected>Continuity</option><option value="3">Variation</option><option value="4">Reversibility</option></select></label>
+<label for="slider">Generation &nbsp;<output id="time">449</output></label></header>
+<div class="key"><small>Fixed bits per seed</small><small>Mean prefix bits per seed</small></div>
+<svg id="chart" role="img" aria-label="Label cost in bits over the first 640 generations"></svg>
+<input type="range" min="0" max="640" value="449" id="slider" aria-label="Generation">
+<div class="buttons"><button id="prior">CA–026 · 256</button><button id="before">Before threshold</button><button id="fixed">Final bit width</button><button id="end">Last merge</button></div>
+<div aria-live="polite"><div id="metrics"></div><p id="explain">Loading the archived census…</p></div>
+</section>
+<h2>When does the memory requirement settle?</h2>
+<p>Each row gives the first generation with the final fixed width and the generation when merging stops. Once the last merge occurs, the remaining states form cycles. Groups can move between endpoints, but their sizes stay the same.</p>
+<table><thead><tr><th>Rule</th><th>Final<br>bits</th><th>Width<br>settles</th><th>Last<br>merge</th><th>Cycle<br>states</th></tr></thead><tbody id="summary"></tbody></table>
+<p id="cycles"></p>
+<section>
+<h2>Why the plateau lasts</h2>
+<p>A deterministic rule can merge groups of seeds. It cannot split a group whose seeds have already reached the same state. The biggest group sets the fixed width. A variable-length prefix code uses shorter labels in smaller groups, so its mean can still rise after the width settles.</p>
+<p>The calculation starts with every 18-bit seed. At each step, the set of reachable states is contained in the previous set. When two successive sets match, the rule maps that finite set onto itself and must permute it. This proves that no later merge is possible.</p>
+<p><b>3,932,160 late recovery cases passed.</b> Every seed was recovered for all five rules at generations 1,024, 4,096 and 1,000,000. The graph calculation and direct propagation agreed on all five stopping times.</p>
+<p>Costs count supplementary labels for equally likely seeds given the endpoint, generation and rule. They exclude lookup storage and computation. Variation always toggles bit zero under the original tie rule.</p>
+</section>
+<footer><a href="./evidence/candidates/2026-12-26-aether-ca-027.json">Census data ↗</a><a href="https://github.com/DavidWise01/convergence/blob/main/aether_ca027.py">Python source ↗</a><a href="./">Convergence ↗</a></footer>
+</main>
+<script>
+const el=id=>document.getElementById(id),fmt=x=>x.toLocaleString('en-US'),N=262144;
+let rows;
+const selected=()=>rows[+el('mode').value],point=(r,t)=>r.trace[Math.min(t,r.last_merge)];
+function draw(r,t){
+ const svg=el('chart'),w=svg.clientWidth,h=svg.clientHeight;
+ const X=i=>30+(w-46)*i/640,Y=b=>h-25-(h-40)*b/16;
+ let plot='';
+ for(let v=0;v<=16;v+=4)plot+='<path stroke="#344550" d="M30 '+Y(v)+'H'+(w-16)+'"/><text x="20" y="'+(Y(v)+4)+'" text-anchor="end">'+v+'</text>';
+ for(let i=0;i<=640;i+=160)plot+='<text x="'+X(i)+'" y="'+(h-5)+'" text-anchor="middle">'+i+'</text>';
+ let fixed='M30 '+Y(0),prefix=fixed;
+ for(let i=1;i<=640;i++){
+   const data=point(r,i);
+   fixed+='H'+X(i).toFixed(2)+'V'+Y(data[2]).toFixed(2);
+   prefix+='L'+X(i).toFixed(2)+' '+Y(data[3]/N).toFixed(2);
+ }
+ const mark=X(t),cur=point(r,t);
+ plot+='<g fill="none" stroke-width="2.5"><path stroke="#79edd0" d="'+fixed+'"/><path stroke="#ffc286" d="'+prefix+'"/></g>';
+ plot+='<path stroke="#f6f2e7" stroke-dasharray="4 4" d="M'+mark+' 10V'+Y(0)+'"/>';
+ for(const [v,c] of [[cur[2],'#79edd0'],[cur[3]/N,'#ffc286']])plot+='<circle cx="'+mark+'" cy="'+Y(v)+'" r="4" fill="'+c+'"/>';
+ svg.innerHTML=plot;
+}
+function render(){
+ const t=+el('slider').value,r=selected(),v=point(r,t);
+ el('time').textContent=t;
+ el('metrics').innerHTML=[['Fixed bits',v[2]],['Prefix mean',(v[3]/N).toFixed(3)],['Largest group',fmt(v[1])],['Endpoints',fmt(v[0])]].map(([k,n])=>'<div><small>'+k+'</small><strong>'+n+'</strong></div>').join('');
+ el('explain').textContent=(v[4]?fmt(v[4])+' seeds exceed a 13-bit budget. ':'All seeds fit within 13 bits. ')+(r.last_merge===0?'This rule is reversible from the start.':t>=r.last_merge?'Merging has ended. The groups now travel around cycles.':t>=r.fixed_at?'The fixed width has settled. Groups continue to merge.':'The fixed width will rise again.');
+ el('summary').innerHTML=rows.map(x=>'<tr class="'+(x===r?'active':'')+'"><td>'+x.family+'</td><td>'+point(x,640)[2]+'</td><td>'+x.fixed_at+'</td><td>'+(x.last_merge||'None')+'</td><td>'+fmt(point(x,640)[0])+'</td></tr>').join('');
+ el('cycles').textContent=r.family+' has '+fmt(r.cycle_count)+' cycles. The longest takes '+Math.max(...Object.keys(r.cycles_by_length))+' steps. After merging ends, the complete assignment of seeds to endpoints repeats every '+fmt(r.trajectory_period)+' steps.';
+ for(const id of ['before','end'])el(id).disabled=r.last_merge===0;
+ draw(r,t);
+}
+async function start(){
+ const response=await fetch('./evidence/candidates/2026-12-26-aether-ca-027.json');
+ if(!response.ok)throw Error('Census unavailable');
+ const data=await response.json();
+ if(data.id!=='AETHER-CA-027'||data.states!==N||data.observed_content.results.length!==5)throw Error('Unexpected archive');
+ rows=data.observed_content.results;
+ el('mode').oninput=el('slider').oninput=render;
+ for(const id of ['prior','before','fixed','end'])el(id).onclick=()=>{
+  const r=selected();el('slider').value=({prior:256,before:Math.max(0,r.fixed_at-1),fixed:r.fixed_at,end:r.last_merge})[id];render()
+ };
+ window.addEventListener('resize',render);
+ render();
+}
+start().catch(()=>{el('explain').textContent='Census unavailable. Reload the page or open the census data below.'});
+</script>
+</html>
