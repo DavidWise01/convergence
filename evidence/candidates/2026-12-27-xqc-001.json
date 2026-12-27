@@ -1,0 +1,128 @@
+{
+  "id": "XQC-001",
+  "recorded_at": "2026-12-27",
+  "submitted_source": "Public investigation of design references in xQc’s game prototypes. No URL supplied.",
+  "source_identifiers": {
+    "steam_app": 4258880,
+    "twitch_vod": "2965387318",
+    "youtube": [
+      "xiWN82A2LaU",
+      "8JgklFfu6uU",
+      "9Ua34HrWjXc"
+    ],
+    "github_heads": {
+      "malonehedges/XQC-SWARM": "f6c75b2d3fb52f5a8405f6e9c275fc6a5916510d",
+      "lucifertrj/xqcstack": "a1f7f03bb42a1e83f196905018f3c8febba28ef8",
+      "wxshen-dev/xqc-skills": "0f42c21bbceea093a48e514ebbe1ef9e6c5dc5d1"
+    }
+  },
+  "observation_status": "PARTIAL",
+  "observed_content": [
+    {
+      "sources": [
+        "steam",
+        "demo"
+      ],
+      "detail": "Orange3000K’s Basement To The Sky involves building and launching rockets, earning money through jobs and buying upgrades. xQc published his playthrough on May 20, 2026."
+    },
+    {
+      "sources": [
+        "vod",
+        "discussion",
+        "prompt",
+        "kotaku",
+        "pcgamer",
+        "streamcentric"
+      ],
+      "detail": "Reports on the Dec 21–22 broadcast place the Steam revisit at 03:16:50, discussion of copying at 03:21:20 and a visible prompt at 03:47:38. Stream Centric reports a request for a homemade Kerbal Space Program with interchangeable bottle-rocket fins at a workbench. It says the visible prompt omitted the earlier title."
+    },
+    {
+      "sources": [
+        "edit",
+        "test"
+      ],
+      "detail": "xQc Gaming’s Dec 22 upload marks a new rocket game at 01:53:16 and returns to it at 02:11:26. These are edited video times."
+    },
+    {
+      "sources": [
+        "room",
+        "ridge",
+        "physics",
+        "transcript"
+      ],
+      "detail": "The Dec 14 upload transcript describes a screenshot-based room exercise at 02:39:50. Separately, the group discusses a 3D Hill Climb adaptation around 02:52 and specific vehicle behavior in Ridge Rush at 03:09:21."
+    },
+    {
+      "sources": [
+        "rootfall"
+      ],
+      "detail": "Stream Centric describes Risk of Rain 2 as the model for Rootfall and the addition of persistent loot."
+    }
+  ],
+  "retrieval_log": [
+    "Read the store listing, public developer post, video listings and chapter markers, third-party transcript and press accounts on 2026-12-27. Twitch returned player pages without a readable transcript. Times for the broadcast come from reporting. The edited upload uses a separate clock.",
+    "Searched the Dec 14 transcript and indexed default branches of the three listed GitHub projects for DavidWise01, 0root.ai and jane-emu. No matches returned. A search for swarm returned code results. Reviewed the three README files."
+  ],
+  "claims": [
+    {
+      "by": "Developer",
+      "sources": [
+        "developer",
+        "streamcentric"
+      ],
+      "detail": "The developer expressed concern that public imitation could lead to competing releases before launch."
+    },
+    {
+      "by": "xQc",
+      "sources": [
+        "response",
+        "streamcentric"
+      ],
+      "detail": "He described model testing, said assets were created from scratch and said he had no plans to release Bottleworks."
+    }
+  ],
+  "interpretations": [
+    "Prior exposure and the sequence of reported remarks and instructions support deliberate borrowing of the workbench concept. The visible prompt alone would miss this context."
+  ],
+  "hypotheses": [
+    {
+      "question": "Was original source code or asset data transferred?",
+      "state": "UNKNOWN"
+    },
+    {
+      "question": "Was any Convergence project accessed?",
+      "state": "UNKNOWN"
+    }
+  ],
+  "ancestry_status": "UNKNOWN",
+  "related_records": [],
+  "limitations": [
+    "Several articles describe the same broadcast. Their accounts do not represent independent incidents.",
+    "No direct video playback or private project inspection. No comparison of source code or asset files. Reports differ on the coding tool and calendar date.",
+    "The three community repositories are not established as the streamer’s own workspace. Search coverage is limited by indexing and transcription.",
+    "This record makes no legal finding."
+  ],
+  "media_archived": false,
+  "source_links": {
+    "steam": "https://store.steampowered.com/app/4258880/",
+    "demo": "https://www.youtube.com/watch?v=xiWN82A2LaU",
+    "vod": "https://www.twitch.tv/videos/2965387318?t=03h16m50s",
+    "discussion": "https://www.twitch.tv/videos/2965387318?t=03h21m20s",
+    "prompt": "https://www.twitch.tv/videos/2965387318?t=03h47m38s",
+    "edit": "https://www.youtube.com/watch?v=8JgklFfu6uU&t=6796s",
+    "test": "https://www.youtube.com/watch?v=8JgklFfu6uU&t=7886s",
+    "developer": "https://www.reddit.com/r/IndieGaming/comments/1yqwd5q/this_is_the_reality_for_solo_indie_devs_right_now/",
+    "room": "https://www.youtube.com/watch?v=9Ua34HrWjXc&t=9590s",
+    "ridge": "https://www.youtube.com/watch?v=9Ua34HrWjXc&t=10318s",
+    "physics": "https://www.youtube.com/watch?v=9Ua34HrWjXc&t=11361s",
+    "transcript": "https://aivideotranscript.com/video/xqc-vibe-coded-9-games-in-unreal-engine-5-ft-lauren-tan-9Ua34HrWjXc",
+    "kotaku": "https://kotaku.com/twitch-streamer-xqc-accused-of-vibe-coding-rip-off-indie-game-steam-demo-2001012132",
+    "streamcentric": "https://streamcentric.co/news/why-is-this-guy-mad-xqc-responds-after-indie-developer-accuses-him-of-copying-an-unreleased-game-with-ai",
+    "pcgamer": "https://www.pcgamer.com/software/ai/xqc-streams-himself-cloning-someone-elses-game-with-ai-demonstrating-why-some-indies-no-longer-release-demos/",
+    "response": "https://www.gamesradar.com/games/after-cloning-a-game-live-on-stream-xqc-tells-the-indie-dev-he-plagiarized-that-his-ai-generated-version-is-better-so-you-have-to-lock-in/",
+    "rootfall": "https://streamcentric.co/features/xqc-wanted-to-keep-his-loot-after-a-risk-of-rain-2-run-so-he-built-his-own-game-using-ai",
+    "malonehedges/XQC-SWARM": "https://github.com/malonehedges/XQC-SWARM/tree/f6c75b2d3fb52f5a8405f6e9c275fc6a5916510d",
+    "lucifertrj/xqcstack": "https://github.com/lucifertrj/xqcstack/tree/a1f7f03bb42a1e83f196905018f3c8febba28ef8",
+    "wxshen-dev/xqc-skills": "https://github.com/wxshen-dev/xqc-skills/tree/0f42c21bbceea093a48e514ebbe1ef9e6c5dc5d1"
+  }
+}
