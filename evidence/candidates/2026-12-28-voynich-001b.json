@@ -1,0 +1,207 @@
+{
+  "id": "VOYNICH-001B",
+  "recorded_at": "2026-12-28",
+  "submitted_source": "https://www.reddit.com/r/TheVoynichDecode/comments/1yufqo6/the_voynich_manuscript_decoded_planetary_pathway/",
+  "source_identifiers": {
+    "platform": "Reddit",
+    "subreddit": "TheVoynichDecode",
+    "post_id": "1yufqo6",
+    "author": "u/Original-Pipe-840",
+    "title": "The Voynich Manuscript Decoded - Planetary Pathway Update",
+    "post_date_as_displayed": "2026-12-27",
+    "earlier_posts": [
+      "1yj9egl",
+      "1yk1oh1"
+    ],
+    "comparison": "Maya Dresden Codex, Venus Table, traditional pages 24 and 46–50"
+  },
+  "observation_status": "OBSERVED",
+  "related_records": [
+    "VOYNICH-001",
+    "VOYNICH-001A"
+  ],
+  "ancestry_status": "UNKNOWN",
+  "media_archived": false,
+  "source_links": {
+    "reddit": "https://www.reddit.com/r/TheVoynichDecode/comments/1yufqo6/the_voynich_manuscript_decoded_planetary_pathway/",
+    "earlier_14": "https://www.reddit.com/r/TheVoynichDecode/comments/1yj9egl/voynich_decode_update_the_pattern_continues_with/",
+    "earlier_15": "https://www.reddit.com/r/TheVoynichDecode/comments/1yk1oh1/voynich_decode_update_f8r_ivy_the_planetary/",
+    "project_updates": "https://voynichmanuscriptdecoded.com/updates/index.html",
+    "project_f9v": "https://voynichmanuscriptdecoded.com/folios/section1/9v/",
+    "yale": "https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript",
+    "dresden": "https://www.slub-dresden.de/en/explore/manuscripts/the-dresden-maya-codex/content",
+    "phases": "https://www.scielo.org.mx/j/ecm/a/dkK4Nqbb8swmrRrPFwGZkvJ/?ilang=pt_BR&lang=en",
+    "table": "https://doi.org/10.19130/iifl.ecm.2020.56.2.0004",
+    "corrections": "https://escholarship.org/uc/item/6cr1s6jd",
+    "prior_audit": "https://davidwise01.github.io/convergence/voynich-001a.html"
+  },
+  "observed_content": [
+    "Dresden's four intervals represent successive periods of visibility and invisibility of Venus. The Voynich project's four gates denote times of day. The project divides one year into eight seasons. The Dresden count spans eight 365-day years in five Venus rounds.",
+    "Venus appears elsewhere in the project log. None of the 17 openings in the December 27 table names Venus."
+  ],
+  "retrieval_log": [
+    "Read the indexed December 27 Reddit table and project updates, the SLUB guide, scholarly descriptions of the Venus Table, Aldana on page 24 and the Yale catalogue. Compared folio labels and all 17 solar endpoint pairs against VOYNICH-001A. Counted only the opening column."
+  ],
+  "claims": [
+    "The project reports qualifying dates in 19 selected years per folio. It describes multiple eligible seasons on both sides of folio 7.",
+    "Scholars interpret intervals on page 24 as corrections for accumulated differences between the calendar and Venus observations. The precise historical correction procedure is debated."
+  ],
+  "comparison": {
+    "dresden": {
+      "phase_days": [
+        236,
+        90,
+        250,
+        8
+      ],
+      "round_days": 584,
+      "five_round_days": 2920,
+      "calendar_years": 8,
+      "table_days": 37960,
+      "table_years": 104,
+      "illustrative_drift_days_65_rounds": 5.109
+    },
+    "voynich_report": {
+      "openings": [
+        {
+          "folio": "f1r",
+          "planet": "Mercury",
+          "gate": "Midnight"
+        },
+        {
+          "folio": "f1v",
+          "planet": "Mars",
+          "gate": "Midnight"
+        },
+        {
+          "folio": "f2r",
+          "planet": "Mars",
+          "gate": "Midnight"
+        },
+        {
+          "folio": "f2v",
+          "planet": "Mars",
+          "gate": "Sunrise"
+        },
+        {
+          "folio": "f3r",
+          "planet": "Saturn",
+          "gate": "Sunrise"
+        },
+        {
+          "folio": "f3v",
+          "planet": "Mars",
+          "gate": "Sunrise"
+        },
+        {
+          "folio": "f4r",
+          "planet": "Mars",
+          "gate": "Sunrise"
+        },
+        {
+          "folio": "f4v",
+          "planet": "Jupiter",
+          "gate": "Sunrise"
+        },
+        {
+          "folio": "f5r",
+          "planet": "Mars",
+          "gate": "Sunrise"
+        },
+        {
+          "folio": "f5v",
+          "planet": "Mars",
+          "gate": "Sunrise"
+        },
+        {
+          "folio": "f6r",
+          "planet": "Mercury",
+          "gate": "Sunrise"
+        },
+        {
+          "folio": "f6v",
+          "planet": "Mars",
+          "gate": "Sunrise"
+        },
+        {
+          "folio": "f7r",
+          "planet": "Mercury",
+          "gate": "Sunrise"
+        },
+        {
+          "folio": "f7v",
+          "planet": "Jupiter",
+          "gate": "Sunrise"
+        },
+        {
+          "folio": "f8r",
+          "planet": "Jupiter",
+          "gate": "Sunrise"
+        },
+        {
+          "folio": "f8v",
+          "planet": "Saturn",
+          "gate": "Sunrise"
+        },
+        {
+          "folio": "f9r",
+          "planet": "Saturn",
+          "gate": "Midnight"
+        }
+      ],
+      "totals": [
+        {
+          "planet": "Mars",
+          "sunrise": 6,
+          "midnight": 2,
+          "total": 8
+        },
+        {
+          "planet": "Mercury",
+          "sunrise": 2,
+          "midnight": 1,
+          "total": 3
+        },
+        {
+          "planet": "Jupiter",
+          "sunrise": 3,
+          "midnight": 0,
+          "total": 3
+        },
+        {
+          "planet": "Saturn",
+          "sunrise": 2,
+          "midnight": 1,
+          "total": 3
+        },
+        {
+          "planet": "Venus",
+          "sunrise": 0,
+          "midnight": 0,
+          "total": 0
+        }
+      ],
+      "solar_ranges_from_prior_audit": {
+        "paired": 15,
+        "narrower": 3,
+        "wider": 2,
+        "unchanged": 10,
+        "unpaired": 2,
+        "disjoint": 4
+      }
+    }
+  },
+  "interpretations": [
+    "Both accounts connect visible sky events to a schedule. The numbers four and eight refer to different quantities. The 13 sunrise openings count rows, while 13 five-round blocks span the Dresden table.",
+    "The observed changes to published solar ranges are changes of selected seasons. The public reports do not establish a Venus drift correction or a common calendar."
+  ],
+  "hypotheses": [
+    {
+      "question": "Is there a historical relationship between the two sources?",
+      "state": "UNKNOWN"
+    }
+  ],
+  "limitations": [
+    "Public-source comparison only. The opening column omits later events. No independent ephemeris run or manuscript reading. The idealized 365-day count differs from elapsed tropical years. The drift illustration uses a mean, not observed error."
+  ]
+}
