@@ -1,0 +1,89 @@
+{
+  "id": "VOYNICH-001",
+  "recorded_at": "2026-12-28",
+  "submitted_source": "https://www.reddit.com/r/TheVoynichDecode/comments/1yufqo6/the_voynich_manuscript_decoded_planetary_pathway/",
+  "source_identifiers": {
+    "platform": "Reddit",
+    "subreddit": "TheVoynichDecode",
+    "post_id": "1yufqo6",
+    "author": "u/Original-Pipe-840",
+    "title": "The Voynich Manuscript Decoded - Planetary Pathway Update"
+  },
+  "observation_status": "OBSERVED",
+  "observed_content": [
+    "The post describes revising the timing rules in a window app. Sunrise and sunset now have an hour on either side. The author uses date-specific solar noon and midnight in place of fixed clock times and says the planet buffers stayed the same.",
+    "The public table lists 17 folios from f1r through f9r. Four rows give earlier and revised Sun range widths. The author also lists three timing notes.",
+    "In the discussion, a reader asks how a mismatch is classified and suggests testing f9v onward with unchanged rules. The author says the rules are fixed and identifies f9v as next."
+  ],
+  "reported_sun_range_widths_degrees": [
+    {
+      "folio": "f6r",
+      "previous": 48,
+      "revised": 6.5
+    },
+    {
+      "folio": "f7r",
+      "previous": 45,
+      "revised": 19
+    },
+    {
+      "folio": "f7v",
+      "previous": 45,
+      "revised": 24
+    },
+    {
+      "folio": "f9r",
+      "previous": 101,
+      "revised": 29
+    }
+  ],
+  "reported_timing_notes": [
+    {
+      "folio": "f1r",
+      "year": 1418,
+      "day": 159,
+      "minutes": 11,
+      "label": "Mars"
+    },
+    {
+      "folio": "f3r",
+      "year": 1405,
+      "day": 12,
+      "minutes": 5,
+      "label": "Saturn Horizon"
+    },
+    {
+      "folio": "f8r",
+      "year": 1405,
+      "day": 101,
+      "minutes": 5,
+      "label": "Saturn Horizon"
+    }
+  ],
+  "retrieval_log": [
+    "2026-12-28 · Read the public Reddit post, folio table, notes and visible replies at the submitted permalink. Reddit displayed a relative age. The record date is the observation date."
+  ],
+  "claims": [
+    "The author reports that all 17 folios met the revised criteria in each of the same 19 test years and that the wider windows allowed more viable start dates.",
+    "The author reports narrower Sun ranges on f6r, f7r, f7v and f9r."
+  ],
+  "interpretations": [
+    "The post documents a change in method and the author's reported outcomes. It supplies earlier widths for only four rows, so the direction of change for the other 13 cannot be determined from this table."
+  ],
+  "hypotheses": [
+    {
+      "question": "Does independent evidence corroborate the author's interpretation of the manuscript?",
+      "state": "UNKNOWN"
+    }
+  ],
+  "ancestry_status": "UNKNOWN",
+  "related_records": [],
+  "limitations": [
+    "The post and the author's replies share a source. No independent replication, app inspection or archived master reports are included.",
+    "This entry establishes neither a decipherment nor a link to the Convergence corpus."
+  ],
+  "media_archived": false,
+  "source_links": {
+    "reddit": "https://www.reddit.com/r/TheVoynichDecode/comments/1yufqo6/the_voynich_manuscript_decoded_planetary_pathway/"
+  }
+}
