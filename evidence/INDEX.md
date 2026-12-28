@@ -4,6 +4,7 @@ Canonical intake and retrieval rules: [INTAKE.md](./INTAKE.md).
 
 | Evidence | Observation | Status | Canonical record |
 | --- | --- | --- | --- |
+| VOYNICH-001A · 2026-12-28 | [Same score, different seasons](https://davidwise01.github.io/convergence/voynich-001a.html) | **OBSERVED** · 4 of 15 comparable Sun ranges moved without overlap | [Record](./candidates/2026-12-28-voynich-001a.json) · [Source](https://www.reddit.com/r/TheVoynichDecode/comments/1yufqo6/the_voynich_manuscript_decoded_planetary_pathway/) |
 | VOYNICH-001 · 2026-12-28 | [Voynich manuscript · Planetary Pathway Update](https://davidwise01.github.io/convergence/voynich-001.html) | **OBSERVED** · author-reported results for 17 folios across 19 years | [Record](./candidates/2026-12-28-voynich-001.json) · [Source](https://www.reddit.com/r/TheVoynichDecode/comments/1yufqo6/the_voynich_manuscript_decoded_planetary_pathway/) |
 | XQC-001A · 2026-12-27 | [Two workbenches](https://davidwise01.github.io/convergence/xqc-001.html) | **OBSERVED** · two published stills | [Record](./candidates/2026-12-27-xqc-001a.json) · [Source](https://outsidergaming.com/xqc-basement-to-the-sky/) |
 | XQC-001 · 2026-12-27 | [Design references in xQc’s prototypes](https://davidwise01.github.io/convergence/xqc-001.html) | **PARTIAL** · public stream chronology | [Record](./candidates/2026-12-27-xqc-001.json) · [Rocket chapter](https://www.youtube.com/watch?v=8JgklFfu6uU&t=6796s) |

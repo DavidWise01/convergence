@@ -1,0 +1,321 @@
+{
+  "id": "VOYNICH-001A",
+  "recorded_at": "2026-12-28",
+  "submitted_source": "https://www.reddit.com/r/TheVoynichDecode/comments/1yufqo6/the_voynich_manuscript_decoded_planetary_pathway/",
+  "source_identifiers": {
+    "platform": "Reddit",
+    "subreddit": "TheVoynichDecode",
+    "post_id": "1yufqo6",
+    "author": "u/Original-Pipe-840",
+    "title": "The Voynich Manuscript Decoded - Planetary Pathway Update",
+    "post_date_as_displayed": "2026-12-27",
+    "earlier_posts": [
+      "1yj9egl",
+      "1yk1oh1"
+    ]
+  },
+  "observation_status": "OBSERVED",
+  "related_records": [
+    "VOYNICH-001"
+  ],
+  "ancestry_status": "UNKNOWN",
+  "media_archived": false,
+  "source_links": {
+    "reddit": "https://www.reddit.com/r/TheVoynichDecode/comments/1yufqo6/the_voynich_manuscript_decoded_planetary_pathway/",
+    "earlier_14": "https://www.reddit.com/r/TheVoynichDecode/comments/1yj9egl/voynich_decode_update_the_pattern_continues_with/",
+    "earlier_15": "https://www.reddit.com/r/TheVoynichDecode/comments/1yk1oh1/voynich_decode_update_f8r_ivy_the_planetary/",
+    "project_updates": "https://voynichmanuscriptdecoded.com/updates/index.html",
+    "project_f9v": "https://voynichmanuscriptdecoded.com/folios/section1/9v/",
+    "yale": "https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript"
+  },
+  "observed_content": [
+    "The project log for December 11 and 12 identifies f7r and f7v as advance predictions. Both initially shared the same range across the spring equinox. The log also says other seasons qualified in all 19 years for each folio.",
+    "The December 27 update widens the sunrise and sunset tolerances and uses solar noon and midnight. Its three timing notes remain part of the reported 19-year result.",
+    "In replies a reader asks about failure criteria and proposes testing f9v next. The author mentions an approximate one-hour limit with exceptions and names f9v as next."
+  ],
+  "retrieval_log": [
+    "2026-12-28 · Compared the Reddit post and replies previously observed and retrieved again via indexed Reddit text. A direct reopen failed. Used the earlier Reddit table through f7v and the subsequent f8r row, cross-checked against project updates dated December 11–13. Consulted the project's f9v page and Yale Library's description of MS 408."
+  ],
+  "claims": [
+    "The author reports a fit on 17 folios across the same 19 selected years between 1402 and 1487. The author describes four ranges as narrower, including f9r, whose former width is reported as 101°.",
+    "The author describes a schedule for treatments and preparations linked to planetary and solar timing. Yale continues to describe the script as unidentified and the text as undeciphered."
+  ],
+  "comparison": {
+    "unit": "degrees of solar longitude",
+    "method": "Compare published endpoint pairs. Width follows increasing longitude modulo 360. Split wrapping intervals at 0 for the overlap test. Compare endpoints as printed, without rounding widths to whole degrees. Previous values through f7v come from earlier_14. The f8r value comes from earlier_15. Null indicates no earlier endpoint pair in these sources.",
+    "rows": [
+      {
+        "folio": "f1r",
+        "previous": [
+          354,
+          40
+        ],
+        "revised": [
+          354,
+          40
+        ],
+        "previous_width": 46,
+        "revised_width": 46,
+        "change": "unchanged",
+        "overlap": true
+      },
+      {
+        "folio": "f1v",
+        "previous": [
+          315,
+          330
+        ],
+        "revised": [
+          300,
+          330
+        ],
+        "previous_width": 15,
+        "revised_width": 30,
+        "change": "wider",
+        "overlap": true
+      },
+      {
+        "folio": "f2r",
+        "previous": [
+          12,
+          55
+        ],
+        "revised": [
+          12,
+          55
+        ],
+        "previous_width": 43,
+        "revised_width": 43,
+        "change": "unchanged",
+        "overlap": true
+      },
+      {
+        "folio": "f2v",
+        "previous": [
+          94,
+          103
+        ],
+        "revised": [
+          94,
+          103
+        ],
+        "previous_width": 9,
+        "revised_width": 9,
+        "change": "unchanged",
+        "overlap": true
+      },
+      {
+        "folio": "f3r",
+        "previous": [
+          1,
+          39
+        ],
+        "revised": [
+          1,
+          39
+        ],
+        "previous_width": 38,
+        "revised_width": 38,
+        "change": "unchanged",
+        "overlap": true
+      },
+      {
+        "folio": "f3v",
+        "previous": [
+          288,
+          317
+        ],
+        "revised": [
+          288,
+          317
+        ],
+        "previous_width": 29,
+        "revised_width": 29,
+        "change": "unchanged",
+        "overlap": true
+      },
+      {
+        "folio": "f4r",
+        "previous": [
+          48,
+          70
+        ],
+        "revised": [
+          48,
+          70
+        ],
+        "previous_width": 22,
+        "revised_width": 22,
+        "change": "unchanged",
+        "overlap": true
+      },
+      {
+        "folio": "f4v",
+        "previous": [
+          40,
+          55
+        ],
+        "revised": [
+          245.2,
+          273.3
+        ],
+        "previous_width": 15,
+        "revised_width": 28.1,
+        "change": "wider",
+        "overlap": false
+      },
+      {
+        "folio": "f5r",
+        "previous": [
+          30,
+          60
+        ],
+        "revised": [
+          30,
+          60
+        ],
+        "previous_width": 30,
+        "revised_width": 30,
+        "change": "unchanged",
+        "overlap": true
+      },
+      {
+        "folio": "f5v",
+        "previous": [
+          0,
+          30
+        ],
+        "revised": [
+          0,
+          30
+        ],
+        "previous_width": 30,
+        "revised_width": 30,
+        "change": "unchanged",
+        "overlap": true
+      },
+      {
+        "folio": "f6r",
+        "previous": [
+          330,
+          18
+        ],
+        "revised": [
+          61.1,
+          67.6
+        ],
+        "previous_width": 48,
+        "revised_width": 6.5,
+        "change": "narrower",
+        "overlap": false
+      },
+      {
+        "folio": "f6v",
+        "previous": [
+          26.8,
+          68.6
+        ],
+        "revised": [
+          26.8,
+          68.6
+        ],
+        "previous_width": 41.8,
+        "revised_width": 41.8,
+        "change": "unchanged",
+        "overlap": true
+      },
+      {
+        "folio": "f7r",
+        "previous": [
+          330,
+          15
+        ],
+        "revised": [
+          67.2,
+          86.1
+        ],
+        "previous_width": 45,
+        "revised_width": 18.9,
+        "change": "narrower",
+        "overlap": false
+      },
+      {
+        "folio": "f7v",
+        "previous": [
+          330,
+          15
+        ],
+        "revised": [
+          258.6,
+          282.4
+        ],
+        "previous_width": 45,
+        "revised_width": 23.8,
+        "change": "narrower",
+        "overlap": false
+      },
+      {
+        "folio": "f8r",
+        "previous": [
+          288,
+          310
+        ],
+        "revised": [
+          288,
+          310
+        ],
+        "previous_width": 22,
+        "revised_width": 22,
+        "change": "unchanged",
+        "overlap": true
+      },
+      {
+        "folio": "f8v",
+        "previous": null,
+        "revised": [
+          19,
+          38.3
+        ],
+        "previous_width": null,
+        "revised_width": 19.3,
+        "change": "unpaired",
+        "overlap": null
+      },
+      {
+        "folio": "f9r",
+        "previous": null,
+        "revised": [
+          32.2,
+          61
+        ],
+        "previous_width": null,
+        "revised_width": 28.8,
+        "change": "unpaired",
+        "overlap": null
+      }
+    ],
+    "totals": {
+      "paired": 15,
+      "narrower": 3,
+      "wider": 2,
+      "unchanged": 10,
+      "unpaired": 2,
+      "disjoint": 4
+    }
+  },
+  "interpretations": [
+    "The three comparable narrower intervals lie wholly outside their earlier ranges. The fourth disjoint interval, f4v, widened. The reported success across years can persist while the selected season changes.",
+    "The revised table does not repeat either earlier prediction for folio 7. It does not show whether the old dates still qualify. The distinction matters because the project reports multiple qualifying seasons."
+  ],
+  "hypotheses": [
+    {
+      "question": "Do the previously highlighted seasons remain viable under the revised settings?",
+      "state": "UNKNOWN"
+    }
+  ],
+  "limitations": [
+    "This compares public reports only. No app rerun, manuscript interpretation, independent replication or test of the 323 individual folio-year combinations was performed.",
+    "The sources consulted do not give earlier endpoint pairs for f8v or f9r. The f9v page exists, but I could not verify a new 19-year result under the revised rules there.",
+    "The project site and its Reddit posts document the same work. The dates of advance predictions were not independently authenticated."
+  ]
+}
