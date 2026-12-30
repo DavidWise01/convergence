@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>13 pairs and a zero · ROOT0 × BitNet · BITNET-001</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0d1119;color:#f6f1e6;font:17px/1.55 system-ui,sans-serif}main{max-width:920px;margin:auto;padding:36px 5% 70px}a{color:#85e8ce;text-underline-offset:4px}nav,small,dt,footer{font:13px/1.7 ui-monospace,monospace;color:#bdc9d8}nav{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}h1,h2{letter-spacing:-.04em;line-height:1.1}h1{font-size:clamp(39px,7vw,74px);margin:.55em 0 .28em}h2{font-size:29px;margin:1.5em 0 .6em}strong,b{color:#9cf2d2}header p{font-size:20px;max-width:700px}article{background:#161f2f;border:1px solid #39475e;border-radius:16px;padding:clamp(14px,3.5vw,29px);margin:28px 0}article h2{margin:0 0 .5em}button{background:#233249;color:#faf9ef;border:1px solid #506078;border-radius:6px;padding:10px 15px;font:inherit;cursor:pointer}button:hover,button:focus-visible{outline:2px solid white}#pick{display:grid;grid-template-columns:repeat(9,1fr);gap:4px;margin:14px 0}#pick button{font:600 clamp(12px,2vw,16px) monospace;padding:12px 0;color:#94f0d0}#pick button.neg{color:#d6b6ff}#pick button[aria-pressed=true]{background:#f7d18f;color:#101622;border-color:#f7d18f}.controls{display:flex;gap:8px;flex-wrap:wrap}.controls button{font-size:14px}dl{display:grid;grid-template-columns:1fr 1fr;gap:15px}dd{overflow-wrap:anywhere;margin:0;font:600 clamp(13px,3.5vw,22px)/1.6 monospace}dt{font-size:12px}table{border-collapse:collapse;width:100%;font-size:16px}th,td{text-align:left;padding:12px 6px;border-bottom:1px solid #384356}th{color:#bfcce0}code{color:#ffd58c}footer{margin-top:38px;border-top:1px solid #384356;padding-top:18px}footer a{display:inline-block;margin-right:14px}#explain{min-height:3em} @media(max-width:500px){main{padding:22px 4%}table{font-size:14px}td,th{padding:9px 3px}dl{gap:12px 6px}body{font-size:16px}}
+</style><main>
+<nav><a href="https://github.com/DavidWise01/convergence/blob/main/evidence/INDEX.md">CONVERGENCE / EVIDENCE</a><span>BITNET-001 · 29 DEC 2026</span></nav>
+<header><h1>13 pairs and a zero</h1><p>ROOT0 and Microsoft’s BitNet TL2 give all 27 signed triples the same numeric address. What each system does with that address is where the comparison gets interesting.</p></header>
+<article><h2>Pick a signed address</h2>
+<small>Each button represents one ordered triple. Flip the signs to find its partner.</small>
+<div id="pick"></div><div class="controls"><button id="flip">Flip signs</button><button id="zero">All zero</button><button id="example">Test the product rule</button></div>
+<div aria-live="polite"><dl><div><dt>ROOT0 · left, center, right</dt><dd id="trits"></dd></div><div><dt>Odometer · digits +1</dt><dd id="tick"></dd></div><div><dt>Signed address</dt><dd id="addr"></dd></div><div><dt>TL2 · sign / index bits</dt><dd id="bits"></dd></div></dl>
+<p id="explain"></p><small>Using the triple as weights with example inputs (2, 5, 7)</small><div id="sum"></div><br><small>Using the triple as lattice inputs after balanced reduction</small><div id="rules"></div></div>
+</article>
+<h2>How the addresses line up</h2>
+<p>The <a href="https://github.com/DavidWise01/the-balanced-trit/blob/fdebdf26369f8f710e1af901e2237e1061f68a70/index.html#L11-L12">balanced decoder</a> reads its lowest digit first. In display order the value is <code>9L + 3C + R</code>. Microsoft’s <a href="https://github.com/microsoft/BitNet/blob/0b341e582afbf9e1011f24744b554c96a3477eb5/utils/convert-hf-to-gguf-bitnet.py#L553-L600">three-weight packer</a> computes that same number, saves its sign, and uses its magnitude as a lookup index. Opposite triples share an index. Only zero is its own opposite.</p>
+<p>The <a href="https://github.com/DavidWise01/ternary-odometer/blob/6a8e080c2c4d164c71388981038ac32a523312e1/index.html#L134-L135">odometer</a> counts with 0, 1 and 2. Adding one to each signed digit adds 9 + 3 + 1 to the address. So tick 13 is the all-zero signed triple. This explains exactly where 13 comes from.</p>
+<p>TL2 uses one sign bit and four index bits per three-weight group. The diagram shows the logical fields. In storage the packer separates the signs and combines two four-bit indices per byte. The “1.58” in BitNet b1.58 refers to log₂(3) ≈ 1.585 bits per ternary choice. This TL2 group takes 5/3 ≈ 1.67 bits per weight before other overhead.</p>
+<h2>Which rules can a weighted sum reproduce?</h2>
+<p>Now use the triple as the <em>input</em>. I tried all 27 fixed ternary weight vectors against all 27 neighborhoods in the <a href="https://github.com/DavidWise01/ternary-lattice/blob/887a06833711bac83ec2ef54dc08d4ff30f6e115/index.html#L104-L109">ROOT0 lattice</a>. After each dot product I applied the lattice’s balanced modulo-3 reduction, which maps 2 to −1 and −2 to +1. This extra step belongs to the comparison.</p>
+<table><thead><tr><th>Rule</th><th>Before reduction</th><th>Best weights</th><th>Matches</th></tr></thead><tbody>
+<tr><td>ADD</td><td>L + C + R</td><td>(1, 1, 1)</td><td><strong>27/27</strong></td></tr>
+<tr><td>LR</td><td>L + R</td><td>(1, 0, 1)</td><td><strong>27/27</strong></td></tr>
+<tr><td>NL</td><td>L × R + C</td><td>(0, 1, 0)¹</td><td>15/27</td></tr></tbody></table>
+<small>¹ Five weight vectors tied for the best nonlinear score.</small>
+<p><b>Why the product matters</b> · For (+1, 0, +1) and (−1, 0, −1), both outer digits change sign together. Their product stays +1. Any single unbiased weighted sum flips sign, and balanced reduction preserves that reversal. One fixed sum cannot give +1 for both. A network with additional operations is outside this test.</p>
+<h2>What zero means</h2>
+<p>In the <a href="https://github.com/DavidWise01/ternary-spec/blob/06fd4e9e788d61b71e81af218d5fc8f1f6aa24bb/spec.md">ROOT0 specification</a>, p0 can hold unresolved information. Its explicit resolution gate can turn three witnesses into p1. The lattice rules themselves all give 0 on (0, 0, 0). In TL2, three zero weights select the zero entry for every activation triple. A zero weight makes no arithmetic contribution.</p>
+<h2>What the evidence supports</h2>
+<p>The <a href="https://www.reddit.com/r/LovingOpenSourceAI/comments/1yutnuj/%E8%96%9B%E7%8C%AB_holy_shit_microsoft_actually_wants_to_let/">Reddit post</a> points to a real CPU inference option for compatible models. Microsoft also provides GPU kernels. TL2 is one x86 path, and the repository includes other formats.</p>
+<p>Microsoft submitted b1.58 in February 2024. The <a href="https://github.com/microsoft/BitNet/blob/6cfd8831fd748cfeb91ba65df0ff542678f77ff0/utils/convert-hf-to-gguf-bitnet.py#L542-L589">October 2024 converter</a> already contains this packing formula. The reviewed ROOT0 specification is dated May 2026, the odometer and lattice June, and the balanced codec September. Those dates establish the order of these artifacts. Balanced arithmetic explains the match without needing an assumption of copying. Training provenance remains unknown.</p>
+<h2>How I checked</h2>
+<p>Replayed the relevant JavaScript from all three ROOT0 implementations and the NumPy TL2 packer on 27 uniform tiles, checking 138,240 bytes. A scalar reading of the lookup generator and a direct arithmetic test agreed on all 729 weight and input pairs. Uniform tiles leave mixed-position ordering untested. No model, native SIMD kernel or performance benchmark ran.</p>
+<p><a href="https://github.com/DavidWise01/convergence/blob/main/evidence/candidates/2026-12-29-bitnet-001.json">Evidence record</a> · <a href="https://github.com/DavidWise01/convergence/blob/main/evidence/audits/bitnet-001.py">Reproduce the tests</a></p>
+<footer>PRIMARY SOURCES<br><a href="https://www.reddit.com/r/LovingOpenSourceAI/comments/1yutnuj/%E8%96%9B%E7%8C%AB_holy_shit_microsoft_actually_wants_to_let/">Reddit</a> <a href="https://github.com/microsoft/BitNet/tree/0b341e582afbf9e1011f24744b554c96a3477eb5">BitNet</a> <a href="https://arxiv.org/abs/2402.17764">BitNet b1.58 paper</a> <a href="https://arxiv.org/abs/2502.11880">Bitnet.cpp paper</a> <a href="https://github.com/DavidWise01/ternary-spec/blob/06fd4e9e788d61b71e81af218d5fc8f1f6aa24bb/spec.md">ROOT0 specification</a> <a href="https://github.com/microsoft/BitNet/blob/6cfd8831fd748cfeb91ba65df0ff542678f77ff0/utils/convert-hf-to-gguf-bitnet.py#L542-L589">October 2024 converter</a> <a href="https://github.com/DavidWise01/the-balanced-trit/blob/fdebdf26369f8f710e1af901e2237e1061f68a70/index.html#L11-L12">Balanced trit</a> <a href="https://github.com/DavidWise01/ternary-lattice/blob/887a06833711bac83ec2ef54dc08d4ff30f6e115/index.html#L104-L109">Lattice rules</a> <a href="https://github.com/DavidWise01/ternary-odometer/blob/6a8e080c2c4d164c71388981038ac32a523312e1/index.html#L134-L135">Odometer</a> <a href="https://github.com/microsoft/BitNet/blob/0b341e582afbf9e1011f24744b554c96a3477eb5/utils/convert-hf-to-gguf-bitnet.py#L553-L600">TL2 packer</a> <a href="https://github.com/microsoft/BitNet/blob/0b341e582afbf9e1011f24744b554c96a3477eb5/utils/codegen_tl2.py#L127-L157">TL2 table</a></footer></main>
+<script>
+const el=id=>document.getElementById(id), values=[];
+const fmt=n=>n>0?'+'+n:String(n).replace('-','−');
+let current=10;
+function choose(n){
+ current=n;
+ const a=values[n+13], tick=n+13;
+ el('trits').textContent=a.map(x=>['n1','p0','p1'][x+1]).join(' · ');
+ el('tick').textContent=a.map(x=>x+1).join('')+' → '+tick;
+ el('addr').textContent='('+a.map(fmt).join(', ')+') → '+fmt(n);
+ el('bits').textContent=Number(n<0)+' / '+Math.abs(n).toString(2).padStart(4,'0');
+ el('explain').textContent=n===0?'Zero stays fixed under sign reversal. It selects a zero sum for any inputs.':'Address '+fmt(n)+' shares index '+Math.abs(n)+' with '+fmt(-n)+'. The sign selects which way the weighted sum goes.';
+ el('sum').textContent=a.map((x,i)=>'('+fmt(x)+') × '+[2,5,7][i]).join(' + ')+' = '+(2*a[0]+5*a[1]+7*a[2]);
+ const [l,c,r]=a, bal=x=>((x+4)%3)-1;
+ el('rules').textContent='ADD '+fmt(bal(l+c+r))+'   ·   LR '+fmt(bal(l+r))+'   ·   NL '+fmt(bal(l*r+c));
+ Array.from(el('pick').children).forEach((b,i)=>b.setAttribute('aria-pressed',String(i===tick)));
+}
+for(let l=-1;l<=1;l++)for(let c=-1;c<=1;c++)for(let r=-1;r<=1;r++){
+ const n=9*l+3*c+r,b=document.createElement('button');values.push([l,c,r]);
+ b.textContent=fmt(n);b.className=n<0?'neg':'';b.onclick=()=>choose(n);el('pick').appendChild(b);
+}
+el('flip').onclick=()=>choose(-current);el('zero').onclick=()=>choose(0);el('example').onclick=()=>choose(10);choose(10);
+</script></html>

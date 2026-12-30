@@ -1,0 +1,192 @@
+{
+  "id": "BITNET-001",
+  "recorded_at": "2026-12-29",
+  "submitted_source": "https://www.reddit.com/r/LovingOpenSourceAI/comments/1yutnuj/%E8%96%9B%E7%8C%AB_holy_shit_microsoft_actually_wants_to_let/",
+  "source_identifiers": {
+    "subreddit": "LovingOpenSourceAI",
+    "post_id": "1yutnuj",
+    "posted_by": "Koala_Confused",
+    "linked_social_post": "https://x.com/EeAkkzdtv/status/2136620651062673490",
+    "linked_overview": "https://lifehubber.com/ai/resources/bitnet-cpp/",
+    "repository": "microsoft/BitNet",
+    "examined_path": "bitnet.cpp x86 TL2 three-weight groups"
+  },
+  "observation_status": "OBSERVED",
+  "observed_content": "The Reddit post promotes CPU inference and a GitHub star count above 43,000. It links the Microsoft repository. The GitHub page displayed 43.2k stars at observation. The three-weight comparison follows the linked code.",
+  "retrieval_log": [
+    {
+      "date": "2026-12-29",
+      "surface": "Reddit",
+      "result": "Read title, author, image description and outbound links. No independent capture of the linked X item or overview."
+    },
+    {
+      "date": "2026-12-29",
+      "surface": "Microsoft GitHub and papers",
+      "result": "Read README, model support table, converter and kernel generator. Compared the initial converter with the inspected revision."
+    },
+    {
+      "date": "2026-12-29",
+      "surface": "DavidWise01 GitHub",
+      "result": "Read specification, balanced codec, odometer and lattice files through the GitHub connector. Direct web retrieval of the ROOT0 pages was unavailable."
+    },
+    {
+      "date": "2026-12-29",
+      "surface": "Local replay",
+      "result": "Executed selected lines from five pinned files and independent enumeration. See audit and source hashes."
+    }
+  ],
+  "claims": [
+    {
+      "status": "OBSERVED",
+      "claim": "Microsoft documents CPU inference for compatible models, including x86 TL2 support for BitNet-b1.58-2B-4T. It also documents GPU support. Hardware speed and general model compatibility are separate questions."
+    },
+    {
+      "status": "VERIFIED",
+      "claim": "The balanced decoder in display order and TL2 signed indexing agree on all 27 triples. The unsigned odometer value after adding one to each digit is 13 greater."
+    },
+    {
+      "status": "VERIFIED",
+      "claim": "The same 48 lines of TL2 packing logic occur at the two pinned Microsoft revisions, ignoring line endings."
+    },
+    {
+      "status": "VERIFIED",
+      "claim": "After balanced reduction modulo 3, a single unbiased ternary dot product matches 27/27 ADD, 27/27 LR and at best 15/27 NL cases. This extra reduction is part of the comparison."
+    }
+  ],
+  "interpretations": [
+    "A three-trit word has 13 nonzero sign pairs and one fixed point. The shared positional arithmetic follows from balanced base three. This count alone is weak evidence of shared origin.",
+    "ROOT0 assigns a witness role to p0. In TL2 a zero coefficient contributes zero to the local dot product. The ROOT0 gated resolution rule is separate from its lattice operations.",
+    "This comparison isolates encoding and one local operation. It says nothing about the expressive limit of an entire network."
+  ],
+  "hypotheses": [
+    {
+      "status": "UNKNOWN",
+      "claim": "Common implementation ancestry, copying or training on the other corpus. The inspected sources show no such dependency."
+    }
+  ],
+  "ancestry_status": "UNKNOWN",
+  "related_records": [
+    "AETHER-010",
+    "CUBIT-013"
+  ],
+  "related_records_note": "Earlier Convergence entries mentioning ternary state spaces, supplied for context only.",
+  "lineage": "The Reddit links are leads. Microsoft publications and repo form one project family. ROOT0 GitHub and its Pages mirrors represent one corpus. No independent witness count inferred.",
+  "chronology": [
+    [
+      "2024-02-27",
+      "BitNet b1.58 arXiv submission"
+    ],
+    [
+      "2024-10-17",
+      "TL2 packing formula in initial converter"
+    ],
+    [
+      "2026-05-28",
+      "ROOT0 spec v1.0"
+    ],
+    [
+      "2026-06-23",
+      "ternary-odometer index.html",
+      "0ddbbb68b019ef489612d14d538c0cb75d5a523b"
+    ],
+    [
+      "2026-06-30",
+      "ternary-lattice index.html",
+      "aacbc4cf3b17e1b5c2310aca1fb5ef7fa732e4bb"
+    ],
+    [
+      "2026-09-10",
+      "the-balanced-trit index.html",
+      "fdebdf26369f8f710e1af901e2237e1061f68a70"
+    ]
+  ],
+  "test": {
+    "script": "evidence/audits/bitnet-001.py",
+    "instructions": "Run python3 bitnet-001.py for the independent arithmetic check. Run with --urls for pinned source locations, save with those filenames and use --sources DIR with Node.js and NumPy for the hash-checked replay.",
+    "method": "Triple order is most significant first. Reverse to pass the least significant digit first to dec. Signed address = 9L + 3C + R. For the lattice tests treat (L,C,R) as activations and try each of the 27 fixed weight vectors with no bias. Reduce each result to -1, 0 or 1 modulo 3. For packing, repeat each weight triple across a uniform 256 by 96 float32 tile with BM=256, BY=96, bm=32, by=6. Interpret a single arithmetic lane of the generated table.",
+    "results": {
+      "balanced_mod_3_scores": {
+        "add": {
+          "best": 27,
+          "weights": [
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        },
+        "lr": {
+          "best": 27,
+          "weights": [
+            [
+              1,
+              0,
+              1
+            ]
+          ]
+        },
+        "nl": {
+          "best": 15,
+          "weights": [
+            [
+              -1,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              -1
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              0
+            ]
+          ]
+        }
+      },
+      "fixed_points": 1,
+      "lookup_matches": 729,
+      "opposite_pairs": 13,
+      "pinned_source_replay": {
+        "bytes_checked": 138240,
+        "js_rows": 27,
+        "lookup_vectors_interpreted": 27,
+        "uniform_tiles": 27
+      },
+      "signed_addresses": 27
+    },
+    "counterexample": "NL(1,0,1) = NL(-1,0,-1) = 1. A linear map followed by balanced mod 3 must negate its result when all inputs flip sign."
+  },
+  "limitations": [
+    "No model inference, native SIMD execution, speed, accuracy, energy or memory benchmarks. Uniform tiles do not test mixed-position permutations. The scalar tests exclude scale and rounding effects.",
+    "TL2 is one path. Groups of two, I2_S and other kernels are outside this test.",
+    "Dates identify inspected revisions and paper submissions only. No earliest-invention or model-ingestion inference."
+  ],
+  "media_archived": false,
+  "source_links": {
+    "Reddit": "https://www.reddit.com/r/LovingOpenSourceAI/comments/1yutnuj/%E8%96%9B%E7%8C%AB_holy_shit_microsoft_actually_wants_to_let/",
+    "BitNet": "https://github.com/microsoft/BitNet/tree/0b341e582afbf9e1011f24744b554c96a3477eb5",
+    "BitNet b1.58 paper": "https://arxiv.org/abs/2402.17764",
+    "Bitnet.cpp paper": "https://arxiv.org/abs/2502.11880",
+    "ROOT0 specification": "https://github.com/DavidWise01/ternary-spec/blob/06fd4e9e788d61b71e81af218d5fc8f1f6aa24bb/spec.md",
+    "October 2024 converter": "https://github.com/microsoft/BitNet/blob/6cfd8831fd748cfeb91ba65df0ff542678f77ff0/utils/convert-hf-to-gguf-bitnet.py#L542-L589",
+    "Balanced trit": "https://github.com/DavidWise01/the-balanced-trit/blob/fdebdf26369f8f710e1af901e2237e1061f68a70/index.html#L11-L12",
+    "Lattice rules": "https://github.com/DavidWise01/ternary-lattice/blob/887a06833711bac83ec2ef54dc08d4ff30f6e115/index.html#L104-L109",
+    "Odometer": "https://github.com/DavidWise01/ternary-odometer/blob/6a8e080c2c4d164c71388981038ac32a523312e1/index.html#L134-L135",
+    "TL2 packer": "https://github.com/microsoft/BitNet/blob/0b341e582afbf9e1011f24744b554c96a3477eb5/utils/convert-hf-to-gguf-bitnet.py#L553-L600",
+    "TL2 table": "https://github.com/microsoft/BitNet/blob/0b341e582afbf9e1011f24744b554c96a3477eb5/utils/codegen_tl2.py#L127-L157"
+  }
+}
