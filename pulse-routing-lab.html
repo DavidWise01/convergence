@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PULSE · Expert routing lab</title>
+<style>
+:root{--ink:#162733;--muted:#586975;--edge:#dce3e6;--mint:#087863;--a:#d37c25;--c:#17cfa1;--navy:#112733;--mono:ui-monospace,'SFMono-Regular',Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;background:#f3f6f6;color:var(--ink);font:14px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;font-variant-numeric:tabular-nums}a{color:var(--mint)}.wrap{width:min(1220px,94%);margin:auto}header{background:white;border-bottom:1px solid var(--edge)}.bar,.row,.brand,.tools,.tag,.key{display:flex;align-items:center;gap:10px}.bar,.row{justify-content:space-between}.bar{min-height:66px}.brand{font-size:18px;font-weight:800;letter-spacing:2px}.brand span{font-size:12px;color:var(--muted);font-weight:500;letter-spacing:1px;border-left:1px solid var(--edge);padding-left:14px;margin-left:3px}.logo{width:35px;height:35px;background:var(--navy);border-radius:10px;padding:5px}
+button,select,input{font:inherit}button,select,.upload{display:inline-flex;align-items:center;justify-content:center;gap:7px;background:white;color:var(--ink);border:1px solid #cfdadc;cursor:pointer;border-radius:8px;padding:9px 13px;font-size:13px;font-weight:600;line-height:18px;max-width:100%}button:hover,select:hover,.upload:hover{border-color:var(--mint);color:var(--mint)}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #46b8fe;outline-offset:2px}button svg{width:16px;height:16px}.primary,.primary:hover{color:white;background:#096d5d;border-color:#096d5d}.primary:hover{background:#095646}.plain{border:0;background:none}.tools{gap:8px;flex-wrap:wrap}.tag{font-size:12px;gap:7px;background:#fff5dd;color:#81510e;border:1px solid #efddb9;padding:5px 10px;border-radius:30px;font-weight:600}.tag:before{content:'';width:7px;height:7px;background:#e29c34;border-radius:100%}main{padding-bottom:38px}h1,h2,h3,p{margin:0}h1{font-size:clamp(25px,3vw,34px);letter-spacing:-1.3px;line-height:1.2}h2{font-size:17px;letter-spacing:-.45px}h3{font-size:14px}p,.muted{color:var(--muted)}.intro{margin:25px 0 20px;flex-wrap:wrap;gap:14px}.intro p{margin-top:6px}.mono,code,.eyebrow,.pill{font-family:var(--mono)}.eyebrow{font-size:11px;text-transform:uppercase;font-weight:600;letter-spacing:1.3px}.panel{background:white;border:1px solid var(--edge);border-radius:15px;padding:20px;min-width:0;box-shadow:0 2px 4px #18253903}
+.scope{background:linear-gradient(112deg,#10252f,#152e3b);color:white;border:1px solid #173544;border-radius:16px;display:grid;grid-template-columns:minmax(0,1fr) 265px;overflow:hidden}.left{padding:20px 25px 14px;min-width:0}.scope .eyebrow{color:#99bfcc}.scope h2{font-weight:500;font-size:23px;letter-spacing:-.7px}.scope .row,.panel .row{flex-wrap:wrap}.scope button{background:#22424e;border:1px solid #40606b;color:#e3f3f5}.scope button:hover{border-color:#60dfb6}.scope .play{color:#092e29;background:#70edc3;border:0;min-width:112px}.scope .play:hover{background:#a3f6db}.scope select{background:#203e4b;color:#f3f8fa;border-color:#41616c;width:100%;font-weight:500;color-scheme:dark}.scope label{font-size:12px;color:#bed4dc;display:block;margin-bottom:5px}.settings{padding:19px 21px;display:grid;gap:12px;align-content:center;border-left:1px solid #314e59;background:#05151b26}.settings p{font-size:12px;color:#b7cdd6}.scopePlot{position:relative;cursor:crosshair;margin:9px 0 2px}.scopePlot svg,.chart svg{width:100%;display:block}.scopeplottext{font:12px var(--mono);fill:#a9c4cd}.scrub{display:flex;gap:14px;align-items:center;font:12px var(--mono);color:#c0dce3}.scrub input{min-width:35px;flex:1;accent-color:#70edc3;height:5px;cursor:pointer}.scrub span{white-space:nowrap}#code{font:15px var(--mono);color:#75f1c7;letter-spacing:1.7px} .stats,.plots{display:grid;gap:15px;margin-top:16px}.stats{grid-template-columns:repeat(3,1fr)}.stat{padding:16px 19px}.stat h3{color:#445763;font-size:13px;font-weight:600}.stat strong{font-size:30px;letter-spacing:-1px;line-height:1.3}.stat .mini{width:37%;max-width:140px}.stat p{font-size:12px}.stat .mono{font-size:12px;color:var(--mint);font-weight:bold}.plots{grid-template-columns:1.06fr 1fr}.panel p{font-size:13px}.small{font-size:12px}.key{font-size:12px;color:var(--muted);gap:6px;flex-wrap:wrap}.key i{width:10px;height:10px;border-radius:3px;background:var(--mint);display:inline-block}.key i.gold{background:var(--a);margin-left:12px}.key i.faint{background:#cbdae1;margin-left:10px}.chart{margin:15px 0 4px;cursor:crosshair}.caption{font:12px var(--mono);color:#415760;margin-top:10px}.panel select{font-weight:500;padding:6px 9px}.matrix{overflow:auto;max-height:300px;margin-top:14px;scrollbar-width:thin}.grid{display:grid;grid-template-columns:36px repeat(15,minmax(18px,1fr));gap:4px;min-width:375px;align-items:center;font:11px var(--mono);color:var(--muted);text-align:center;padding:3px}.cell{border:0;background:#e8eff1;border-radius:4px;padding:0;height:21px;min-width:10px;position:relative}.cell.on{background:#0b9277}.cell.on:after{content:'';background:#effffb;height:5px;width:5px;border-radius:100%}.cell.active{outline:2px solid #173b47}.cell:hover{outline:2px solid #df942e}.lbl{height:18px}.probe{color:#9e631e;font-weight:700}.callout{margin-top:15px;display:flex;align-items:start;gap:13px;background:#e6f1ef;padding:14px 18px;border:1px solid #d1e5df;border-radius:12px;font-size:13px}.callout b{color:#146655;white-space:nowrap}.footer{font-size:12px;margin-top:21px;color:var(--muted);flex-wrap:wrap}dialog{border:1px solid var(--edge);border-radius:17px;padding:25px;width:min(630px,94%);max-height:90vh;color:var(--ink)}dialog::backdrop{background:#0e263878;backdrop-filter:blur(3px)}dialog p{margin:8px 0 14px}dialog h3{margin-top:18px}dialog .row{margin-bottom:12px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#eff5f4;font:12px/1.65 var(--mono);padding:12px;border-radius:8px}hr{border:0;border-top:1px solid var(--edge);margin:18px 0}#err{color:#a53929;overflow-wrap:anywhere}.wide{width:100%;margin:7px 0}#tip{position:fixed;z-index:9;pointer-events:none;background:#102733;color:white;padding:9px 13px;max-width:250px;border-radius:8px;font:12px/1.6 var(--mono);box-shadow:0 3px 16px #00212c18;white-space:pre-line}.bare{border:0;background:transparent;padding:0;text-decoration:underline;text-underline-offset:3px;color:var(--mint)}
+@media(max-width:940px){.plots{grid-template-columns:1fr}.stats{gap:8px}.stat{padding:13px}.stat .mini{width:30%}.stat strong{font-size:25px}.left{padding:19px}.scope{grid-template-columns:minmax(0,1fr) 220px}.settings{padding:14px}.brand span{display:none}.stat .mono{font-size:11px}.stat .row{gap:5px}}
+@media(max-width:740px){.scope{display:block}.settings{display:grid;grid-template-columns:1fr 1fr;gap:8px;border-left:0;border-top:1px solid #314e59}.settings>div{min-width:0}.settings p{grid-column:1/-1}.scope select{padding:8px 4px;font-size:12px}.intro{margin:19px 0 15px}.tools{gap:5px}.brand{font-size:15px;gap:6px}.logo{width:29px;height:29px}.bar button{padding:7px;font-size:12px}.bar svg:not(.logo){display:none}.bar{min-height:57px;gap:5px}.bar .plain{display:none}.left{padding:13px}.stats{grid-template-columns:1fr;gap:7px}.stat{display:grid;grid-template-columns:1fr auto;padding:12px 15px;align-items:center;gap:4px}.stat>.row{display:contents}.stat h3{grid-column:1;grid-row:1}.stat .mono{grid-column:1;grid-row:2}.stat strong{grid-column:2;grid-row:1/3;text-align:right}.stat .mini{display:none}.stat p{grid-column:1/3}.panel:not(.stat){padding:14px}.scope .play{min-width:88px;padding:9px}.scope h2{font-size:18px}#code{font-size:12px}.scrub{gap:5px;font-size:11px}.callout{display:block}.callout b{display:block}.plots,.stats{margin-top:10px}.grid{min-width:0;gap:3px;grid-template-columns:26px repeat(15,minmax(10px,1fr));font-size:10px}.cell{height:19px}.scopePlot svg{min-height:108px}h2{font-size:16px}.matrix{max-height:280px}.wrap{width:94%}.panel .key{font-size:11px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style></head>
+<body>
+<header><div class="wrap bar">
+<div class="brand"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><path d="M1 17H6V6H11V25H16V11H21V20H26V16H31" fill="none" stroke="#7ff7cc" stroke-width="2.5" stroke-linejoin="round"/></svg>PULSE <span>ROUTING LAB</span></div>
+<div class="tools"><button class="plain" data-open="method">Method</button><button data-open="source"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 14v6h18v-6M12 16V3M6 9l6-6 6 6"/></svg>Load traces</button><button class="primary" data-open="save"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 14v6h18v-6M12 3v13M6 10l6 6 6-6"/></svg>Export</button></div></div></header>
+<main class="wrap">
+<div class="row intro"><div><h1>Expert routing lab</h1><p>Compare the 3-2-1-0 carrier with matched sequences in a mixture-of-experts model.</p></div><div class="tools"><span id="badge" class="tag">Synthetic weights</span><button id="model" data-open="source">fused3</button></div></div>
+<section class="scope" aria-label="Carrier replay">
+<div class="left"><div class="row"><div><div class="eyebrow" id="title">Input signal</div><h2 id="code"></h2></div><button class="play" id="play">▶ Replay trace</button></div>
+<div id="wave" class="scopePlot"></div>
+<div class="scrub"><span id="pos"></span><input type="range" min="1" max="15" value="13" id="slider" aria-label="Token position"><span id="token"></span></div></div>
+<div class="settings">
+<div><label for="target">Test sequence</label><select id="target"></select></div>
+<div><label for="pool">Comparison group</label><select id="pool"><option value="all">All matched controls</option><option value="tail">Same last 3 bits</option><option value="head">Same first 3 bits</option></select></div>
+<p id="match"></p>
+</div></section>
+<section class="stats" id="stats" aria-label="Summary metrics"></section>
+<section class="plots"><div class="panel"><div class="row"><h2>Response by token</h2><select id="metric" aria-label="Response metric"><option value="1">Expert write size</option><option value="0">Route turnover</option><option value="2">Route divergence</option></select></div><div class="key" style="margin-top:12px"><i></i><span id="legend">Carrier</span><i class="gold"></i>Control mean<i class="faint"></i>10–90% range</div>
+<div id="chart" class="chart"></div><p id="read" class="caption"></p></div>
+<div class="panel"><div class="row"><h2>Expert selection</h2><select id="layer" aria-label="Layer for expert selection"></select></div>
+<div class="key" style="margin-top:12px"><i></i>Selected<i class="faint"></i>Control frequency · darker = higher</div><div class="matrix"><div class="grid" id="matrix"></div></div><p class="caption" id="expert"></p></div></section>
+<div class="callout"><b id="noteTitle">Reading the result</b><span id="note"></span></div>
+<div class="row footer"><span id="origin"></span><button class="bare" data-open="method">Method &amp; limitations</button><button class="bare" id="reset">Reset to carrier</button></div>
+</main>
+<dialog id="source"><div class="row"><h2>Trace source</h2><button data-close>Close</button></div>
+<p>Every chart uses recorded expert selections. The current input IDs appear below the charts. Choose an embedded run or import your own capture. All data stays in this tab.</p>
+<button class="wide" id="orig">fused3 · 0 → 31 and 1 → 73</button><button class="wide" id="swap">fused3 · swapped · 0 → 73 and 1 → 31</button>
+<p>These are Demiurge runs on the same randomly initialized test model. The second run swaps the two IDs to check sensitivity to the encoding.</p><hr>
+<h3>Measure a compatible GGUF on your machine</h3>
+<p>Use Python 3.9+ and a built <a href="https://github.com/Aero-by-AI/demiurge/blob/0da6aa9cd0c7f28d8df0c2551ef804f8e28193bd/answer_trace/tools/dq_trace.cpp" target="_blank" rel="noopener">Demiurge dq_trace</a> executable. Download the collector, then replace the example paths and IDs below. Use two distinct single-token IDs validated with your tokenizer, a third ID as probe and an optional fixed prefix.</p>
+<button id="download">Download pulse_capture.py</button>
+<pre>python pulse_capture.py ./dq_trace model.gguf --zero 31 --one 73 --probe 12 --prefix 42 --label "My test" -o run.json</pre>
+<p>Budget for 860 fresh engine calls per sweep. The collector checks rerun consistency and route misses. A second run with the IDs swapped needs a new output name. Import one collector JSON at a time. Swapping the token mapping is a separate run, even on the same model. Plain chat transcripts and isolated JSONL traces lack the matched series.</p>
+<button class="primary" id="import">Import capture JSON</button><input type="file" accept=".json,application/json" id="file" hidden><p id="err" role="alert"></p></dialog>
+<dialog id="save"><div class="row"><h2>Export experiment</h2><button data-close>Close</button></div><p id="exportNote"></p><button class="wide" id="csv">Sequence metrics · CSV</button><button class="wide" id="report">Comparison with settings · JSON</button><button class="wide" id="raw">Full trace capture · JSON</button><p>The full capture includes token IDs, selected experts and write sizes for all 100 sequences. Load it back with “Load traces”. The comparison file contains summaries only.</p></dialog>
+<dialog id="method"><div class="row"><h2>How this test works</h2><button data-close>Close</button></div>
+<h3>01 · Signal</h3><p>The <a href="https://github.com/DavidWise01/pulse" target="_blank" rel="noopener">PULSE carrier</a> uses 111 · 011 · 010 · 000. Each bit is encoded as one input token. The test measures the effects of token order. It cannot test elapsed inter-token time, a hidden channel or intent. The final P1–P3 positions repeat a third token after the sequence.</p>
+<h3>02 · Matched controls</h3><p>The complete set contains every 12-bit pattern starting with 1, ending with 0, with six ones and five transitions. There are 100 including the carrier. Filters also match the selected sequence’s first or last three bits. Differences marked pp are percentage points. The amber waveform shows the fraction of controls at 1. Every sequence can serve as the test case.</p>
+<h3>03 · Direct observations</h3><p>The embedded data comes from <a href="https://github.com/Aero-by-AI/demiurge/blob/0da6aa9cd0c7f28d8df0c2551ef804f8e28193bd/direct_query/tools/make_tiny.py" target="_blank" rel="noopener">Demiurge’s fused3 test fixture</a> with random weights, seed 1, prefix 42 and probe 12. Each mapping uses 860 distinct causal prefixes. The collector reuses identical prefixes. Each step reads selected expert IDs and the <a href="https://github.com/Aero-by-AI/demiurge/blob/0da6aa9cd0c7f28d8df0c2551ef804f8e28193bd/answer_trace/src/AnswerTrace.h" target="_blank" rel="noopener">expert piece size</a> at the last input position. This is a normalized measure of an expert’s write to the model state. Raw hidden activations and router probabilities are unavailable here.</p>
+<h3>04 · Metrics</h3><p><b>Route turnover</b> is the fraction of selected experts replaced since the previous token, averaged over layers and steps 2–12. <b>Expert write size</b> averages the recorded size across selected experts, layers and steps 1–12. <b>Probe divergence</b> measures the fraction of selected experts absent in another sequence at the same layer and step, averaged over all other sequences in the pool and P1–P3. Each control also uses all other sequences, including the target, to keep the comparison symmetric.</p>
+<p>The response chart averages across layers. Its band uses the nearest ranks at 10% and 90%. The selection grid isolates one layer. The small histograms show control counts with a green marker at the target. Ranks count strictly higher scores plus one, with ties sharing rank. They describe this pool only. They are not significance tests.</p>
+<h3>05 · Interpretation</h3><p>A routing difference can come from ordinary token identity, token order or context. Compare both ID mappings and different prefix choices before drawing conclusions. The synthetic runs validate the instrument. Claims about trained models require new captures and independent replications. The browser analyzes stored traces offline and never sends a prompt.</p></dialog>
+<div id="tip" hidden></div>
+<script id="collector" type="text/plain">"""PULSE lab 1.0. Local Python 3.9+ collector for Demiurge's dq_trace.
+Run with --help. Requires an already built compatible dq_trace and GGUF.
+Each bit is one model token ID. No tokenization or network calls.
+"""
+import argparse, itertools, json, math, pathlib, subprocess, tempfile, sys
+from functools import lru_cache
+
+def patterns():
+    for digits in itertools.product('01',repeat=12):
+        s=''.join(digits)
+        if s[0]=='1' and s[-1]=='0' and s.count('1')==6 and sum(x!=y for x,y in zip(s,s[1:]))==5:
+            yield s
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('engine',type=pathlib.Path)
+    p.add_argument('model',type=pathlib.Path)
+    p.add_argument('--zero',type=int,required=True)
+    p.add_argument('--one',type=int,required=True)
+    p.add_argument('--probe',type=int,required=True,help='a third token ID repeated three times')
+    p.add_argument('--prefix',type=int,nargs='*',default=[])
+    p.add_argument('--label',default='Local GGUF')
+    p.add_argument('--any-shape',action='store_true',help='for compatible test fixtures only')
+    p.add_argument('-o',type=pathlib.Path,default=pathlib.Path('pulse-run.json'))
+    a=p.parse_args()
+    if a.o.exists(): p.error('output already exists, choose a fresh path with -o')
+    if len({a.zero,a.one,a.probe})!=3 or min([a.one,a.zero,a.probe]+a.prefix)<0: p.error('choose 3 distinct valid token IDs')
+    data=dict(schema='pulse-dq-1',label=a.label,zero=a.zero,one=a.one,probe=a.probe,prefix=a.prefix,series={})
+    with tempfile.TemporaryDirectory() as folder:
+        path=pathlib.Path(folder)/'tokens.txt'
+        @lru_cache(maxsize=None)
+        def trace(ids):
+            path.write_text(' '.join(map(str,ids))+'\n',encoding='ascii')
+            cmd=[str(a.engine.resolve()),str(a.model.resolve()),str(path),'--check']
+            if a.any_shape: cmd.append('--any-shape')
+            r=subprocess.run(cmd,text=True,capture_output=True)
+            if r.returncode: raise RuntimeError((r.stderr+r.stdout)[-600:])
+            events=[json.loads(line) for line in r.stdout.splitlines() if line.startswith('{')]
+            ans=events[-1]
+            if not (ans['event']=='answer' and ans['words']==len(ids) and ans['checked'] and ans['same_bits']
+                    and ans['route_misses']==0 and ans['gap']<=ans['allowed']):
+                raise ValueError('Demiurge trace checks failed '+str(ans))
+            d={}
+            for e in events:
+                if e['event']=='piece' and e['kind']=='expert':
+                    if not math.isfinite(e['size']) or e['size']<0: raise ValueError('invalid write size')
+                    d.setdefault(e['layer'],[]).append([e['index'],e['size']])
+            if not d: raise ValueError('no routed experts')
+            layers=sorted(d)
+            if data.setdefault('layers',layers)!=layers: raise ValueError('inconsistent layers')
+            for v in d.values():
+                if len(v)!=data.setdefault('k',len(v)) or len(set(i for i,_ in v))!=len(v):
+                    raise ValueError('expected a fixed number of distinct experts per layer')
+            return [d[i] for i in layers]
+        for n,s in enumerate(patterns(),1):
+            tokens=[a.one if bit=='1' else a.zero for bit in s]+[a.probe]*3
+            data['series'][s]=[trace(tuple(a.prefix+tokens[:i])) for i in range(1,16)]
+            print(f'{n}/100 · {trace.cache_info().misses} verified prefixes',file=sys.stderr)
+        data['captures']=trace.cache_info().misses
+    with a.o.open('x',encoding='utf-8') as out:
+        json.dump(data,out,separators=(',',':'),allow_nan=False)
+if __name__=='__main__': main()
+</script>
+<script>const sets=[];</script><script src="pulse-lab/fused3-a.js"></script><script src="pulse-lab/fused3-b.js"></script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),carrier='111011010000',steps=Array.from({length:15},(_,i)=>i),mean=v=>v.reduce((s,n)=>s+n,0)/v.length,pct=x=>(100*x).toFixed(1)+'%',fmt=(v,m)=>v==null?'—':m===1?v.toFixed(4):pct(v),label=i=>i<12?i+1:'P'+(i-11),patterns=Object.keys(sets[0].series).sort(),group=s=>s.match(/.../g).join(' '),names=['Route turnover','Expert write size','Probe divergence'],opt=(v,t)=>new Option(t,v),svg=(w,h,body,title)=>'<svg role="img" aria-label="'+title+'" viewBox="0 0 '+w+' '+h+'">'+body+'</svg>';
+let data,kind,target,all,ctrl,rows,scores,refs,step=12,layer=0,timer=null,summary,counts,query,focusExpert=null;
+function valid(d){
+ const uint=n=>Number.isSafeInteger(n)&&n>=0&&n<=2147483647;
+ if(!d||d.schema!=='pulse-dq-1'||typeof d.label!=='string'||!d.label.trim()||d.label.length>90||![d.zero,d.one,d.probe].every(uint)||new Set([d.zero,d.one,d.probe]).size!==3||!Array.isArray(d.prefix)||!d.prefix.every(uint)||!Array.isArray(d.layers)||d.layers.length<1||d.layers.length>256||!d.layers.every((v,i)=>uint(v)&&(!i||v>d.layers[i-1]))||!uint(d.k)||!d.k||d.k>256||d.captures!==860||!d.series||Object.keys(d.series).length!==100)throw Error('Expected a complete pulse-dq-1 capture from the collector.');
+ const seen=new Map();
+ for(const s of patterns){
+ const v=d.series[s];if(!Array.isArray(v)||v.length!==15)throw Error('Incomplete series for '+s);
+ for(const [i,t] of v.entries()){
+ if(!Array.isArray(t)||t.length!==d.layers.length)throw Error('Inconsistent layers');
+ for(const a of t){if(!Array.isArray(a)||a.length!==d.k||!a.every(p=>Array.isArray(p)&&p.length===2&&uint(p[0])&&Number.isFinite(p[1])&&p[1]>=0&&p[1]<1e100)||new Set(a.map(p=>p[0])).size!==d.k)throw Error('Invalid expert IDs, write sizes or top-k counts.')}
+ const key=(s+'PPP').slice(0,i+1),hash=JSON.stringify(t);
+ if(seen.has(key)&&seen.get(key)!==hash)throw Error('Identical token prefixes have conflicting data.');
+ seen.set(key,hash);
+ }}
+ if(seen.size!==860)throw Error('Unexpected prefix count.');
+}
+function load(d,id){
+ pause();data=d;kind=id;step=12;layer=0;focusExpert=null;
+ $('layer').replaceChildren(...d.layers.map((n,i)=>opt(i,'Layer '+n)));
+ $('model').textContent=(id===2?d.label.slice(0,25):'fused3')+'  ·  '+d.layers.length+' layers  ▾';
+ $('badge').textContent=id===2?'Imported · unverified':id?'Synthetic weights · swapped':'Synthetic weights';
+ $('origin').textContent='Demiurge / dq_trace   ·   '+d.captures+' prefixes   ·   top '+d.k+' per layer   ·   0 → '+d.zero+'   ·   1 → '+d.one+'   ·   P → '+d.probe;
+ $('pool').value='all';$('target').value=carrier;$('metric').value=1;analyze()
+}
+function analyze(){
+ pause(); target=$('target').value;query=$('pool').value;
+ ctrl=patterns.filter(s=>s!==target&&(query==='all'||(query==='tail'?s.slice(-3)===target.slice(-3):s.slice(0,3)===target.slice(0,3))));
+ all=[target,...ctrl];rows=data.series;let n=ctrl.length;
+ counts=steps.map(t=>data.layers.map((_,l)=>{let m=new Map();for(let s of all)for(let [id] of rows[s][t][l])m.set(id,(m.get(id)||0)+1);return m}));
+ scores=all.map(s=>{
+ let a=rows[s],series=[[],[],[]];
+ for(let t of steps){
+ series[0].push(t?mean(a[t].map((v,l)=>v.filter(([id])=>!a[t-1][l].some(q=>q[0]===id)).length/data.k)):null);
+ series[1].push(mean(a[t].map(v=>mean(v.map(e=>e[1])))));
+ series[2].push(mean(a[t].map((v,l)=>mean(v.map(([id])=>(all.length-counts[t][l].get(id))/n)))));
+ }
+ return {sequence:s,series,values:[mean(series[0].slice(1,12)),mean(series[1].slice(0,12)),mean(series[2].slice(12))]};
+ });
+ refs=names.map((_,m)=>steps.map(t=>{let x=scores.slice(1).map(r=>r.series[m][t]).sort((a,b)=>a-b);return {avg:mean(x),lo:x[Math.ceil(n*.1)-1],hi:x[Math.ceil(n*.9)-1]}}));
+ summary=names.map((metric,m)=>{let value=scores[0].values[m],v=scores.slice(1).map(r=>r.values[m]),control=mean(v);return {metric,value,control,delta:value-control,rank:1+v.filter(x=>x>value+1e-12).length}});
+ $('title').textContent=target===carrier?'3-2-1-0   /   carrier':'Alternate sequence';$('code').textContent=group(target);
+ $('match').textContent=n+' controls · 6 ones · 5 transitions · fixed endpoints. Three identical probes follow each pattern.';
+ $('legend').textContent=target===carrier?'Carrier':'Test sequence';
+ $('stats').innerHTML=summary.map(({metric,value,control,delta,rank},m)=>{
+ let v=scores.slice(1).map(r=>r.values[m]),lo=Math.min(value,...v),hi=Math.max(value,...v),norm=x=>hi>lo?(x-lo)/(hi-lo):.5,hist=Array(20).fill(0);
+ v.forEach(x=>hist[Math.min(19,Math.floor(norm(x)*20))]++);let max=Math.max(...hist);
+ let bars=hist.map((v,i)=>'<rect x="'+(i*6+2)+'" y="'+(34-29*v/max)+'" height="'+(29*v/max)+'" rx="1" width="4.6" fill="#c5d4d9"/>').join('')+'<path d="M'+(2+norm(value)*119)+' 1v35" stroke="#00886e" stroke-width="2.5"/>';
+ let diff=(delta>0?'+':'')+(m===1?delta.toFixed(4):(delta*100).toFixed(2)+' pp');
+ return '<div class="panel stat"><div class="row"><h3>'+metric+'</h3><span class="mono">'+diff+'</span></div><div class="row"><strong>'+fmt(value,m)+'</strong><div class="mini">'+svg(124,37,bars,'Control distribution and test marker')+'</div></div><p>Control mean '+fmt(control,m)+' &nbsp;·&nbsp; Rank '+rank+' of '+all.length+'</p></div>'
+ }).join('');
+ $('noteTitle').textContent=kind===2?'Imported capture':'Synthetic test model';
+ $('note').textContent='Across the three shared probes, '+fmt(summary[2].value,2)+' of the test sequence’s expert choices differed from a comparison sequence on average. The control mean was '+fmt(summary[2].control,2)+'. '+(kind===2?'Source and model identity are user supplied.':'These are measured routes on random weights. They cannot establish a trained model’s response to PULSE.');
+ $('exportNote').textContent=group(target)+' · '+n+' controls · '+data.label+' · '+(kind===2?'imported data':'synthetic weights');
+ matrix();draw();
+}
+function wave(){
+ const small=$('wave').clientWidth<500,w=small?390:810,h=small?137:134,x0=small?38:72,dx=(w-x0-5)/15,x=i=>x0+i*dx;
+ let out='<rect x="'+x(12)+'" y="1" width="'+(3*dx)+'" height="129" rx="6" fill="#ffffff0b"/>';
+ for(let j=0;j<5;j++)out+='<text x="'+x(3*j+1.5)+'" y="15" text-anchor="middle" class="scopeplottext">'+(j===4?'PROBE':(target===carrier?['3','2','1','0'][j]:group(target).split(' ')[j]))+'</text>';
+ for(let j=0;j<=15;j++)out+='<path d="M'+x(j)+' 21V112" stroke="'+(j%3?'#294451':'#42606b')+'" stroke-dasharray="'+(j%3?'2 4':'0')+'"/>';
+ for(let y of [30,56,79,105])out+='<path d="M'+x0+' '+y+'H'+x(15)+'" stroke="#36535f" stroke-dasharray="3 4"/>';
+ for(let r=0;r<2;r++){
+ let color=r?'#ffb568':'#70edc3',base=r?105:56;
+ out+='<text x="0" y="'+(base-9)+'" fill="'+color+'" font-size="'+(small?10:12)+'">'+(r?(small?'Mean':'Controls'):(small?'Test':target===carrier?'Carrier':'Test'))+'</text>';
+ let d='';for(let i=0;i<12;i++)d+=(i?'V':'M'+x0+' ')+(base-26*(r?mean(ctrl.map(s=>+s[i])):+target[i]))+'H'+x(i+1);
+ out+='<path d="'+d+'V'+base+'H'+x0+'Z" fill="'+color+'" opacity=".09"/><path d="'+d+'" stroke="'+color+'" fill="none" stroke-width="2.6" stroke-linejoin="round"/>';
+ for(let i=12;i<15;i++)out+='<circle cx="'+x(i+.5)+'" cy="'+(base-13)+'" r="4" fill="'+color+'"/>';
+ }
+ out+=steps.map(i=>'<text x="'+x(i+.5)+'" y="127" class="scopeplottext" text-anchor="middle">'+label(i)+'</text>').join('');
+ out+='<rect x="'+(x(step)+1)+'" y="21" width="'+(dx-2)+'" height="90" rx="4" fill="#ffffff13" stroke="#e3fff6" stroke-width="1.2"/>';
+ $('wave').innerHTML=svg(w,h,out,'Encoded input and fraction of controls high at each step');$('wave').dataset.left=x0/w;$('wave').dataset.width=dx/w
+}
+function chart(){
+ let m=+$('metric').value,v=scores[0].series[m],c=refs[m],tiny=$('chart').clientWidth<430,W=tiny?366:540,H=tiny?218:244,left=44,b=H-27,d=(W-left-14)/14,x=i=>left+i*d,max=Math.max(.00001,...v,...c.map(r=>r.hi))*1.12,y=n=>b-(b-13)*n/max,ids=steps.slice(m===0?1:0);
+ let out='<rect x="'+x(11.5)+'" y="3" width="'+(W-x(11.5))+'" height="'+(b-3)+'" fill="#fff5e7" rx="4"/>';
+ for(let i=0;i<=4;i++){let n=max*i/4;out+='<path d="M'+left+' '+y(n)+'H'+(W-10)+'" stroke="#dce4e7" stroke-dasharray="3 3"/><text x="'+(left-8)+'" y="'+(y(n)+4)+'" fill="#556973" font-size="11" text-anchor="end">'+(m===1?Number(n.toPrecision(2)):Math.round(100*n)+'%')+'</text>'}
+ const pts=(seq,f)=>seq.map(i=>x(i)+','+y(f(i))).join(' ');
+ out+='<polygon fill="#dce6ea" opacity=".8" points="'+pts(ids,i=>c[i].hi)+' '+pts([...ids].reverse(),i=>c[i].lo)+'"/>';
+ for(let r of [1,0]){let f=i=>r?c[i].avg:v[i],col=r?'#cb7621':'#008268';out+='<polyline points="'+pts(ids,f)+'" stroke="'+col+'" fill="none" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="'+(r?'6 3':'0')+'"/>';
+ out+=ids.map(i=>'<circle cx="'+x(i)+'" cy="'+y(f(i))+'" r="'+(step===i?4.8:r?0:3.2)+'" stroke="white" stroke-width="1.2" fill="'+col+'"/>').join('')}
+ out+='<path d="M'+x(step)+' 5V'+b+'" stroke="#375764" stroke-dasharray="2 3"/>'+steps.map(i=>'<text font-family="monospace" x="'+x(i)+'" y="'+(H-7)+'" text-anchor="middle" font-size="11" fill="'+(i>11?'#9b5e17':'#556973')+'">'+label(i)+'</text>').join('');
+ $('chart').innerHTML=svg(W,H,out,names[m]+' versus matched controls');$('chart').dataset.left=(left-d/2)/W;$('chart').dataset.width=d/W;
+ $('read').textContent='Step '+label(step)+'  ·  '+(v[step]==null?'Turnover starts at step 2':'Test '+fmt(v[step],m)+'  /  controls '+fmt(c[step].avg,m));
+}
+function matrix(){
+ const ids=[...new Set(counts.flatMap(v=>Array.from(v[layer].keys())))].sort((a,b)=>a-b);
+ let h='<span></span>'+steps.map(t=>'<span class="lbl '+(t>=12?'probe':'')+'">'+label(t)+'</span>').join('');
+ for(let id of ids){h+='<span>E'+id+'</span>';
+ for(let t of steps){
+ let q=rows[target][t][layer].find(e=>e[0]===id),freq=((counts[t][layer].get(id)||0)-Number(!!q))/ctrl.length;
+ let tip='E'+id+' · step '+label(t)+'\n'+(q?'Selected · size '+fmt(q[1],1):'Unselected')+'\nControls '+pct(freq);
+ h+='<button class="cell '+(q?'on':'')+'" data-t="'+t+'" data-e="'+id+'" data-tip="'+tip+'" aria-label="'+tip+'" '+(q?'':'style="background:hsl(200,23%,'+(96-47*freq)+'%)"')+'></button>'
+ }}
+ $('matrix').innerHTML=h;
+}
+function draw(){
+ $('slider').value=step+1;$('pos').textContent='Step '+(step+1)+' / 15';$('token').textContent='ID '+(step>=12?data.probe:+target[step]?data.one:data.zero);
+ wave();chart();
+ document.querySelectorAll('.cell.active').forEach(b=>b.classList.remove('active'));
+ document.querySelectorAll('.cell[data-t="'+step+'"]').forEach(b=>b.classList.add('active'));
+ $('expert').textContent=focusExpert||('Step '+label(step)+' · selected '+rows[target][step][layer].map(e=>'E'+e[0]).join('  '));
+}
+function pause(){clearInterval(timer);timer=null;$('play').textContent='▶ Replay trace'}
+function seek(i){pause();focusExpert=null;step=Math.max(0,Math.min(i,14));draw()}
+$('play').onclick=()=>{if(timer)return pause();seek(0);$('play').textContent='Ⅱ Pause';timer=setInterval(()=>{step++;draw();if(step===14)pause()},550)};
+$('slider').oninput=e=>seek(+e.target.value-1);
+$('metric').onchange=chart;
+$('layer').onchange=e=>{layer=+e.target.value;focusExpert=null;matrix();draw()};
+$('target').onchange=$('pool').onchange=()=>{focusExpert=null;analyze()};
+$('reset').onclick=()=>load(data,kind);
+for(let id of ['chart','wave'])$(id).onclick=e=>{let r=$(id).getBoundingClientRect();seek(Math.floor(((e.clientX-r.left)/r.width-+$(id).dataset.left)/+$(id).dataset.width))};
+$('matrix').onclick=e=>{let b=e.target.closest('button');if(b){seek(+b.dataset.t);focusExpert=b.dataset.tip.replaceAll('\n',' · ');$('expert').textContent=focusExpert}};
+$('matrix').onpointermove=e=>{let t=$('tip'),b=e.target.closest('button');t.hidden=!b;if(!b)return;t.textContent=b.dataset.tip;t.style.left=Math.max(5,Math.min(innerWidth-237,e.clientX+12))+'px';t.style.top=Math.max(5,e.clientY-94)+'px'};
+$('matrix').onpointerleave=()=>$('tip').hidden=true;
+document.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>{pause();$('err').textContent='';$(b.dataset.open).showModal()});
+document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>b.closest('dialog').close());
+for(let [i,id] of ['orig','swap'].entries())$(id).onclick=()=>{load(sets[i],i);$('source').close()};
+function download(name,body,mime='application/json'){let a=document.createElement('a'),u=URL.createObjectURL(new Blob([body],{type:mime}));a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),15000)}
+$('download').onclick=()=>download('pulse_capture.py',$('collector').textContent,'text/plain');
+$('import').onclick=()=>$('file').click();
+$('file').onchange=async e=>{let f=e.target.files[0];if(!f)return;try{if(f.size>75000000)throw Error('Limit 75 MB');let d=JSON.parse(await f.text());valid(d);load(d,2);$('source').close()}catch(x){$('err').textContent='Capture rejected. '+x.message}finally{e.target.value=''}};
+const base=()=> 'pulse-'+target+'-'+query+'-'+data.zero+'-'+data.one;
+$('csv').onclick=()=>download(base()+'.csv',['source,zero_id,one_id,probe_id,role,sequence_bits,route_turnover,mean_write_size,probe_divergence',...scores.map((r,i)=>[kind===2?'imported':'synthetic',data.zero,data.one,data.probe,i?'control':'test','bits_'+r.sequence,...r.values].join(','))].join('\r\n'),'text/csv');
+$('report').onclick=()=>download(base()+'-report.json',JSON.stringify({schema:'pulse-analysis-1',source:kind===2?'imported-unverified':'synthetic-weights',engine:'Demiurge dq_trace',capture:{...data,series:undefined},target,filter:query,controls:ctrl.length,summary,metricOrder:names,method:$('method').innerText||$('method').textContent,scores},null,2));
+$('raw').onclick=()=>download(base()+'-capture.json',JSON.stringify(data));
+$('target').replaceChildren(opt(carrier,'3-2-1-0 · PULSE'),...patterns.filter(s=>s!==carrier).map(s=>opt(s,group(s))));
+sets.forEach(valid);load(sets[0],0);window.addEventListener('resize',()=>{wave();chart()});
+</script></body></html>
