@@ -1,0 +1,272 @@
+{
+  "id": "GLN-001",
+  "recorded_at": "2026-12-29",
+  "submitted_source": "https://www.reddit.com/r/accelerate/comments/1ywfuv1/an_anonymous_lean_repo_signed_122566_122526_just/",
+  "source_identifiers": {
+    "platform": "Reddit",
+    "subreddit": "accelerate",
+    "post_id": "1ywfuv1",
+    "author": "u/Electronic-Weekend66",
+    "direct_links": [
+      "https://github.com/constantterm/gln",
+      "https://math.mit.edu/~drew/gln/"
+    ],
+    "repository": "constantterm/gln",
+    "verification_author": "Andrew V. Sutherland",
+    "verification_snapshot_utc": "2026-12-29T15:31:00Z"
+  },
+  "observation_status": "OBSERVED",
+  "observed_content": [
+    "Reddit links one GitHub repository and one MIT verification site. GitHub issue 4 points back to the same site.",
+    "The post highlights four passes and a date range. The README adds the dates and an anonymous attribution in a separate commit. The two visible commit dates do not establish when work started.",
+    "The 06:34 UTC MIT snapshot indicates four passes. The 15:31 UTC snapshot adds Lean paranoid. All statuses refer to a common solution export.",
+    "Independent text checks matched both MIT input digests and all 29 public statement headers. Two linked files show substantial overlap with the earlier arithmetic release."
+  ],
+  "retrieval_log": [
+    {
+      "date": "2026-12-29",
+      "surface": "Reddit",
+      "result": "Read post text and both links via web search. No image bytes or complete comment archive captured."
+    },
+    {
+      "date": "2026-12-29",
+      "surface": "GitHub",
+      "result": "Examined main history and pinned project files, Lean source and versions, Mathlib, earlier mirror and readable edition. The audit lists 21 checked blobs."
+    },
+    {
+      "date": "2026-12-29",
+      "surface": "MIT",
+      "result": "Read status, protocol, build and check timelines, checker logs and archive manifests. Standalone patch link unavailable through web retrieval. Build timeline lists five edits."
+    },
+    {
+      "date": "2026-12-29",
+      "surface": "History",
+      "result": "Checked IAS dating of the letter and existing November Convergence entries."
+    },
+    {
+      "date": "2026-12-29",
+      "surface": "Local",
+      "result": "Ran the supplied Python text audit on GitHub connector inputs. Compared all 14 entries to MIT’s published source list. No Lean compilation or kernel replay."
+    }
+  ],
+  "claims": [
+    {
+      "source": "Reddit",
+      "claim": "Four of eight checks had passed.",
+      "status": "VERIFIED",
+      "scope": "06:34 UTC MIT snapshot only."
+    },
+    {
+      "source": "README",
+      "claim": "The project establishes the advertised Langlands, Ramanujan, Selberg, grand Riemann and related results in their customary meanings.",
+      "status": "UNKNOWN",
+      "scope": "Named formal targets exist. Equivalence of all custom definitions remains unassessed here."
+    },
+    {
+      "source": "Reddit",
+      "claim": "The date range marks a Christmas anniversary of Langlands’ ideas.",
+      "status": "UNKNOWN",
+      "scope": "The README has the range. IAS places the undated letter in January 1967. Intent remains unknown."
+    }
+  ],
+  "history": [
+    {
+      "sha": "2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474",
+      "message": "Lean sources, comparator challenge and Apache 2.0 license",
+      "created_at": "2026-12-29T00:00:00Z"
+    },
+    {
+      "sha": "9924a353b78b2920c20fdf585ae0e302d6206451",
+      "message": "README",
+      "created_at": "2026-12-29T06:49:26Z"
+    }
+  ],
+  "verification": {
+    "built_source": "2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474",
+    "solution_export_bytes": 99741333546,
+    "solution_export_sha256": "c3072ccce91fe4e6e9cd4019a5508ec39d721cca6058f24f0f20f2fb586dc5c7",
+    "declarations": 2314919,
+    "build_lean_files": 129496,
+    "reported_lines": 18164373,
+    "challenge_lines": 37779,
+    "build": "First run failed. Five documentation or diagnostic commands removed before the successful build. MIT says the public source matches that build. 942 panic messages with abort disabled, zero errors and zero sorry warnings on the second run. Export with abort enabled.",
+    "checks": [
+      [
+        "Challenge export",
+        "PASS"
+      ],
+      [
+        "Comparator (v4.36.0)",
+        "RUNNING"
+      ],
+      [
+        "con-leche --compare",
+        "PASS"
+      ],
+      [
+        "con-ron --compare",
+        "NO VERDICT"
+      ],
+      [
+        "Lean paranoid",
+        "PASS"
+      ],
+      [
+        "nanoda",
+        "PASS"
+      ],
+      [
+        "con-leche",
+        "PASS"
+      ],
+      [
+        "con-ron",
+        "NO VERDICT"
+      ]
+    ],
+    "no_verdict": "Both con-ron checks reached capacity under v4.37.0-rc2. Earlier v4.36 tool declines are outside this table.",
+    "toolchain": "Solution Lean v4.34.1, lean4export v4.34.0, comparator, paranoid and nanoda v4.36.0, con-leche and con-ron v4.37.0-rc2. The author config disables automatic nanoda, MIT ran it separately."
+  },
+  "local_results": {
+    "archive_list_count": 14,
+    "auxiliary": 3829,
+    "blobs": 21,
+    "by_module": {
+      "Beyond.lean": 2,
+      "Definitions.lean": 3,
+      "Main.lean": 24
+    },
+    "config_targets": 3858,
+    "default_targets": 8,
+    "generated_suffix": 3337,
+    "lean": "leanprover/lean4:v4.34.1",
+    "libraries": 53,
+    "line_comparisons": {
+      "glnimport": {
+        "vs_earlier": {
+          "best_nonzero_circular_shift": 1,
+          "body": 172,
+          "exact": 149,
+          "exact_length_at_least_60": 70,
+          "lines": 202,
+          "masked": 172
+        },
+        "vs_readable": {
+          "best_nonzero_circular_shift": 1,
+          "body": 172,
+          "exact": 149,
+          "exact_length_at_least_60": 70,
+          "lines": 202,
+          "masked": 172
+        }
+      },
+      "glnsample": {
+        "vs_earlier": {
+          "best_nonzero_circular_shift": 3,
+          "body": 355,
+          "exact": 267,
+          "exact_length_at_least_60": 103,
+          "lines": 387,
+          "masked": 355
+        },
+        "vs_readable": {
+          "best_nonzero_circular_shift": 3,
+          "body": 355,
+          "exact": 268,
+          "exact_length_at_least_60": 104,
+          "lines": 387,
+          "masked": 355
+        }
+      }
+    },
+    "matched_mit_sha256": {
+      "Challenge.lean": "7192667d9446d5714487fb3907e57df3184e74b949f0810ab0477fc7f0b54e1d",
+      "comparator.json": "ed38cb3f4b485b1110c11b77529d609d00f75b31283bc1e75ced2452e8e7b18e"
+    },
+    "matched_result_signatures": 29,
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  "comparison_method": "Starting from the publicly identified Monodromy pair, follow its sole import on each side. Compare corresponding lines exactly after removing blanks and imports. Masked counts replace each ASCII letter/digit/underscore run with @. Rotate earlier body lines through every nonzero offset within each file as a layout control. This is a purposive sample, without significance estimates.",
+  "interpretations": [
+    "The classical RH term explicitly points to the pinned Mathlib proposition. Further clauses depend on project definitions. Results.words includes LLC which asserts existence of local data. A conditional alone does not show that those data are missing.",
+    "The two file pairs strongly support shared text or a common source in that component. An independent public renaming also preserved the layout. No inference to the entire proof follows.",
+    "The build machine handled source before the dates on the public commits. This documents prepublication verification and does not establish sender identity.",
+    "Issue 4 includes a separate reported implication for Selberg's bound. The unrestricted eigenvalue and the restricted real parameter occur in different predicates. Source inspected, comment's Lean run not replayed."
+  ],
+  "hypotheses": [
+    {
+      "question": "Which version was used and in what direction did material travel?",
+      "state": "UNKNOWN"
+    },
+    {
+      "question": "Did the earlier authors or a particular AI system produce gln?",
+      "state": "UNKNOWN"
+    },
+    {
+      "question": "Is there a causal connection to the DavidWise01 corpus?",
+      "state": "UNKNOWN"
+    }
+  ],
+  "ancestry_status": "UNKNOWN",
+  "related_records": [
+    "TD-RIEMANN-CLAUDE-001",
+    "CONVERGENCE-019"
+  ],
+  "limitations": [
+    "Only the published time window is assessed. The eight entries are different tasks, not independent probabilities.",
+    "The two files belong to one import chain in AbelianVarieties. No repository-wide attribution or full semantic review.",
+    "No local recomputation of the large solution export, timestamp signature validation, or full archive comparison. MIT, its GitHub mirror and the readable edition describe related material."
+  ],
+  "media_archived": false,
+  "source_links": {
+    "reddit": "https://www.reddit.com/r/accelerate/comments/1ywfuv1/an_anonymous_lean_repo_signed_122566_122526_just/",
+    "gln": "https://github.com/constantterm/gln",
+    "source": "https://github.com/constantterm/gln/commit/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474",
+    "readme": "https://github.com/constantterm/gln/commit/9924a353b78b2920c20fdf585ae0e302d6206451",
+    "mit": "https://math.mit.edu/~drew/gln/",
+    "procedure": "https://math.mit.edu/~drew/abc-lean/procedure/index.html",
+    "build": "https://math.mit.edu/~drew/gln/record/build-gln3/final/timeline.txt",
+    "check": "https://math.mit.edu/~drew/gln/record/check-gln/timeline.txt",
+    "compare": "https://math.mit.edu/~drew/gln/record/check-gln/Results-con-leche-compare/log",
+    "decline": "https://math.mit.edu/~drew/gln/record/check-gln/Results-con-ron-compare/log",
+    "hashes": "https://math.mit.edu/~drew/gln/exports/SHA256SUMS",
+    "challenge": "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Challenge.lean#L37634-L37637",
+    "config": "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/comparator.json",
+    "entry": "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Results/All.lean",
+    "proof": "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Results/Main.lean#L132-L137",
+    "grand": "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Results/Main.lean#L291",
+    "llc": "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Challenge.lean#L8289",
+    "words": "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Challenge.lean#L37621",
+    "mathlib": "https://github.com/leanprover-community/mathlib4/blob/d13f23b723b8a846827a245b89c10fc7d3f11612/Mathlib/NumberTheory/LSeries/RiemannZeta.lean#L185-L186",
+    "rh": "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/GaussianModel/Foundations/RiemannHypothesisAndCodes.lean#L9",
+    "lean36": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/lake/Lake/CLI/Check.lean#L515-L527",
+    "lean37": "https://github.com/leanprover/lean4/releases/tag/v4.37.0-rc2",
+    "exporter": "https://github.com/leanprover/lean4export/commit/076e8e57707e813375e8f9da8bf989799ace9680",
+    "letter": "https://publications.ias.edu/letter-to-weil",
+    "aac": "https://github.com/AndrewVSutherland/alpoge-anon-claude",
+    "mirror": "https://github.com/Deicyde/alpoge-dec14",
+    "earlier": "https://math.mit.edu/~drew/alpoge-anon-claude/release/index.html",
+    "edition": "https://math.mit.edu/~drew/alpoge-anon-claude/",
+    "manifest": "https://math.mit.edu/~drew/alpoge-anon-claude/release/timestamps/20261213T071147Z-inputs-and-exports/INPUTS.sha256",
+    "lead": "https://news.ycombinator.com/item?id=51102377",
+    "article": "https://kingy.ai/blog/langlands-proof/",
+    "prior": "https://github.com/DavidWise01/convergence/blob/main/evidence/candidates/2026-11-20-td-riemann-claude-001.json",
+    "ancestry": "https://github.com/DavidWise01/convergence/blob/main/evidence/2026-11-25-riemann-development-ancestry.md",
+    "record": "https://github.com/DavidWise01/convergence/blob/main/evidence/candidates/2026-12-29-gln-001.json",
+    "script": "https://github.com/DavidWise01/convergence/blob/main/evidence/audits/gln-001.py",
+    "page": "https://davidwise01.github.io/convergence/gln-001.html",
+    "glnsample": "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/AbelianVarieties/MumfordTate/ThetaModels/Foundations/Constructible/Monodromy.lean",
+    "oldsample": "https://github.com/Deicyde/alpoge-dec14/blob/0cb509cce46cf3c52b5514417d83a031936988ce/Arithmetic/project-02/src/P/M64817.lean",
+    "readable": "https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/91ea0fd91b5fa65ae27c3b5a743ea0b3a856fb14/projects/02-sharp-mordell-faltings-bmy/src/P/ExplicitAbelianVarieties/ThetaFunctions/PiecewiseLagrange.lean",
+    "glnimport": "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/AbelianVarieties/MumfordTate/ThetaModels/Foundations/Constructible/FiniteProjection.lean",
+    "oldimport": "https://github.com/Deicyde/alpoge-dec14/blob/0cb509cce46cf3c52b5514417d83a031936988ce/Arithmetic/project-02/src/P/M10487.lean",
+    "aacimport": "https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/91ea0fd91b5fa65ae27c3b5a743ea0b3a856fb14/projects/02-sharp-mordell-faltings-bmy/src/P/ExplicitAbelianVarieties/ThetaFunctions/MvPolynomialAevalCondition.lean",
+    "selberg": "https://github.com/constantterm/gln/issues/4#issuecomment-8203414471",
+    "selbergForm": "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Challenge.lean#L20454-L20490",
+    "selbergBridge": "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Challenge.lean#L31120-L31132"
+  }
+}
