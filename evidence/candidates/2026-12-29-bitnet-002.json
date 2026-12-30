@@ -1,0 +1,673 @@
+{
+  "id": "BITNET-002",
+  "recorded_at": "2026-12-29",
+  "related_records": [
+    "BITNET-001"
+  ],
+  "submitted_source": "https://www.reddit.com/r/LovingOpenSourceAI/comments/1yutnuj/%E8%96%9B%E7%8C%AB_holy_shit_microsoft_actually_wants_to_let/",
+  "source_identifiers": {
+    "follow_up": "Witness-state experiment following BITNET-001",
+    "root0_spec": "06fd4e9e788d61b71e81af218d5fc8f1f6aa24bb",
+    "bitnet": "0b341e582afbf9e1011f24744b554c96a3477eb5"
+  },
+  "observation_status": "VERIFIED",
+  "observed_content": "The verification covers a finite arithmetic test over 27 signed three-trit activation patterns. The Reddit URL is the originating lead for BITNET-001.",
+  "retrieval_log": [
+    {
+      "date": "2026-12-29",
+      "surface": "GitHub",
+      "result": "Read BITNET-001, rechecked ternary-spec/spec.md against the May 28 revision and replayed the prior source checks."
+    },
+    {
+      "date": "2026-12-29",
+      "surface": "Local Python",
+      "result": "Ran exhaustive classification and the enabled and disabled ground gate over all 27 triwords."
+    }
+  ],
+  "claims": [
+    {
+      "status": "VERIFIED",
+      "claim": "Seven inputs sum to zero. Within those, the absolute difference of the outside positions separates three witnesses (1), a middle witness with opposing outside signals (2), and an edge zero with opposing signals (4)."
+    },
+    {
+      "status": "VERIFIED",
+      "claim": "Of the 26 other ternary linear readings paired with the ordinary sum, only left minus right and right minus left allow exact classification."
+    },
+    {
+      "status": "VERIFIED",
+      "claim": "The six possible Q values classify all inputs correctly after combining the two integer sums."
+    }
+  ],
+  "interpretations": [
+    "These are structural labels. A zero between two signals is a necessary witness pattern under the chosen three-position interpretation of spec section 4. It does not assert successful communication. The only resolution output modeled is the explicit ground case from sections 5 and 6.",
+    "Testing an input and synthesizing an output are separate operations. The decoder Q and the gate switch implement a proposed diagnostic. No claim that TL2 implements them."
+  ],
+  "hypotheses": [
+    {
+      "status": "UNKNOWN",
+      "claim": "Whether retaining this distinction helps a trained model on any downstream task."
+    }
+  ],
+  "ancestry_status": "UNKNOWN",
+  "media_archived": false,
+  "limitations": [
+    "Each input is an ordered triple of trits. Each scalar projection uses three coefficients independently chosen from -1, 0, +1 with no bias. All readings are exact integers before any optional reduction. The score is in-sample optimal label recovery per reading, not a learned model score.",
+    "The full signed address is an unrestricted-coefficient comparator. No benchmark, speedup, inference, or ancestry finding."
+  ],
+  "source_links": {
+    "prior": "https://github.com/DavidWise01/convergence/blob/b16741430f474b1eb42eefe317f86aaa185a6e57/evidence/candidates/2026-12-29-bitnet-001.json",
+    "spec": "https://github.com/DavidWise01/ternary-spec/blob/06fd4e9e788d61b71e81af218d5fc8f1f6aa24bb/spec.md",
+    "table": "https://github.com/microsoft/BitNet/blob/0b341e582afbf9e1011f24744b554c96a3477eb5/utils/codegen_tl2.py#L127-L157",
+    "packer": "https://github.com/microsoft/BitNet/blob/0b341e582afbf9e1011f24744b554c96a3477eb5/utils/convert-hf-to-gguf-bitnet.py#L553-L600"
+  },
+  "method": {
+    "script": "evidence/audits/bitnet-002.py",
+    "classes": {
+      "ground": "All three p0",
+      "between": "C = 0 and |L| = |R| = 1",
+      "other": "All remaining inputs"
+    },
+    "measurements": "S=L+C+R, D=L-R, Q=S²+D². Q is even iff C=0. Then Q=2(L²+R²). Q=0 marks ground and Q=4 marks between. Only ground emits p1 when the gate is enabled.",
+    "scoring": "For every distinct reading, count the most frequent class. Sum these counts to get best. Mixed counts readings containing several classes. Scores are counts of correct classifications out of 27."
+  },
+  "results": {
+    "triwords": [
+      {
+        "x": [
+          -1,
+          -1,
+          -1
+        ],
+        "S": -3,
+        "D": 0,
+        "Q": 9,
+        "context": "other",
+        "gate_emits_p1": false
+      },
+      {
+        "x": [
+          -1,
+          -1,
+          0
+        ],
+        "S": -2,
+        "D": -1,
+        "Q": 5,
+        "context": "other",
+        "gate_emits_p1": false
+      },
+      {
+        "x": [
+          -1,
+          -1,
+          1
+        ],
+        "S": -1,
+        "D": -2,
+        "Q": 5,
+        "context": "other",
+        "gate_emits_p1": false
+      },
+      {
+        "x": [
+          -1,
+          0,
+          -1
+        ],
+        "S": -2,
+        "D": 0,
+        "Q": 4,
+        "context": "between",
+        "gate_emits_p1": false
+      },
+      {
+        "x": [
+          -1,
+          0,
+          0
+        ],
+        "S": -1,
+        "D": -1,
+        "Q": 2,
+        "context": "other",
+        "gate_emits_p1": false
+      },
+      {
+        "x": [
+          -1,
+          0,
+          1
+        ],
+        "S": 0,
+        "D": -2,
+        "Q": 4,
+        "context": "between",
+        "gate_emits_p1": false
+      },
+      {
+        "x": [
+          -1,
+          1,
+          -1
+        ],
+        "S": -1,
+        "D": 0,
+        "Q": 1,
+        "context": "other",
+        "gate_emits_p1": false
+      },
+      {
+        "x": [
+          -1,
+          1,
+          0
+        ],
+        "S": 0,
+        "D": -1,
+        "Q": 1,
+        "context": "other",
+        "gate_emits_p1": false
+      },
+      {
+        "x": [
+          -1,
+          1,
+          1
+        ],
+        "S": 1,
+        "D": -2,
+        "Q": 5,
+        "context": "other",
+        "gate_emits_p1": false
+      },
+      {
+        "x": [
+          0,
+          -1,
+          -1
+        ],
+        "S": -2,
+        "D": 1,
+        "Q": 5,
+        "context": "other",
+        "gate_emits_p1": false
+      },
+      {
+        "x": [
+          0,
+          -1,
+          0
+        ],
+        "S": -1,
+        "D": 0,
+        "Q": 1,
+        "context": "other",
+        "gate_emits_p1": false
+      },
+      {
+        "x": [
+          0,
+          -1,
+          1
+        ],
+        "S": 0,
+        "D": -1,
+        "Q": 1,
+        "context": "other",
+        "gate_emits_p1": false
+      },
+      {
+        "x": [
+          0,
+          0,
+          -1
+        ],
+        "S": -1,
+        "D": 1,
+        "Q": 2,
+        "context": "other",
+        "gate_emits_p1": false
+      },
+      {
+        "x": [
+          0,
+          0,
+          0
+        ],
+        "S": 0,
+        "D": 0,
+        "Q": 0,
+        "context": "ground",
+        "gate_emits_p1": true
+      },
+      {
+        "x": [
+          0,
+          0,
+          1
+        ],
+        "S": 1,
+        "D": -1,
+        "Q": 2,
+        "context": "other",
+        "gate_emits_p1": false
+      },
+      {
+        "x": [
+          0,
+          1,
+          -1
+        ],
+        "S": 0,
+        "D": 1,
+        "Q": 1,
+        "context": "other",
+        "gate_emits_p1": false
+      },
+      {
+        "x": [
+          0,
+          1,
+          0
+        ],
+        "S": 1,
+        "D": 0,
+        "Q": 1,
+        "context": "other",
+        "gate_emits_p1": false
+      },
+      {
+        "x": [
+          0,
+          1,
+          1
+        ],
+        "S": 2,
+        "D": -1,
+        "Q": 5,
+        "context": "other",
+        "gate_emits_p1": false
+      },
+      {
+        "x": [
+          1,
+          -1,
+          -1
+        ],
+        "S": -1,
+        "D": 2,
+        "Q": 5,
+        "context": "other",
+        "gate_emits_p1": false
+      },
+      {
+        "x": [
+          1,
+          -1,
+          0
+        ],
+        "S": 0,
+        "D": 1,
+        "Q": 1,
+        "context": "other",
+        "gate_emits_p1": false
+      },
+      {
+        "x": [
+          1,
+          -1,
+          1
+        ],
+        "S": 1,
+        "D": 0,
+        "Q": 1,
+        "context": "other",
+        "gate_emits_p1": false
+      },
+      {
+        "x": [
+          1,
+          0,
+          -1
+        ],
+        "S": 0,
+        "D": 2,
+        "Q": 4,
+        "context": "between",
+        "gate_emits_p1": false
+      },
+      {
+        "x": [
+          1,
+          0,
+          0
+        ],
+        "S": 1,
+        "D": 1,
+        "Q": 2,
+        "context": "other",
+        "gate_emits_p1": false
+      },
+      {
+        "x": [
+          1,
+          0,
+          1
+        ],
+        "S": 2,
+        "D": 0,
+        "Q": 4,
+        "context": "between",
+        "gate_emits_p1": false
+      },
+      {
+        "x": [
+          1,
+          1,
+          -1
+        ],
+        "S": 1,
+        "D": 2,
+        "Q": 5,
+        "context": "other",
+        "gate_emits_p1": false
+      },
+      {
+        "x": [
+          1,
+          1,
+          0
+        ],
+        "S": 2,
+        "D": 1,
+        "Q": 5,
+        "context": "other",
+        "gate_emits_p1": false
+      },
+      {
+        "x": [
+          1,
+          1,
+          1
+        ],
+        "S": 3,
+        "D": 0,
+        "Q": 9,
+        "context": "other",
+        "gate_emits_p1": false
+      }
+    ],
+    "gate_checks": 54,
+    "counts": {
+      "other": 22,
+      "between": 4,
+      "ground": 1
+    },
+    "q_counts": {
+      "0": 1,
+      "1": 8,
+      "2": 4,
+      "4": 4,
+      "5": 8,
+      "9": 2
+    },
+    "ablations": {
+      "sum": {
+        "distinct": 7,
+        "mixed": 3,
+        "best": 22
+      },
+      "sum_and_zero_count": {
+        "distinct": 10,
+        "mixed": 3,
+        "best": 23
+      },
+      "sum_and_center": {
+        "distinct": 15,
+        "mixed": 1,
+        "best": 26
+      },
+      "sum_and_outer_difference": {
+        "distinct": 23,
+        "mixed": 0,
+        "best": 27
+      },
+      "sum_and_absolute_outer_difference": {
+        "distinct": 15,
+        "mixed": 0,
+        "best": 27
+      },
+      "squared_norm": {
+        "distinct": 6,
+        "mixed": 0,
+        "best": 27
+      },
+      "both_reduced_modulo_three": {
+        "distinct": 9,
+        "mixed": 5,
+        "best": 22
+      },
+      "balanced_address": {
+        "distinct": 27,
+        "mixed": 0,
+        "best": 27
+      }
+    },
+    "one_projection_scores": {
+      "22": 27
+    },
+    "two_projection_scores": {
+      "22": 159,
+      "24": 96,
+      "25": 32,
+      "26": 48,
+      "27": 16
+    },
+    "perfect_pairs": [
+      [
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          -1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1
+        ]
+      ],
+      [
+        [
+          -1,
+          -1,
+          1
+        ],
+        [
+          -1,
+          0,
+          -1
+        ]
+      ],
+      [
+        [
+          -1,
+          -1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          -1,
+          0,
+          -1
+        ],
+        [
+          -1,
+          1,
+          1
+        ]
+      ],
+      [
+        [
+          -1,
+          0,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1
+        ]
+      ],
+      [
+        [
+          -1,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1
+        ]
+      ],
+      [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          -1,
+          1,
+          -1
+        ]
+      ],
+      [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          -1,
+          1
+        ]
+      ],
+      [
+        [
+          -1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      [
+        [
+          -1,
+          1,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1
+        ]
+      ],
+      [
+        [
+          -1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          -1,
+          -1
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          1,
+          0,
+          -1
+        ]
+      ],
+      [
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          -1
+        ]
+      ]
+    ],
+    "partners_of_sum": [
+      [
+        -1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        -1
+      ]
+    ]
+  }
+}

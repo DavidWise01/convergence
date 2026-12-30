@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Seven ways to make zero · BITNET-002</title>
+<style>
+:root{color-scheme:dark;--m:#95efce;--g:#ffc885;--a:#b8ccde}*{box-sizing:border-box}body{margin:0;background:#0c131e;color:#f7f5ed;font:16px/1.6 system-ui,sans-serif}main{max-width:950px;margin:auto;padding:36px 5% 60px}a{color:var(--m);text-underline-offset:4px}h1,h2,p{margin:0}h1{font-size:clamp(38px,7vw,76px);letter-spacing:-.055em;line-height:1.07;margin:32px 0 16px}h2{font-size:24px;letter-spacing:-.04em;line-height:1.2;margin:35px 0 14px}p{margin-bottom:15px}.lead{font-size:19px;max-width:690px}.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}nav,small,.mono,button,code{font:13px/1.5 ui-monospace,monospace;color:var(--a)}code{color:var(--g);font-size:1em}article{margin:26px 0 18px;background:#142131;border:1px solid #304457;border-radius:18px;padding:clamp(14px,3vw,27px)}button{cursor:pointer;padding:9px 14px;border:1px solid #40576e;border-radius:8px;background:#1a2a3d;color:#ecf3fe}button:hover,button:focus-visible{outline:2px solid #fff}button[aria-pressed=true]{color:#092824;background:var(--m);border-color:var(--m)}.trits,.numbers{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;text-align:center;margin:20px 0}.trits div{display:grid;gap:5px;grid-template-columns:repeat(3,1fr)}.trits span{grid-column:1/-1;text-transform:uppercase;letter-spacing:.12em;font:12px/2 monospace;color:var(--a)}.trits button{padding:12px 0;font-size:19px}.numbers{border-block:1px solid #344456;padding:18px 0}.numbers b{display:block;font:500 33px/1.2 monospace}.numbers small{font-size:12px}.picks{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0}.picks button{padding:8px 10px}#role{font-size:20px;color:var(--m);letter-spacing:-.02em}#emit{color:var(--g)}#desc{margin:10px 0 2px;color:#d8e1ea}input{accent-color:var(--m);width:17px;height:17px;vertical-align:middle}label{cursor:pointer}table{width:100%;border-collapse:collapse;margin-bottom:16px}td,th{text-align:left;padding:11px 6px;border-bottom:1px solid #2c3e51}th{font-size:13px;color:var(--a)}td:last-child,th:last-child{text-align:right}b{color:var(--m)}details{padding:14px 0}summary{cursor:pointer;color:var(--m)}footer{margin-top:24px;padding-top:18px;border-top:1px solid #344456}footer a{margin-right:16px;display:inline-block}#strip{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin:14px 0}#strip button{padding:10px 0;font-size:14px}#strip span{display:block;font-size:11px;opacity:.85;margin-top:3px}@media(max-width:570px){.trits,.numbers{gap:6px}.trits button{font-size:16px}.trits div{gap:3px}#strip{grid-template-columns:repeat(4,1fr)}td,th{font-size:12px}.picks button{font-size:12px}main{padding:24px 4% 36px}.lead{font-size:17px}.numbers small{font-size:11px}}
+</style></head><body><main><nav class="bar"><a href="bitnet-001.html">← BITNET-001 / 13 pairs and a zero</a><span>CONVERGENCE · BITNET-002</span></nav>
+<h1>Seven ways to make zero</h1><p class="lead">A sum of zero can mean three witnesses, two opposite signals around a witness, or cancellation with zero at an edge. A second measurement tells those cases apart.</p>
+<article><div class="bar"><small>TRIWORD · SELECT ONE VALUE PER POSITION</small><label><input type="checkbox" id="gate" checked> Enable resolution gate</label></div>
+<div id="trits" class="trits"></div>
+<div class="numbers"><div><small>S · L + C + R</small><b id="sum"></b></div><div><small>D · L − R</small><b id="diff"></b></div><div><small>Q · S² + D²</small><b id="norm"></b></div></div>
+<div aria-live="polite"><div class="bar"><strong id="role"></strong><span id="emit" class="mono"></span></div><p id="desc"></p></div>
+<div class="picks"><button id="flip">Flip signs</button><button id="mirror">Exchange L / R</button><button id="next">Next triword →</button></div>
+<small>ALL SEVEN ZERO SUMS · − AND + DENOTE −1 AND +1</small><div id="strip"></div></article>
+<p>The switch applies only the three-witness rule <code>000|1</code>. The other labels describe where the zeros are. No general output is assigned to the remaining inputs.</p>
+<h2>What the extra reading buys</h2>
+<p>The sum <code>S</code> measures the net signal. The difference <code>D</code> compares the two outside positions. Among zero sums, <code>|D|</code> takes exactly three values.</p>
+<table><thead><tr><th>Example (L, C, R)</th><th>|D|</th><th>What survives</th><th>Cases</th></tr></thead><tbody><tr><td>(0, 0, 0)</td><td>0</td><td>Three witnesses</td><td>1</td></tr><tr><td>(0, −1, +1)</td><td>1</td><td>Zero at an edge</td><td>4</td></tr><tr><td>(−1, 0, +1)</td><td>2</td><td>Witness between signals</td><td>2</td></tr></tbody></table>
+<p>Keeping the center alone still leaves <code>(0,0,0)</code> and <code>(−1,0,+1)</code> tied at S = C = 0. One extra yes/no flag cannot separate three classes within that group. A single trit holding <code>|D|</code> can.</p>
+<h2>A rule for all 27 inputs</h2>
+<p>I introduced the diagnostic <code>Q = S² + D²</code>. Because Q has the same parity as <code>S + D = 2L + C</code>, an odd Q means the center is a signal. When the center is zero, Q reduces to <code>2(L² + R²)</code>. It counts twice the number of active outside positions.</p>
+<table><thead><tr><th>Q</th><th>Interpretation</th><th>Inputs</th></tr></thead><tbody><tr><td>0</td><td>All zero · eligible for gated p1</td><td>1</td></tr><tr><td>2</td><td>Zero center · one active neighbor</td><td>4</td></tr><tr><td>4</td><td>Zero center · two active neighbors</td><td>4</td></tr><tr><td>1, 5, 9</td><td>Nonzero center</td><td>18</td></tr></tbody></table>
+<h2>How much information is necessary?</h2>
+<p>I assigned three labels from the input itself. One triword is all zero, four have a zero between two signals of either sign, and 22 are other. For each measurement, I counted the best possible classification by assigning the most frequent label to each distinct reading. Always predicting “other” already scores 22/27.</p>
+<table><thead><tr><th>Information retained</th><th>Distinct readings</th><th>Best correct</th></tr></thead><tbody><tr><td>Sum alone</td><td>7</td><td>22/27</td></tr><tr><td>Sum and zero count</td><td>10</td><td>23/27</td></tr><tr><td>Sum and center value</td><td>15</td><td>26/27</td></tr><tr><td>Sum and outer difference</td><td>23</td><td><b>27/27</b></td></tr><tr><td>Sum and absolute difference</td><td>15</td><td><b>27/27</b></td></tr><tr><td>Q alone after both readings</td><td>6</td><td><b>27/27</b></td></tr><tr><td>Both readings reduced modulo 3</td><td>9</td><td>22/27</td></tr><tr><td>Full 9:3:1 address</td><td>27</td><td><b>27/27</b></td></tr></tbody></table>
+<p>All 27 individual ternary weight vectors scored 22/27 at best. Of 351 distinct unordered pairs, 16 separated all three classes perfectly. Fixing the first vector at (+1,+1,+1) left only (+1,0,−1) and its negative. They are the same comparison with opposite orientation.</p>
+<details><summary>Inspect all 27 triwords</summary><table><thead><tr><th>Pick</th><th>S</th><th>D</th><th>Q</th><th>Input class</th></tr></thead><tbody id="list"></tbody></table></details>
+<h2>Where BitNet fits</h2><p>The two weight triples map to TL2 indices 13 and 8. The packed indices describe weights. Here the triword supplies the activations. Ordinary addition and subtraction give the two readings. The decoder and gate are extra logic designed for this experiment.</p>
+<p>A full 9:3:1 address already preserves the input. Two readings are necessary only under the single-output ternary projection restriction tested here. If the raw trits are available, testing them directly is simpler. The measurements establish recoverability of a specified pattern, without implying that a trained model uses it or benefits from it.</p>
+<footer><small>29 DEC 2026 · FINITE ENUMERATION</small><br><a href="https://github.com/DavidWise01/ternary-spec/blob/06fd4e9e788d61b71e81af218d5fc8f1f6aa24bb/spec.md">ROOT0 specification</a><a href="https://github.com/microsoft/BitNet/blob/0b341e582afbf9e1011f24744b554c96a3477eb5/utils/codegen_tl2.py#L127-L157">TL2 arithmetic</a><a href="https://github.com/DavidWise01/convergence/blob/main/evidence/audits/bitnet-002.py">Python audit</a><a href="https://github.com/DavidWise01/convergence/blob/main/evidence/candidates/2026-12-29-bitnet-002.json">All results</a></footer>
+</main><script>
+const $=id=>document.getElementById(id),words=[],fmt=v=>v<0?'−':v?'+':'0',num=v=>v<0?'−1':v?'+1':'0';
+let chosen=13;
+for(let a=-1;a<=1;a++)for(let b=-1;b<=1;b++)for(let c=-1;c<=1;c++)words.push([a,b,c]);
+function read([l,c,r]){
+ let s=l+c+r,d=l-r,q=s*s+d*d;
+ return {s,d,q,role:q===0?'Three witnesses':q===4?'Witness between signals':'Other'};
+}
+function choose(i){
+ chosen=i;const x=words[i],{s,d,q,role}=read(x);
+ $('sum').textContent=s;$('diff').textContent=d;$('norm').textContent=q;
+ $('role').textContent=role;$('emit').textContent=!$('gate').checked?'Gate off':q===0?'000|1 → p1':'No three-witness emission';
+ $('desc').textContent=(q===0?'All three inputs are p0. The arithmetic sum stays zero even when the gate emits p1.':q===4?(s===0?'Opposite signals cancel, but both outer positions are active.':'Both outer positions carry the same sign around p0.'):q===2?'Only one outer signal is present.':s===0?'The zero sits at an edge. The center carries a signal.':'The center carries a signal, so Q is odd.');
+ document.querySelectorAll('[data-pos]').forEach(b=>b.setAttribute('aria-pressed',x[+b.dataset.pos]===+b.dataset.v));
+ document.querySelectorAll('[data-idx]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.idx===i));
+}
+['Left','Center','Right'].forEach((name,j)=>{
+ let box=document.createElement('div');box.innerHTML='<span>'+name+'</span>';
+ for(let v of [-1,0,1]){let b=document.createElement('button');b.dataset.pos=j;b.dataset.v=v;b.textContent=num(v);b.setAttribute('aria-label',name+' '+num(v));b.onclick=()=>choose(chosen+(v-words[chosen][j])*[9,3,1][j]);box.append(b)}
+ $('trits').append(box)
+});
+words.forEach((x,i)=>{
+ const {s,d,q,role}=read(x),t=x.map(fmt).join(' ');
+ if(!s)$('strip').insertAdjacentHTML('beforeend','<button data-idx="'+i+'">'+t+'<span>|D| = '+Math.abs(d)+'</span></button>');
+ $('list').insertAdjacentHTML('beforeend','<tr><td><button data-idx="'+i+'">'+t+'</button></td><td>'+s+'</td><td>'+d+'</td><td>'+q+'</td><td>'+role+'</td></tr>');
+});
+document.querySelectorAll('[data-idx]').forEach(b=>b.onclick=()=>{choose(+b.dataset.idx);if(b.closest('table'))$('trits').scrollIntoView({block:'center'})});
+$('gate').onchange=()=>choose(chosen);$('flip').onclick=()=>choose(26-chosen);$('mirror').onclick=()=>choose(chosen-8*read(words[chosen]).d);$('next').onclick=()=>choose((chosen+1)%27);choose(13);
+</script></body></html>
