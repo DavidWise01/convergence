@@ -1,0 +1,760 @@
+{
+  "id": "GLN-001A",
+  "recorded_at": "2026-12-29",
+  "submitted_source": "https://www.reddit.com/r/accelerate/comments/1ywfuv1/an_anonymous_lean_repo_signed_122566_122526_just/",
+  "source_identifiers": {
+    "repository": "constantterm/gln",
+    "reddit_post_id": "1ywfuv1",
+    "source": "2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474",
+    "head": "9924a353b78b2920c20fdf585ae0e302d6206451",
+    "git_verification": {
+      "source": "unsigned",
+      "readme": "unsigned"
+    }
+  },
+  "observation_status": "OBSERVED",
+  "observed_content": [
+    "The source commit has no parent. Its successor adds only README.md. GitHub reports both commits as unsigned. The Christmas range is README text.",
+    "All nested paths are Lean files. Challenge.lean is separate at the root. The three largest directories hold 94,421 modules in total.",
+    "The source map follows the code from the planar crossing predicate through charged bits, theta codes and the Weil bound, and traces separate existence and bijection obligations in the Langlands statements."
+  ],
+  "retrieval_log": [
+    {
+      "date": "2026-12-29",
+      "surface": "GitHub Git data API",
+      "result": "Split large recursive tree requests by subtree. Reconstructed both Git tree IDs from all file paths and blob IDs. Direct Git clone access was unavailable."
+    },
+    {
+      "date": "2026-12-29",
+      "surface": "GitHub file API and local Python audit",
+      "result": "Compared sizes and blob IDs before analysis. Scanned 603 selected modules plus root challenge and build settings. Local audit used connector data in place of the script’s Git checkout reader."
+    },
+    {
+      "date": "2026-12-29",
+      "surface": "I13-H1.1",
+      "result": "Read the Fibonacci 13 evaluator to check how two four-bit inputs are placed into the high and low halves of a byte."
+    }
+  ],
+  "claims": [
+    {
+      "claim": "The pinned source tree and README-only successor are completely enumerated.",
+      "state": "VERIFIED"
+    },
+    {
+      "claim": "The project establishes the full standard mathematical claims.",
+      "state": "UNKNOWN"
+    }
+  ],
+  "hypotheses": [
+    {
+      "question": "Is there a causal relationship with I-13?",
+      "state": "UNKNOWN"
+    }
+  ],
+  "interpretations": [
+    "Binary specialization in left-to-right order gives 0, 5, A and F. Applying the predicate separately to two nibbles before packing is our illustration. The source defines no such I-13 operation.",
+    "The grouping of conditions inside the Langlands datum makes the existence proof particularly important. An explicit existence result appears in the inspected source. No conclusion about circularity follows from the definition alone."
+  ],
+  "ancestry_status": "UNKNOWN",
+  "related_records": [
+    "GLN-001",
+    "TD-RIEMANN-CLAUDE-001"
+  ],
+  "limitations": [
+    "All paths and blob identifiers enumerated. Git tree IDs authenticate the correspondence to the recorded tree, without establishing author identity. Body scans are limited to the specified sample. Only selected passages were studied in detail.",
+    "Lexical checks use whole tokens for the names listed and a narrow pattern for proof placeholders and selected commands. These cannot establish authorship or proof validity.",
+    "Source traces are selected references including Lean typeclass instances. No compiler-generated dependency graph or independent kernel rerun. The binary example tests a definition only."
+  ],
+  "media_archived": false,
+  "source_links": {
+    "root": "https://github.com/constantterm/gln",
+    "source": "https://github.com/constantterm/gln/commit/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474",
+    "readme": "https://github.com/constantterm/gln/commit/9924a353b78b2920c20fdf585ae0e302d6206451",
+    "post": "https://www.reddit.com/r/accelerate/comments/1ywfuv1/an_anonymous_lean_repo_signed_122566_122526_just/",
+    "main": "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Results/Main.lean",
+    "challenge": "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Challenge.lean",
+    "targets": "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/lakefile.toml#L1227-L1273",
+    "all": "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Results/All.lean",
+    "i13": "https://github.com/DavidWise01/I13-H1.1/blob/96c2d3231fb28f871909f033d7f1976eed07a227/docs/fibonacci-13.js#L30-L39",
+    "prior": "https://davidwise01.github.io/convergence/gln-001.html",
+    "mit": "https://math.mit.edu/~drew/gln/",
+    "mathlib": "https://github.com/leanprover-community/mathlib4/blob/d13f23b723b8a846827a245b89c10fc7d3f11612/Mathlib/NumberTheory/LSeries/RiemannZeta.lean#L185-L186",
+    "page": "https://davidwise01.github.io/convergence/gln-001a.html",
+    "script": "https://github.com/DavidWise01/convergence/blob/main/evidence/audits/gln-001a.py",
+    "record": "https://github.com/DavidWise01/convergence/blob/main/evidence/candidates/2026-12-29-gln-001a.json",
+    "where": "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Results/Main.lean#L132-L137",
+    "wrapper": "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/GaussianModel/Foundations/RiemannHypothesisAndCodes.lean#L9",
+    "classical": "https://github.com/leanprover-community/mathlib4/blob/d13f23b723b8a846827a245b89c10fc7d3f11612/Mathlib/NumberTheory/LSeries/RiemannZeta.lean#L185-L186"
+  },
+  "source_traces": {
+    "crossing_and_riemann": [
+      [
+        "Start with four positions",
+        "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/GaussianModel/Foundations/PlanarCrossing/Defs.lean#L20",
+        "crossing returns 1 exactly when opposite positions agree. The separate Seed.Claim at line 39 denies a particular asymptotic approximation by small families of thin functions."
+      ],
+      [
+        "Prove the seed claim",
+        "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/GaussianModel/Foundations/PlanarCrossing/Main.lean#L17",
+        "Seed.claim combines results on trees, graph cuts, drawing, circuits, sorting networks, packing and surfaces. It is a theorem in this file."
+      ],
+      [
+        "From the seed to a cost measure",
+        "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/GaussianModel/Foundations/CostComplexityMeasures/Main.lean#L26",
+        "The construction uses a lower bound for swapping arrays, a merging result and a batching result to obtain a family of complexity measures."
+      ],
+      [
+        "From volumes to a cube model",
+        "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/GaussianModel/Foundations/Cube/Main.lean#L8",
+        "The cube argument uses the cost family, a hyperfilter and factorial growth to obtain an initial charged-bit model."
+      ],
+      [
+        "Define a local gate",
+        "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/GaussianModel/Foundations/ChargedBits/Defs.lean#L10",
+        "A gate permutes Boolean assignments. It leaves positions outside its support unchanged. Outputs inside the support depend only on inputs inside it. The Charges structure also specifies how permutations act and how real weights pair."
+      ],
+      [
+        "Supply the models",
+        "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/GaussianModel/Foundations/ChargedBits/Main.lean#L144",
+        "Two Lean instances move from the initial model to a model with swaps and then to the charged-bit model used in the next construction."
+      ],
+      [
+        "Build codes on flows",
+        "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/GaussianModel/Foundations/Theta/Main.lean#L33",
+        "At each nonzero level the construction obtains a flow and a code with continuity and faithfulness properties. Here a code is a mathematical family of subobjects indexed by a group."
+      ],
+      [
+        "Prove a Weil inequality",
+        "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/GaussianModel/Foundations/Orbits/Main.lean#L11",
+        "A separate argument uses codes, curves and graphs to provide CodesGiveWeil. This is a second input to the theta argument."
+      ],
+      [
+        "Combine both inputs",
+        "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/GaussianModel/Foundations/Theta/Main.lean#L46",
+        "Theta.weilBound calls the code construction and uses the inequality for independent primes to obtain a bound for a number field."
+      ],
+      [
+        "Join the pieces",
+        "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/GaussianModel/Foundations/Assembly/RiemannHypothesis.lean#L14",
+        "This file supplies instances for the initial charged-bit model and curves with graphs. Join.weilBound invokes the theta result."
+      ],
+      [
+        "Specialize to the rationals",
+        "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/GaussianModel/Foundations/Hecke/Main.lean#L16",
+        "WeilBound.zeta applies a result about the trivial Hecke character over the rational numbers."
+      ],
+      [
+        "Reach the classical statement",
+        "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/GaussianModel/Foundations/Hecke/Zeta.lean#L33",
+        "The zeta argument starts with a bound on the real part of a zero. Its target is the root-level RiemannHypothesis from Mathlib."
+      ]
+    ],
+    "langlands": [
+      [
+        "Start at the advertised result",
+        "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Results/Main.lean#L157-L168",
+        "The cusp-form theorem packages several results. One is AllSums.Groups. It also invokes a separate theorem on transfers."
+      ],
+      [
+        "Read what Groups demands",
+        "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Challenge.lean#L32671-L32674",
+        "The first clause requires a compact datum satisfying IsLanglands. Further clauses quantify over such data and number fields. Existence is an explicit obligation."
+      ],
+      [
+        "Open the bundled laws",
+        "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Challenge.lean#L9876-L9890",
+        "IsLanglands requires Laws. Those laws include parameters in both directions, uniqueness and a completed-function clause that places its zeros on the critical line. Invoking this definition alone would leave that work outstanding."
+      ],
+      [
+        "Locate the existence argument",
+        "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Results/AllFields/Covers/Main.lean#L14-L23",
+        "AllSums.groups extracts a datum from langlandsGroupDefinitionsAgree_holds. It uses given for the remaining fieldwise results."
+      ],
+      [
+        "Trace the comparison",
+        "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Results/Clauses/AutomorphicForms/LanglandsParameters/Main.lean#L27-L38",
+        "The comparison uses a separate group model and Collection.Top.transfers. It constructs a datum and applies the comparison laws. This is where the existence obligation moves upstream."
+      ],
+      [
+        "Inspect the transfer of laws",
+        "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Results/Clauses/AutomorphicForms/LanglandsParameters/ComparisonLaws.lean#L49-L80",
+        "The proof assumes the earlier model’s laws. Near the end it obtains the completion and zero condition from an infinity comparison. Checking that earlier model is a deeper mathematical task."
+      ],
+      [
+        "Inspect the first bijection",
+        "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Results/Clauses/AutomorphicForms/LanglandsParameters/ConjugacyClassBijection.lean#L53-L66",
+        "This step constructs an equivalence for unitary isobaric sums of fixed rank. It uses attached representations and compares their classes."
+      ],
+      [
+        "Extend beyond the unitary case",
+        "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Results/AllFields/Covers/CharacterOfSum.lean#L112-L171",
+        "The s_core argument takes globalCorrespondence, decomposes a sum into twists, builds representations using blocks, then uses traces and injectivity to identify the input."
+      ],
+      [
+        "Check what survives the translation",
+        "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Challenge.lean#L32586-L32595",
+        "The target distinguishes classes up to conjugacy and relates irreducibility to a single cusp form. Its Frobenius clause uses agreement outside a finite exceptional set."
+      ],
+      [
+        "Return to families",
+        "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Results/AllFields/Covers/Families.lean#L18-L33",
+        "The argument uses the bijection to address uniqueness on the form side and conjugacy on the representation side. These are different notions of sameness."
+      ]
+    ]
+  },
+  "analysis": {
+    "source_commit": "2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474",
+    "head": "9924a353b78b2920c20fdf585ae0e302d6206451",
+    "source_tree": "0a52ca90451ff40e1a237eeb4a4ab5fe500da6d0",
+    "readme_tree": "67b01c7c25b2ab0d38bded4db7c131a31dd541ce",
+    "source_files": 129502,
+    "source_bytes": 1238087664,
+    "nested_directories": 16079,
+    "modules": 129496,
+    "unique_module_blobs": 129484,
+    "duplicate_groups": [
+      5,
+      5,
+      4,
+      2
+    ],
+    "root_files": [
+      "Challenge.lean",
+      "LICENSE",
+      "comparator.json",
+      "lake-manifest.json",
+      "lakefile.toml",
+      "lean-toolchain"
+    ],
+    "inventory": [
+      {
+        "name": "AnabelianGeometry",
+        "count": 42847,
+        "size": 282709489,
+        "branches": {
+          "Foundations": 16885,
+          "AbsoluteGrothendieckConjecture": 11189,
+          "ProPGrothendieckConjecture": 7438,
+          "AtEveryPrime": 3274,
+          "ProPReciprocityLaw": 952,
+          "TeichmullerForms": 739,
+          "GrothendieckTeichmuller": 669,
+          "ReciprocityLaw": 568,
+          "CoveringTowers": 513,
+          "PadicSection": 233,
+          "SectionConjecture": 145,
+          "HilbertianFields": 122,
+          "RiemannExistence": 88,
+          "TameKummerData": 32
+        }
+      },
+      {
+        "name": "GaussianModel",
+        "count": 26908,
+        "size": 253295797,
+        "branches": {
+          "FormsAsCovers": 5970,
+          "SteinbergRankThree": 3443,
+          "RankTwo": 3303,
+          "SteinbergForms": 3274,
+          "Foundations": 2161,
+          "AllRanks": 1204,
+          "Ramanujan": 1142,
+          "FiniteCovers": 990,
+          "QuaternionForms": 874,
+          "MaassForms": 843,
+          "RationalPoints": 759,
+          "ArthurParameters": 724,
+          "Varieties": 576,
+          "Cohomology": 439,
+          "Arakelov": 363,
+          "AbcAndZeta": 341,
+          "TensorProducts": 284,
+          "LanglandsGroup": 192,
+          "Corollaries": 25,
+          "(direct files)": 1
+        }
+      },
+      {
+        "name": "ArtinConjecture",
+        "count": 24666,
+        "size": 190067973,
+        "branches": {
+          "GaloisFields": 11867,
+          "AllFields": 4579,
+          "SolubleLayers": 4150,
+          "AllFieldsProofs": 4070
+        }
+      },
+      {
+        "name": "AutomorphicForms",
+        "count": 7839,
+        "size": 47335685,
+        "branches": {
+          "GeneralLinear": 7533,
+          "UnramifiedPlaces": 236,
+          "EigenvalueOneQuarter": 70
+        }
+      },
+      {
+        "name": "Functoriality",
+        "count": 6318,
+        "size": 169909526,
+        "branches": {
+          "SmallRank": 5389,
+          "Statements": 681,
+          "TensorProducts": 126,
+          "AdmissibleClasses": 64,
+          "Icosahedral": 32,
+          "AllFields": 14,
+          "ClassesOfFields": 7,
+          "Bridges": 5
+        }
+      },
+      {
+        "name": "AbcConjecture",
+        "count": 5183,
+        "size": 39084914,
+        "branches": {
+          "NumberFields": 3080,
+          "Foundations": 2039,
+          "Preliminaries": 62,
+          "SerreUniformity": 2
+        }
+      },
+      {
+        "name": "Reciprocity",
+        "count": 5016,
+        "size": 104436551,
+        "branches": {
+          "RegularWeight": 2210,
+          "FontaineMazur": 2177,
+          "AllWeights": 512,
+          "LocalLanglands": 117
+        }
+      },
+      {
+        "name": "AlgebraicGeometry",
+        "count": 2747,
+        "size": 76509893,
+        "branches": {
+          "CurvesAndAbelianSchemes": 2182,
+          "Resolution": 498,
+          "Flattening": 58,
+          "BlowUps": 9
+        }
+      },
+      {
+        "name": "AbelianVarieties",
+        "count": 2470,
+        "size": 25427217,
+        "branches": {
+          "PadicPeriodBound": 1132,
+          "MumfordTate": 637,
+          "ThetaFunctions": 240,
+          "IsogenyEstimate": 197,
+          "UniformBounds": 128,
+          "EffectiveTheta": 92,
+          "EllipticCurves": 27,
+          "ThetaHeight": 9,
+          "ThetaSpan": 8
+        }
+      },
+      {
+        "name": "Results",
+        "count": 1742,
+        "size": 13260407,
+        "branches": {
+          "Clauses": 966,
+          "AllFields": 770,
+          "(direct files)": 4,
+          "Fronts": 2
+        }
+      },
+      {
+        "name": "Motives",
+        "count": 1235,
+        "size": 11116054,
+        "branches": {
+          "AbelianVarieties": 1187,
+          "WeilConjectures": 37,
+          "Shtukas": 9,
+          "SquareRootCancellation": 1,
+          "Weights": 1
+        }
+      },
+      {
+        "name": "ZilberPink",
+        "count": 939,
+        "size": 10291410,
+        "branches": {
+          "Siegel": 378,
+          "SiegelEffective": 149,
+          "ModularCurves": 128,
+          "Modular": 63,
+          "MumfordTateComplexity": 51,
+          "ModularCurvesEffective": 38,
+          "ModularEffective": 36,
+          "Shimura": 35,
+          "Khovanskii": 15,
+          "ShimuraEffective": 14,
+          "UniversalFamily": 14,
+          "ModularTori": 5,
+          "Tori": 5,
+          "EllipticPowers": 4,
+          "AbelianType": 2,
+          "UniversalFamilyEffective": 2
+        }
+      },
+      {
+        "name": "ForMathlib",
+        "count": 767,
+        "size": 5885599,
+        "branches": {
+          "NumberTheory": 194,
+          "Analysis": 47,
+          "LinearAlgebra": 47,
+          "NumberField": 37,
+          "Valuation": 33,
+          "Elimination": 31,
+          "Modular": 26,
+          "Algebra": 24,
+          "Polynomial": 24,
+          "Lie": 22,
+          "CommutativeAlgebra": 20,
+          "Complex": 20,
+          "LFunction": 17,
+          "Field": 16,
+          "Combinatorics": 15,
+          "ValuedLattice": 14,
+          "Probability": 13,
+          "Circuit": 12,
+          "WittJet": 12,
+          "(direct files)": 11,
+          "CatZeroCone": 10,
+          "Compatibility02": 9,
+          "GroupTheory": 9,
+          "Height": 8,
+          "Compatibility": 7,
+          "Operators": 7,
+          "Calculus": 6,
+          "Curve": 6,
+          "RepresentationTheory": 6,
+          "AsymptoticSpectrum": 5,
+          "Group": 5,
+          "PowerSeries": 5,
+          "Topology": 5,
+          "Derivation": 4,
+          "Entropy": 4,
+          "Growth": 4,
+          "LaurentSeries": 4,
+          "Computability": 3,
+          "GeometryOfNumbers": 3,
+          "AlgebraicTopology": 2,
+          "Arithmetic": 2,
+          "Birational": 2,
+          "Convex": 2,
+          "Elliptic": 2,
+          "Padic": 2,
+          "Representation": 2,
+          "WittVector": 2,
+          "AlgebraicGeometry": 1,
+          "ClassField": 1,
+          "FieldTheory": 1,
+          "Hermitian": 1,
+          "Lattices": 1,
+          "Projective": 1
+        }
+      },
+      {
+        "name": "PCurvature",
+        "count": 659,
+        "size": 4431428,
+        "branches": {
+          "Hull": 144,
+          "GrothendieckKatz": 69,
+          "Units": 69,
+          "ZeroEstimate": 67,
+          "Frobenius": 63,
+          "ConjugateConnections": 46,
+          "Monodromy": 38,
+          "TraceFormula": 33,
+          "AbelianIntegrals": 15,
+          "KatzTheorems": 15,
+          "Basic": 14,
+          "VectorBundles": 14,
+          "GaussianExtension": 10,
+          "UniversalBoxes": 10,
+          "StepanovMethod": 9,
+          "ReductionToIrreducible": 7,
+          "DifferentialEquations": 6,
+          "TameSystems": 6,
+          "Germs": 5,
+          "(direct files)": 4,
+          "Cusps": 4,
+          "EquivalentForms": 4,
+          "RiemannHilbert": 4,
+          "CircleEstimates": 2,
+          "Statement": 1
+        }
+      },
+      {
+        "name": "PadicHodgeTheory",
+        "count": 160,
+        "size": 2069280,
+        "branches": {
+          "DeRham": 108,
+          "PeriodRings": 52
+        }
+      }
+    ],
+    "default_targets": {
+      "Top": "AbcConjecture/Foundations/JetTheory/Bands/BandFibers/Fiber.lean",
+      "Top2": "GaussianModel/FormsAsCovers/MainTheorem/MainTheorem/PlacesAndLift.lean",
+      "Top3": "GaussianModel/FormsAsCovers/MainTheorem/MainTheorem/TermEstimates.lean",
+      "Top4": "AbcConjecture/Foundations/WittJets/ExactJets/StepFunctionDensity/GeometricGrid.lean",
+      "Top5": "Results/Main.lean",
+      "Top6": "Results/Definitions.lean",
+      "Top7": "Results/Beyond.lean",
+      "Top8": "Results/All.lean"
+    },
+    "results": [
+      {
+        "name": "words",
+        "file": "Results/Main.lean",
+        "line": 111,
+        "challenge": 37621
+      },
+      {
+        "name": "cusp_forms_are_covers",
+        "file": "Results/Main.lean",
+        "line": 122,
+        "challenge": 37627
+      },
+      {
+        "name": "ramanujan_selberg",
+        "file": "Results/Main.lean",
+        "line": 127,
+        "challenge": 37630
+      },
+      {
+        "name": "riemann_hypothesis_standard_and_pairs",
+        "file": "Results/Main.lean",
+        "line": 132,
+        "challenge": 37634
+      },
+      {
+        "name": "base_change_induction_strong_artin",
+        "file": "Results/Main.lean",
+        "line": 139,
+        "challenge": 37639
+      },
+      {
+        "name": "purity_and_riemann_hypothesis",
+        "file": "Results/Main.lean",
+        "line": 146,
+        "challenge": 37643
+      },
+      {
+        "name": "eigenvalue_one_quarter_implies_artin",
+        "file": "Results/Main.lean",
+        "line": 152,
+        "challenge": 37647
+      },
+      {
+        "name": "cusp_forms_equiv_irreducible_representations",
+        "file": "Results/Main.lean",
+        "line": 157,
+        "challenge": 37650
+      },
+      {
+        "name": "functoriality_all_representations",
+        "file": "Results/Main.lean",
+        "line": 170,
+        "challenge": 37658
+      },
+      {
+        "name": "galois_to_automorphic",
+        "file": "Results/Main.lean",
+        "line": 174,
+        "challenge": 37661
+      },
+      {
+        "name": "riemann_hypothesis_automorphic_and_sato_tate",
+        "file": "Results/Main.lean",
+        "line": 178,
+        "challenge": 37664
+      },
+      {
+        "name": "automorphic_to_galois",
+        "file": "Results/Main.lean",
+        "line": 190,
+        "challenge": 37672
+      },
+      {
+        "name": "arithmetic_representations_de_rham",
+        "file": "Results/Main.lean",
+        "line": 198,
+        "challenge": 37677
+      },
+      {
+        "name": "weight_monodromy_theorem",
+        "file": "Results/Main.lean",
+        "line": 203,
+        "challenge": 37681
+      },
+      {
+        "name": "artin_type_implies_artin",
+        "file": "Results/Main.lean",
+        "line": 208,
+        "challenge": 37684
+      },
+      {
+        "name": "weights_zero_one_iff_abelian_varieties",
+        "file": "Results/Main.lean",
+        "line": 211,
+        "challenge": 37686
+      },
+      {
+        "name": "hasse_weil_smooth_proper",
+        "file": "Results/Main.lean",
+        "line": 223,
+        "challenge": 37692
+      },
+      {
+        "name": "section_conjecture_theorem",
+        "file": "Results/Main.lean",
+        "line": 234,
+        "challenge": 37699
+      },
+      {
+        "name": "p_curvature_theorem",
+        "file": "Results/Main.lean",
+        "line": 280,
+        "challenge": 37725
+      },
+      {
+        "name": "ramanujan",
+        "file": "Results/Main.lean",
+        "line": 288,
+        "challenge": 37730
+      },
+      {
+        "name": "riemannForMotives",
+        "file": "Results/Main.lean",
+        "line": 289,
+        "challenge": 37732
+      },
+      {
+        "name": "automorphyOfMotives",
+        "file": "Results/Main.lean",
+        "line": 290,
+        "challenge": 37734
+      },
+      {
+        "name": "grandRiemann",
+        "file": "Results/Main.lean",
+        "line": 291,
+        "challenge": 37736
+      },
+      {
+        "name": "eigenvalueOneQuarter",
+        "file": "Results/Main.lean",
+        "line": 292,
+        "challenge": 37738
+      },
+      {
+        "name": "points_are_zeros_definition",
+        "file": "Results/Definitions.lean",
+        "line": 59,
+        "challenge": 37753
+      },
+      {
+        "name": "shtukas_definition",
+        "file": "Results/Definitions.lean",
+        "line": 62,
+        "challenge": 37755
+      },
+      {
+        "name": "periodRings",
+        "file": "Results/Definitions.lean",
+        "line": 65,
+        "challenge": 37757
+      },
+      {
+        "name": "arthurForm",
+        "file": "Results/Beyond.lean",
+        "line": 9,
+        "challenge": 37770
+      },
+      {
+        "name": "genericTempered",
+        "file": "Results/Beyond.lean",
+        "line": 15,
+        "challenge": 37775
+      }
+    ],
+    "direct_counts": {
+      "Results/All.lean": 6,
+      "Results/Main.lean": 105,
+      "Results/Definitions.lean": 53,
+      "Results/Beyond.lean": 3
+    },
+    "distinct_first_imports": 167,
+    "module_sample": 603,
+    "sample_lines": 54201,
+    "sample_internal_import_edges": 2120,
+    "distinct_internal_destinations": 1697,
+    "inspected_subtrees": {
+      "GaussianModel/Foundations/Cube/": 39,
+      "GaussianModel/Foundations/Theta/": 38,
+      "GaussianModel/Foundations/Hecke/": 36,
+      "GaussianModel/Foundations/Assembly/": 5,
+      "GaussianModel/Foundations/ChargedBits/": 24,
+      "GaussianModel/Foundations/CostComplexityMeasures/": 34,
+      "Results/AllFields/Covers/": 19,
+      "Results/Clauses/AutomorphicForms/CuspFormCorrespondence/": 19,
+      "Results/Clauses/AutomorphicForms/LanglandsParameters/": 29,
+      "Results/Clauses/LFunctions/GrandRiemannHypothesis/": 6
+    },
+    "lexical_flags": {},
+    "terms": [
+      "Jane",
+      "Icarium",
+      "Patricia",
+      "Toph",
+      "0root",
+      "DavidWise",
+      "I13",
+      "I-13",
+      "EVE",
+      "QUANTA"
+    ],
+    "path_hits": [],
+    "sample_hits": [],
+    "binary_crossing": [
+      0,
+      5,
+      10,
+      15
+    ],
+    "illustrative_packed_pairs": [
+      0,
+      5,
+      10,
+      15,
+      80,
+      85,
+      90,
+      95,
+      160,
+      165,
+      170,
+      175,
+      240,
+      245,
+      250,
+      255
+    ]
+  }
+}
