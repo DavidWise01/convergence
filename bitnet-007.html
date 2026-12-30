@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The center invariant · BITNET-007</title>
+<style>
+:root{color-scheme:dark;--ink:#f3f2ea;--muted:#aeb9c9;--line:#2e3a50;--sun:#ffbd77;--shade:#c6acff;--mint:#89e5c4;--panel:#121d2d;--dark:#0a121f;--mono:ui-monospace,Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--dark);color:var(--ink);font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1060px,92%);margin:auto;padding:24px 0 60px}
+nav,footer,.row,.buttons{display:flex;align-items:center;flex-wrap:wrap;gap:10px;justify-content:space-between}
+nav{padding:0 0 17px;border-bottom:1px solid var(--line)}nav span{display:flex;align-items:center;gap:12px;letter-spacing:.1em}
+nav,.tag,code,label,small,.mono{font:13px/1.5 var(--mono);color:var(--muted)}
+a{color:var(--mint);text-underline-offset:4px}h1,h2,h3,p{margin:0}h1{font-size:clamp(42px,6vw,68px);letter-spacing:-.055em;line-height:1.04;margin:33px 0 12px}h2{font-size:23px;letter-spacing:-.035em}h3{font-size:17px}
+p{color:#cad3e0;margin:7px 0 12px}header p{font-size:18px;max-width:850px}
+.light{color:var(--sun)}.shadow{color:var(--shade)}b,.tag{color:var(--mint)}.tag{letter-spacing:.08em}
+section,details{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:clamp(16px,2.5vw,28px);margin:20px 0}
+.grid{display:grid;grid-template-columns:1fr 1.12fr;gap:28px;margin-top:17px}
+.box{background:#0a1423;border:1px solid var(--line);border-radius:14px;padding:18px}
+button,input,select{font:15px system-ui,sans-serif;color:var(--ink);background:#1c2d42;border:1px solid #41526d;border-radius:9px;padding:9px 13px;max-width:100%;cursor:pointer}
+button:hover,:focus-visible{outline:2px solid var(--mint);outline-offset:2px}
+button[aria-pressed=true]{background:var(--mint);color:#081c22;border-color:var(--mint)}
+.buttons{justify-content:flex-start;gap:7px;margin-top:12px}.buttons button{font-size:14px}
+.trits{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;text-align:center;margin-top:6px}.trits button{font:600 26px var(--mono);width:100%;padding:14px 0;margin-top:6px}
+.trits button.light{background:#372c25;border-color:#795536}.trits button.shadow{background:#2c2540;border-color:#645284}
+#formula{margin:13px 0;font-size:15px}.note{font-size:14px;margin:12px 0 0;color:var(--muted)}
+.gauge{display:flex;height:22px;border-radius:5px;overflow:hidden;background:#243146;margin:10px 0 12px}
+.gauge i{background:var(--sun)}.gauge i+i{background:var(--shade)}.stats{display:flex;justify-content:space-between;gap:12px}
+.stats strong{display:block;font:600 24px var(--mono)}.stats div:last-child{text-align:right}
+.stats .mid{text-align:center}.box hr{border:0;border-top:1px solid var(--line);margin:16px 0}
+#math{font-size:14px}input{width:100%;cursor:text;font:20px var(--mono);letter-spacing:1px;margin:7px 0}
+select{display:block;width:100%;margin-top:6px}label{display:block}.tabs{display:flex;gap:7px;flex-wrap:wrap}.tabs button{font-size:14px}
+.bar{display:grid;grid-template-columns:1.5em 1fr 56px;gap:10px;align-items:center;margin:11px 0;font:14px var(--mono)}
+.bar div{height:9px;border-radius:3px;background:#23334a}.bar i{display:block;height:100%;background:var(--mint);border-radius:3px}.bar span{text-align:right}
+.scroller{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;text-align:right;font-size:14px}td,th{padding:10px 9px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-size:12px}td:first-child,th:first-child{text-align:left}
+tr.focus{background:#173736;color:var(--mint)}tr.ablate{color:var(--shade)}
+.callout{border-left:3px solid var(--mint);padding:13px 16px;margin-top:16px;background:#0b1626}
+summary{cursor:pointer;font-weight:650}footer{justify-content:flex-start;gap:12px 22px;font-size:14px}
+@media(max-width:740px){.grid{grid-template-columns:1fr;gap:16px}.box{padding:13px}header p{font-size:16px}nav{font-size:11px}.stats strong{font-size:20px}td,th{padding:9px 6px}h2{font-size:21px}.buttons button{padding:8px 10px}}
+.trits{grid-template-columns:repeat(4,1fr);gap:8px}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px}
+.strip span{grid-column:span 3;text-align:center;padding:5px 0;background:#473426;color:var(--sun);font:13px var(--mono);border-radius:6px}
+.strip span+span{grid-column:2/5;background:#382d50;color:var(--shade)}
+.obs{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:8px 0}
+.obs code{font-size:16px;color:var(--ink);letter-spacing:1px}
+.out{font:600 20px/1.5 var(--mono);margin-top:8px;color:var(--mint)}
+#ties button{width:100%;border-radius:10px;display:flex;justify-content:space-between;align-items:center;padding:12px 14px;font:15px var(--mono);gap:6px;text-align:left}
+#ties{display:grid;gap:8px;margin-top:10px}
+#ties button[aria-pressed=true]{background:#1b3739;color:var(--mint);border-color:var(--mint)}
+#ties .arrow{color:var(--muted)}
+#checks{font-size:14px}.code{font:15px/1.8 var(--mono);color:var(--ink);overflow-wrap:anywhere}
+#readout{border:1px solid var(--line);border-radius:12px;padding:13px;background:#0a1423;margin-top:10px}
+#status{margin-top:16px;font-size:14px}
+@media(max-width:480px){#ties button{font-size:13px;padding:11px 8px}.obs code{font-size:13px}.out{font-size:17px}.trits button{font-size:22px}.grid{gap:14px}.box{padding:11px}.tabs button{font-size:13px;padding:8px}nav span{font-size:11px}}
+</style></head>
+<body><main>
+<nav><span><svg width="41" height="26" viewBox="0 0 41 26" aria-hidden="true"><circle cx="13" cy="13" r="11" fill="#ffbd77"/><circle cx="28" cy="13" r="11" fill="#c6acff"/><path d="M20.5 5a11 11 0 0 1 0 16 11 11 0 0 1 0-16" fill="#172132"/></svg>CONVERGENCE / BITNET-007</span><a href="bitnet-006.html">← Light &amp; shadow</a></nav>
+<header><h1>The center invariant</h1>
+<p>A single four-channel witness uniquely identifies <b>19 of 27</b> ternary windows. Slide forward by one trit and keep both readings. Every one of the <b>81 four-trit sequences</b> is recoverable.</p></header>
+<section><div class="row"><h2>Follow the overlap</h2><span class="tag">EXACT INTEGER DECODING</span></div>
+<p>Change any trit, or try the other matching window. The first reading can stay fixed while the second reveals the difference.</p>
+<div class="grid"><div>
+<div class="trits"><div><small>A</small><button id="t0"></button></div><div><small>B</small><button id="t1"></button></div><div><small>C</small><button id="t2"></button></div><div><small>D</small><button id="t3"></button></div></div>
+<div class="strip"><span>First · A B C</span><span>Next · B C D</span></div>
+<div class="buttons"><button id="other">Switch matching window</button><button id="reset">Reset</button></div>
+<p class="note">The two readings share B and C. The decoder receives only the readings. Tap the trits to cycle through −1, 0 and +1.</p>
+</div>
+<div class="box" aria-live="polite">
+<div class="obs"><span class="light">First</span><code id="one"></code></div>
+<div class="obs"><span class="shadow">Next</span><code id="two"></code></div>
+<small>Each integer is a channel value multiplied by 9.</small>
+<hr>
+<div class="tabs"><button id="alone">First only</button><button id="bit">First + bit</button><button id="both">Both readings</button></div>
+<div class="out" id="out"></div><p class="note" id="why"></p></div></div>
+</section>
+<section><div class="row"><h2>The four ambiguous pairs</h2><span class="tag">351 PAIRS CHECKED</span></div>
+<p>Pick a pair to load it above. In every row the center flips from +1 to −1 while both endpoints increase by one.</p>
+<div class="grid"><div><small>Two windows with the same first reading</small><div id="ties"></div></div>
+<div><h3>One extra bit resolves every pair</h3>
+<p>Record 1 when the center is positive and 0 otherwise. Only the eight ambiguous inputs need this extra bit. The other 19 already have one candidate.</p>
+<div id="readout"><div class="mono">Current first window</div><div class="code" id="sd"></div><div id="bitText"></div></div>
+<p class="note">This bit is one possible choice. A single window cannot recover the center’s sign in the four ambiguous cases on its own.</p></div></div></section>
+<section><div class="row"><h2>How much overlap matters</h2><span class="tag">TWO ORDERED READINGS</span></div>
+<div class="scroller"><table><thead><tr><th>Shared trits</th><th>Input length</th><th>Possible inputs</th><th>Distinct readings</th><th>Unique inputs</th></tr></thead>
+<tbody><tr class="focus"><td>2 · shift by one</td><td>4</td><td>81</td><td>81</td><td>81</td></tr>
+<tr><td>1 · shift by two</td><td>5</td><td>243</td><td>235</td><td>227</td></tr>
+<tr><td>0 · shift by three</td><td>6</td><td>729</td><td>529</td><td>361</td></tr></tbody></table></div>
+<p class="note">Unique inputs have no alternative sequence with the same observations. Of 529 possible ordered pairs of readings, 81 can occur one step apart. The decoder rejects the other 448.</p>
+<div class="callout"><b>Any longer sequence can be read one step at a time.</b> Decode its first four trits. Each new reading shares two known trits and gives the next trit from the sum. This requires exact readings in order.</div>
+</section>
+<section><div class="row"><h2>What averaging loses</h2><span class="tag">FINAL MEMORY ONLY</span></div>
+<p>Start from zero and average each new reading with the previous memory, using equal weights. Keep only the final memory. The first loss after the four-trit success occurs at length five.</p>
+<div class="grid"><div><label for="length">Sequence length</label><select id="length"></select><div class="out" id="avg"></div><p id="avgnote" class="note"></p></div>
+<div class="box"><small>Different sequences · same final memory</small>
+<div class="code">[−1, 0, 0, 0, −1]<br>[+1, 0, 0, −1, 0]</div>
+<hr><b>Both end at [4, 6, 1, 9] / 72</b><p class="note">Exact integer arithmetic confirms the tie before any rounding.</p></div></div></section>
+<details><summary>Why two readings suffice</summary>
+<p>Write a window as (L, C, R). Let S = L + C + R, D = L − R and p(x) = max(x,0)². Using the BITNET-006 order, the four numerators are</p>
+<p class="code">a = p(S) + p(D)<br>b = p(−S) + p(−D)<br>c = p(S) + p(−D)<br>d = p(−S) + p(D)</p>
+<p>The two orientations have the same total, a + b = c + d. They recover S and D exactly. With f(x) = x |x|, the differences yield</p>
+<p class="code">f(S) = (a − b + c − d) / 2<br>f(D) = (a − b − c + d) / 2</p>
+<p>Invert f by taking the square root of the magnitude and restoring its sign. The change (+1, −2, +1) leaves both S and D unchanged. That explains all four ties.</p>
+<p>For adjacent windows (A,B,C) and (B,C,D), let S₀ and D₀ describe the first window and S₁ and D₁ the second. Now D without a subscript names the fourth trit.</p>
+<p class="code">U = S₀ − D₀ = B + 2C<br>V = S₁ + D₁ = 2B + C<br>B = (2V − U) / 3<br>C = (2U − V) / 3<br>A = C + D₀<br>D = B − D₁</p>
+<p>The decoder requires ternary outputs and rechecks both readings. This experiment studies exact finite windows. It makes no claim about a trained model’s accuracy, compression efficiency or tolerance to noise.</p></details>
+<div class="row" id="checks"><span id="status" role="status">Checking the decoder…</span><button id="run">Run checks</button></div>
+<footer style="margin-top:25px"><a href="https://github.com/DavidWise01/convergence/blob/main/evidence/candidates/2026-12-30-bitnet-007.json">Evidence &amp; all ties</a><a href="https://github.com/DavidWise01/convergence/blob/main/evidence/audits/bitnet-007.py">Python audit</a><a href="bitnet-006.html">Previous experiment</a></footer>
+</main>
+<script>
+const $=id=>document.getElementById(id),T=[-1,0,1],eq=(a,b)=>String(a)===String(b);
+const trit=x=>x>0?'+1':x<0?'−1':'0',fmt=x=>'['+x.map(trit).join(', ')+']';
+function W([l,c,r]){
+ const s=l+c+r,d=l-r,q=s*s+d*d,u=s*Math.abs(s),v=d*Math.abs(d);
+ return [q+u+v,q-u-v,q+u-v,q-u+v].map(t=>t/2)
+}
+function sd([a,b,c,d]){
+ const root=t=>Math.sign(t)*Math.sqrt(Math.abs(t)/2);
+ return [root(a-b+c-d),root(a-b-c+d)]
+}
+function decode(w,z){
+ const [s,d]=sd(w),[t,e]=sd(z),u=s-d,v=t+e,b=(2*v-u)/3,c=(2*u-v)/3;
+ const x=[c+d,b,c,b-e];
+ return x.every(t=>T.includes(t))&&eq(W(x),w)&&eq(W(x.slice(1)),z)?x:null
+}
+const triples=T.flatMap(a=>T.flatMap(b=>T.map(c=>[a,b,c])));
+const candidates=w=>triples.filter(x=>eq(W(x),w));
+const distinct=[...new Map(triples.map(x=>[String(W(x)),W(x)])).values()];
+const ties=distinct.map(candidates).filter(g=>g.length>1);
+let seq=[0,1,0,1],mode='both';
+function draw(){
+ const w=W(seq),z=W(seq.slice(1)),group=candidates(w),bit=Number(seq[1]>0);
+ for(let i=0;i<4;i++){
+  const el=$('t'+i),v=seq[i];el.textContent=trit(v);el.className=v>0?'light':v<0?'shadow':'';
+  el.setAttribute('aria-label','ABCD'[i]+' trit '+trit(v))
+ }
+ $('one').textContent='['+w.join(', ')+']';
+ $('two').textContent='['+z.join(', ')+']';
+ $('other').disabled=group.length===1;
+ $('other').textContent=group.length===1?'Unique first window':'Switch matching window';
+ for(let m of ['alone','bit','both'])$(m).setAttribute('aria-pressed',mode===m);
+ const filtered=group.filter(t=>Number(t[1]>0)===bit);
+ $('out').textContent=mode==='both'?fmt(decode(w,z)):(mode==='bit'?filtered:group).map(fmt).join(' or ');
+ $('why').textContent=mode==='both'?'One four-trit sequence fits both readings. The first reading alone fits '+(group.length===2?'two windows.':'one window.'):mode==='bit'?'Center-positive bit = '+bit+'. One three-trit window fits.':'The first reading identifies '+(group.length===2?'two possible windows.':'one window.');
+ const [s,d]=sd(w);$('sd').textContent=fmt(seq.slice(0,3))+'   S = '+s+'   D = '+d;
+ $('bitText').textContent='Center-positive bit = '+bit+(group.length===2?' · resolves this tie':' · optional here');
+ ties.forEach((g,i)=>$('pair'+i).setAttribute('aria-pressed',eq(W(g[0]),w)))
+}
+for(let i=0;i<4;i++)$('t'+i).onclick=()=>{seq[i]=seq[i]===1?-1:seq[i]+1;draw()};
+for(let m of ['alone','bit','both'])$(m).onclick=()=>{mode=m;draw()};
+$('reset').onclick=()=>{seq=[0,1,0,1];mode='both';draw()};
+$('other').onclick=()=>{const next=candidates(W(seq)).find(t=>!eq(t,seq.slice(0,3)));if(next){seq=next.concat(seq[3]);draw()}};
+ties.forEach((g,i)=>{
+ const el=document.createElement('button');el.id='pair'+i;
+ el.innerHTML='<span>'+fmt(g[0])+'</span><span class="arrow">↔</span><span>'+fmt(g[1])+'</span>';
+ el.onclick=()=>{seq=g[0].concat(seq[3]);mode='alone';draw()};$('ties').append(el)
+});
+function average(x){
+ let a=[0,0,0,0];
+ for(let i=0;i<x.length-2;i++){const w=W(x.slice(i,i+3));a=a.map((v,k)=>v+w[k]*2**i)}
+ return a
+}
+function enumerate(n){
+ const counts=new Map();
+ for(let j=0;j<3**n;j++){
+  let v=j,x=[];for(let i=0;i<n;i++){x.push(v%3-1);v=Math.floor(v/3)}
+  const key=String(average(x));counts.set(key,1+(counts.get(key)||0));
+ }
+ return [counts.size,[...counts.values()].filter(v=>v===1).length]
+}
+function averaged(){
+ const n=Number($('length').value),[keys,unique]=enumerate(n);
+ $('avg').textContent=keys.toLocaleString('en-US')+' distinct states';
+ $('avgnote').textContent=unique.toLocaleString('en-US')+' of '+(3**n).toLocaleString('en-US')+' inputs have a unique final state.'
+}
+for(let n=3;n<=10;n++)$('length').add(new Option(n+' trits',String(n)));
+$('length').value='5';$('length').onchange=averaged;
+function verify(){
+ let accepted=0,rejected=0;
+ const check=x=>{if(!x)throw Error('Decoder mismatch')};
+ check(distinct.length===23&&ties.length===4);
+ for(let t of triples)check(candidates(W(t)).filter(x=>(x[1]>0)===(t[1]>0)).length===1);
+ for(let w of distinct)for(let z of distinct){
+  const found=decode(w,z);
+  const matches=candidates(w).flatMap(t=>T.map(v=>t.concat(v))).filter(x=>eq(W(x.slice(1)),z));
+  if(found){check(matches.length===1&&eq(found,matches[0]));accepted++}
+  else{check(!matches.length);rejected++}
+ }
+ check(accepted===81&&rejected===448);
+ check(eq(average([-1,0,0,0,-1]),[4,6,1,9])&&eq(average([1,0,0,-1,0]),[4,6,1,9]));
+ $('status').textContent='Verified locally · 81 valid sequences recovered · 448 incompatible pairs rejected';
+}
+$('run').onclick=()=>{try{verify()}catch(e){$('status').textContent=e.message;throw e}};
+draw();averaged();$('run').onclick()
+</script></body></html>

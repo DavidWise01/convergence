@@ -1,0 +1,364 @@
+{
+  "id": "BITNET-007",
+  "recorded_at": "2026-12-30",
+  "submitted_source": "https://www.reddit.com/r/LovingOpenSourceAI/comments/1yutnuj/%E8%96%9B%E7%8C%AB_holy_shit_microsoft_actually_wants_to_let/",
+  "source_identifiers": {
+    "subject": "Can both orientations recover an unknown ternary window?",
+    "origin": "Mathematical follow-up to BITNET-006. Reddit URL preserved for lineage only. Synthetic enumeration without external data."
+  },
+  "related_records": [
+    "BITNET-005",
+    "BITNET-006"
+  ],
+  "observation_status": "VERIFIED",
+  "observed_content": "Both orientations of the polarity-split witness, direct adjacent decoding, and exact terminal averages.",
+  "retrieval_log": [
+    {
+      "date": "2026-12-30",
+      "result": "GitHub: matched local 006 audit to main. All 27 windows match the prior dual and mirror channels after scaling by nine."
+    },
+    {
+      "date": "2026-12-30",
+      "result": "Python: enumerated all 351 input comparisons, 529 observation pairs and all ternary sequences of lengths 3 through 10 for final memory."
+    },
+    {
+      "date": "2026-12-30",
+      "result": "Node.js: independent signed-square implementation in the HTML. Checked all 81 live readouts, four switchable ties, all three strides and eight terminal average counts against Python."
+    }
+  ],
+  "claims": [
+    {
+      "status": "REFUTED",
+      "claim": "Both orientations alone distinguish every isolated ternary triple."
+    },
+    {
+      "status": "VERIFIED",
+      "claim": "19 windows are unique and the other eight form four pairs. A bit for C > 0 distinguishes the members of each pair."
+    },
+    {
+      "status": "VERIFIED",
+      "claim": "The two observations from consecutive windows determine all four trits without side information. Direct decoding and exhaustive matching agree for all 529 ordered pairs."
+    },
+    {
+      "status": "VERIFIED",
+      "claim": "Two exact readings averaged successively from zero preserve all 81 four-trit sequences. Three such updates retain 241 distinct final states for 243 five-trit sequences."
+    }
+  ],
+  "interpretations": [
+    "The four channels contain exactly S and D for a single window. Their common null direction (1,-2,1) explains the four pairs. Two consecutive readings remove this ambiguity. One added center-positive bit is sufficient and minimal in the worst case for the isolated witness.",
+    "Longer ordered streams remain recoverable by sliding one step, since the sum reveals the next trit once two preceding trits are known. Retaining only a running average changes the observation."
+  ],
+  "hypotheses": [
+    {
+      "status": "UNKNOWN",
+      "claim": "How sensitive is reconstruction to rounding, missing windows and noise?"
+    }
+  ],
+  "ancestry_status": "UNKNOWN",
+  "media_archived": false,
+  "source_links": {
+    "prior": "https://github.com/DavidWise01/convergence/blob/1d9727bf351b507096911952039ddbb5679f4a43/evidence/candidates/2026-12-29-bitnet-006.json",
+    "src": "https://github.com/DavidWise01/convergence/blob/1d9727bf351b507096911952039ddbb5679f4a43/evidence/audits/bitnet-006.py"
+  },
+  "method": {
+    "script": "evidence/audits/bitnet-007.py",
+    "reproduce": "python3 bitnet-007.py > results.json",
+    "channels": "S=L+C+R, D=L-R, p(x)=max(x,0)^2. Integer numerators in order [p(S)+p(D),p(-S)+p(-D),p(S)+p(-D),p(-S)+p(D)]. Divide each by 9. No learned predictor.",
+    "direct_inverse": "From numerators (a,b,c,d), invert f(x)=x|x| on (a-b+c-d)/2 and (a-b-c+d)/2 to obtain S,D. For windows ABC and BCD set U=S0-D0, V=S1+D1. Then B=(2V-U)/3, C=(2U-V)/3, A=C+D0, D=B-D1. Check ternary membership and re-encode.",
+    "trace": "M0=0. For each window W in order use Mnext=(M+W)/2. Only the last state retained. Numerators over 9*2^(length-2).",
+    "counts": "Distinct is number of outputs. Unique inputs have singleton inverse sets. Multiplicity maps inverse set size to number of outputs."
+  },
+  "results": {
+    "id": "BITNET-007",
+    "single": {
+      "inputs": 27,
+      "distinct": 23,
+      "unique_inputs": 19,
+      "multiplicity": {
+        "1": 19,
+        "2": 4
+      },
+      "ties": [
+        {
+          "numerators": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "sd": [
+            -1,
+            0
+          ],
+          "windows": [
+            [
+              -1,
+              1,
+              -1
+            ],
+            [
+              0,
+              -1,
+              0
+            ]
+          ]
+        },
+        {
+          "numerators": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "sd": [
+            0,
+            -1
+          ],
+          "windows": [
+            [
+              -1,
+              1,
+              0
+            ],
+            [
+              0,
+              -1,
+              1
+            ]
+          ]
+        },
+        {
+          "numerators": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "sd": [
+            0,
+            1
+          ],
+          "windows": [
+            [
+              0,
+              1,
+              -1
+            ],
+            [
+              1,
+              -1,
+              0
+            ]
+          ]
+        },
+        {
+          "numerators": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "sd": [
+            1,
+            0
+          ],
+          "windows": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              -1,
+              1
+            ]
+          ]
+        }
+      ],
+      "comparisons": 351,
+      "with_center_positive_bit": 27,
+      "channel_subsets": {
+        "1": 6,
+        "2": 6,
+        "3": 6,
+        "4": 6,
+        "12": 14,
+        "13": 14,
+        "14": 15,
+        "23": 15,
+        "24": 14,
+        "34": 14,
+        "123": 23,
+        "124": 23,
+        "134": 23,
+        "234": 23,
+        "1234": 23
+      }
+    },
+    "by_stride": {
+      "1": {
+        "inputs": 81,
+        "distinct": 81,
+        "unique_inputs": 81,
+        "multiplicity": {
+          "1": 81
+        }
+      },
+      "2": {
+        "inputs": 243,
+        "distinct": 235,
+        "unique_inputs": 227,
+        "multiplicity": {
+          "1": 227,
+          "2": 8
+        }
+      },
+      "3": {
+        "inputs": 729,
+        "distinct": 529,
+        "unique_inputs": 361,
+        "multiplicity": {
+          "1": 361,
+          "2": 152,
+          "4": 16
+        }
+      }
+    },
+    "adjacent_decoder": {
+      "accepted": 81,
+      "rejected": 448
+    },
+    "terminal_average": {
+      "3": {
+        "inputs": 27,
+        "distinct": 23,
+        "unique_inputs": 19,
+        "multiplicity": {
+          "1": 19,
+          "2": 4
+        },
+        "denominator": 18
+      },
+      "4": {
+        "inputs": 81,
+        "distinct": 81,
+        "unique_inputs": 81,
+        "multiplicity": {
+          "1": 81
+        },
+        "denominator": 36
+      },
+      "5": {
+        "inputs": 243,
+        "distinct": 241,
+        "unique_inputs": 239,
+        "multiplicity": {
+          "1": 239,
+          "2": 2
+        },
+        "denominator": 72,
+        "ties": [
+          {
+            "numerators": [
+              4,
+              6,
+              1,
+              9
+            ],
+            "strings": [
+              [
+                -1,
+                0,
+                0,
+                0,
+                -1
+              ],
+              [
+                1,
+                0,
+                0,
+                -1,
+                0
+              ]
+            ]
+          },
+          {
+            "numerators": [
+              6,
+              4,
+              9,
+              1
+            ],
+            "strings": [
+              [
+                -1,
+                0,
+                0,
+                1,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0,
+                1
+              ]
+            ]
+          }
+        ]
+      },
+      "6": {
+        "inputs": 729,
+        "distinct": 729,
+        "unique_inputs": 729,
+        "multiplicity": {
+          "1": 729
+        },
+        "denominator": 144
+      },
+      "7": {
+        "inputs": 2187,
+        "distinct": 2179,
+        "unique_inputs": 2171,
+        "multiplicity": {
+          "1": 2171,
+          "2": 8
+        },
+        "denominator": 288
+      },
+      "8": {
+        "inputs": 6561,
+        "distinct": 6511,
+        "unique_inputs": 6461,
+        "multiplicity": {
+          "1": 6461,
+          "2": 50
+        },
+        "denominator": 576
+      },
+      "9": {
+        "inputs": 19683,
+        "distinct": 19465,
+        "unique_inputs": 19247,
+        "multiplicity": {
+          "1": 19247,
+          "2": 218
+        },
+        "denominator": 1152
+      },
+      "10": {
+        "inputs": 59049,
+        "distinct": 58185,
+        "unique_inputs": 57329,
+        "multiplicity": {
+          "1": 57329,
+          "2": 848,
+          "3": 8
+        },
+        "denominator": 2304
+      }
+    }
+  }
+}
