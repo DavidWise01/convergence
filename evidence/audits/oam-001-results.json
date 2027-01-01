@@ -1,0 +1,876 @@
+{
+  "head": "a2bbc6fd79ca59f967fa6599169d1e688ca75185",
+  "parent": "0364b3e06d1c3b91010358658966a9ae79491f15",
+  "tree": "e404b50cc95459727894eac147dd90023d3b59bd",
+  "commits": 25,
+  "toolchain": "leanprover/lean4:v4.34.1",
+  "before": {
+    "files": 270984,
+    "lean": 256818,
+    "pdf": 842,
+    "paper_pdf": 486,
+    "top": {
+      "lean": 257583,
+      "preprints": 13383,
+      "reasoning_traces": 11,
+      ".github": 1,
+      "CONTENTS.md": 1,
+      "LICENSE": 1,
+      "README.md": 1,
+      "history.md": 1,
+      "overview.pdf": 1,
+      "overview.tex": 1
+    }
+  },
+  "after": {
+    "files": 364968,
+    "lean": 350086,
+    "pdf": 900,
+    "paper_pdf": 543,
+    "top": {
+      "lean": 351276,
+      "preprints": 13674,
+      "reasoning_traces": 11,
+      ".github": 1,
+      "CONTENTS.md": 1,
+      "LICENSE": 1,
+      "README.md": 1,
+      "history.md": 1,
+      "overview.pdf": 1,
+      "overview.tex": 1
+    }
+  },
+  "added": {
+    "files": 93984,
+    "lean": 93268,
+    "pdf": 58,
+    "paper_pdf": 57,
+    "top": {
+      "lean": 93693,
+      "preprints": 291
+    }
+  },
+  "modified": 71,
+  "deleted": 0,
+  "GLN": {
+    "commit": "2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474",
+    "tree": "0a52ca90451ff40e1a237eeb4a4ab5fe500da6d0",
+    "files": 129502,
+    "lean": 129497,
+    "distinctLean": 129485,
+    "exactMatches": 0,
+    "example": []
+  },
+  "lean": {
+    "before": {
+      "files": 256818,
+      "lines": 45618020,
+      "bytes": 2454078158
+    },
+    "after": {
+      "files": 350086,
+      "lines": 65756218,
+      "bytes": 3255546248
+    },
+    "added_files_only": {
+      "files": 93268,
+      "lines": 20137274,
+      "bytes": 801434017
+    },
+    "by_path": {
+      "challenge": {
+        "lines": 169001,
+        "files": 764,
+        "LF": 169001,
+        "sorry": 689,
+        "admit": 5,
+        "quanta": 1
+      },
+      "other": {
+        "lines": 1731,
+        "files": 3,
+        "LF": 1731,
+        "unsafe": 1
+      },
+      "library": {
+        "lines": 65585486,
+        "files": 349319,
+        "LF": 65585476,
+        "admit": 3112,
+        "axiom": 329,
+        "sorry": 8,
+        "sorryax": 1,
+        "quanta": 6,
+        "unsafe": 11
+      }
+    },
+    "raw_markers": {
+      "sorry": {
+        "paths": 510,
+        "examples": [
+          "lean/ComparatorChallenges/AbelianVarietyLFunctionNonvanishing.lean",
+          "lean/ComparatorChallenges/AbhyankarSathaye.lean",
+          "lean/ComparatorChallenges/AffineBernstein.lean",
+          "lean/ComparatorChallenges/AlgebraicIndependenceEPi.lean"
+        ]
+      },
+      "admit": {
+        "paths": 1539,
+        "examples": [
+          "lean/ComparatorChallenges/CauchyHorizonBranching.lean",
+          "lean/ComparatorChallenges/DefocusingNLS.lean",
+          "lean/ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Lemmas/AlgebraicTopology/Sheaf/CohomologyStalkVanishing.lean",
+          "lean/ComparatorChallenges/HodgeConjectureCMAbelianVarieties/HodgeConjecture/Lemmas/AlgebraicTopology/Singular/Excision/CoverSmallQuasiIso.lean"
+        ]
+      },
+      "quanta": {
+        "paths": 6,
+        "examples": [
+          "lean/ComparatorChallenges/EntropyPhotonNumber.lean",
+          "lean/OAI/Hierarchy/DescentObservedBitLoads.lean",
+          "lean/OAI/Hierarchy/DescentPhysicalGrainInput.lean",
+          "lean/OAI/Hierarchy/DescentResetLocalOrder.lean"
+        ]
+      },
+      "axiom": {
+        "paths": 297,
+        "examples": [
+          "lean/OAI/Algebra/GroupRing/MapEuler.lean",
+          "lean/OAI/Algebra/GroupRing/TypedComponent.lean",
+          "lean/OAI/AlgebraicGeometry/AbelianModuli/ReferenceFamily/DegreeTwoFixedScalars.lean",
+          "lean/OAI/AlgebraicGeometry/AbelianModuli/ReferenceFamily/Pure/Fine.lean"
+        ]
+      },
+      "sorryax": {
+        "paths": 1,
+        "examples": [
+          "lean/OAI/AlgebraicGeometry/SheafCohomology/Projective/PullbackTensorGeneral.lean"
+        ]
+      },
+      "unsafe": {
+        "paths": 9,
+        "examples": [
+          "lean/OAI/MathematicalPhysics/NewtonianGravity/One/Occupation.lean",
+          "lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/ADS/Front/Dispersion.lean",
+          "lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/Pin/Recording.lean",
+          "lean/OAI/MathematicalPhysics/VacuumCollapse/StableAttractors/Global/Q/DN/PolyProof.lean"
+        ]
+      }
+    },
+    "net_lines": 20138198
+  },
+  "diff": {
+    "order": [
+      "added",
+      "removed",
+      "changed_paths"
+    ],
+    "totals": {
+      "all": [
+        22430629,
+        186,
+        94055
+      ],
+      ".md": [
+        2786,
+        8,
+        70
+      ],
+      ".json": [
+        444,
+        2,
+        32
+      ],
+      ".lean": [
+        20138368,
+        170,
+        93330
+      ],
+      ".yaml": [
+        364,
+        2,
+        1
+      ],
+      "no_suffix": [
+        91,
+        0,
+        2
+      ],
+      ".py": [
+        5045,
+        0,
+        38
+      ],
+      ".toml": [
+        1,
+        0,
+        1
+      ],
+      ".txt": [
+        1468,
+        0,
+        1
+      ],
+      ".xz": [
+        0,
+        0,
+        4
+      ],
+      ".rs": [
+        77356,
+        0,
+        372
+      ],
+      ".pdf": [
+        0,
+        0,
+        59
+      ],
+      ".tex": [
+        2204572,
+        4,
+        141
+      ],
+      ".log": [
+        92,
+        0,
+        2
+      ],
+      ".sha256": [
+        30,
+        0,
+        1
+      ],
+      ".sh": [
+        12,
+        0,
+        1
+      ]
+    }
+  },
+  "yaml": {
+    "before": {
+      "sources": 212,
+      "rows": 310,
+      "configured": 310,
+      "scope": "Partial progress.",
+      "review": "unchecked"
+    },
+    "after": {
+      "sources": 240,
+      "rows": 371,
+      "configured": 349,
+      "scope": "Partial progress.",
+      "review": "unchecked"
+    }
+  },
+  "build": {
+    "manifest_entries": 59,
+    "workflows": [
+      ".github/workflows/lock-prs.yml"
+    ]
+  },
+  "catalogue": {
+    "0364b3e06d1c3b91010358658966a9ae79491f15": [
+      "764",
+      "382"
+    ],
+    "a2bbc6fd79ca59f967fa6599169d1e688ca75185": [
+      "821",
+      "386"
+    ]
+  },
+  "configs": {
+    "a2bbc6fd79ca59f967fa6599169d1e688ca75185": 505,
+    "0364b3e06d1c3b91010358658966a9ae79491f15": 474
+  },
+  "all_reached": 76204,
+  "families": {
+    "388": {
+      "papers": 5,
+      "paths": [
+        "preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-I-Vorticity-preparation-by-potential-flows-December-28-2026/paper.pdf",
+        "preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-II-Harmonic-fields-generated-by-vortex-layers-December-28-2026/paper.pdf",
+        "preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-III-Pressure-feedback-in-a-viscous-shear-flow-December-28-2026/paper.pdf",
+        "preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-IV-Stability-of-a-self-sustaining-cascade-December-28-2026/paper.pdf",
+        "preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-V-Returning-profiles-and-control-across-viscosities-December-28-2026/paper.pdf"
+      ],
+      "listed_sources": 5,
+      "links": 12,
+      "configs": {
+        "EulerHarmonicJets": {
+          "imported_targets": {},
+          "solution": "lean/OAI/MathematicalPhysics/Euler/WholeSpace/HarmonicJetEmission.lean",
+          "challenge": "lean/ComparatorChallenges/EulerHarmonicJets.lean",
+          "targets": {
+            "OAI.MathematicalPhysics.Euler.WholeSpace.emit_harmonic_jets": [
+              154,
+              108
+            ]
+          },
+          "nanoda": false,
+          "standard_axioms_only": true,
+          "catalogued": true
+        },
+        "EulerLocalFlows": {
+          "imported_targets": {},
+          "solution": "lean/OAI/MathematicalPhysics/Euler/WholeSpace/PrescribedLocalFlows.lean",
+          "challenge": "lean/ComparatorChallenges/EulerLocalFlows.lean",
+          "targets": {
+            "OAI.MathematicalPhysics.Euler.WholeSpace.prescribed_local_flows": [
+              91,
+              31
+            ]
+          },
+          "nanoda": false,
+          "standard_axioms_only": true,
+          "catalogued": true
+        },
+        "NavierStokes": {
+          "imported_targets": {},
+          "solution": "lean/OAI/MathematicalPhysics/NavierStokes/Millennium.lean",
+          "challenge": "lean/ComparatorChallenges/NavierStokes.lean",
+          "targets": {
+            "OAI.MathematicalPhysics.NavierStokes.Millennium.not_navier_stokes_existence_and_smoothness_R3": [
+              237,
+              82
+            ],
+            "OAI.MathematicalPhysics.NavierStokes.Millennium.not_navier_stokes_existence_and_smoothness_periodic": [
+              243,
+              89
+            ],
+            "OAI.MathematicalPhysics.NavierStokes.Millennium.navier_stokes_breakdown_R3": [
+              249,
+              98
+            ],
+            "OAI.MathematicalPhysics.NavierStokes.Millennium.navier_stokes_breakdown_periodic": [
+              256,
+              110
+            ]
+          },
+          "nanoda": true,
+          "standard_axioms_only": true,
+          "catalogued": true
+        },
+        "NavierStokesPrescribedBlowup": {
+          "imported_targets": {
+            "OAI.MathematicalPhysics.NavierStokes.WholeSpace.prescribe_first_singularities_holder": [
+              "lean/OAI/MathematicalPhysics/NavierStokes/WholeSpace/JointFirstSingularities.lean",
+              72
+            ]
+          },
+          "solution": "lean/OAI/MathematicalPhysics/NavierStokes/WholeSpace/FirstSingularities.lean",
+          "challenge": "lean/ComparatorChallenges/NavierStokesPrescribedBlowup.lean",
+          "targets": {
+            "OAI.MathematicalPhysics.NavierStokes.WholeSpace.prescribe_first_singularities_holder": [
+              226,
+              null
+            ],
+            "OAI.MathematicalPhysics.NavierStokes.WholeSpace.alternate_on_ray": [
+              254,
+              75
+            ]
+          },
+          "nanoda": false,
+          "standard_axioms_only": true,
+          "catalogued": true
+        },
+        "NavierStokesStableBlowup": {
+          "imported_targets": {},
+          "solution": "lean/OAI/MathematicalPhysics/NavierStokes/WholeSpace/StableFirstSingularities.lean",
+          "challenge": "lean/ComparatorChallenges/NavierStokesStableBlowup.lean",
+          "targets": {
+            "OAI.MathematicalPhysics.NavierStokes.WholeSpace.stable_first_singularities": [
+              232,
+              27
+            ]
+          },
+          "nanoda": false,
+          "standard_axioms_only": true,
+          "catalogued": true
+        },
+        "NavierStokesViscosityPreparation": {
+          "imported_targets": {},
+          "solution": "lean/OAI/MathematicalPhysics/NavierStokes/WholeSpace/ViscosityPreparation.lean",
+          "challenge": "lean/ComparatorChallenges/NavierStokesViscosityPreparation.lean",
+          "targets": {
+            "OAI.MathematicalPhysics.NavierStokes.WholeSpace.prepare_at_common_time": [
+              200,
+              30
+            ],
+            "OAI.MathematicalPhysics.NavierStokes.WholeSpace.small_data_cannot_prepare": [
+              220,
+              81
+            ]
+          },
+          "nanoda": false,
+          "standard_axioms_only": true,
+          "catalogued": true
+        },
+        "NavierStokesVorticityPreparation": {
+          "imported_targets": {},
+          "solution": "lean/OAI/MathematicalPhysics/NavierStokes/WholeSpace/VorticityPreparation.lean",
+          "challenge": "lean/ComparatorChallenges/NavierStokesVorticityPreparation.lean",
+          "targets": {
+            "OAI.MathematicalPhysics.NavierStokes.WholeSpace.prepare_vorticity": [
+              173,
+              31
+            ]
+          },
+          "nanoda": false,
+          "standard_axioms_only": true,
+          "catalogued": true
+        }
+      },
+      "reachable": {
+        "modules": 3845,
+        "missing_import_strings": 0,
+        "lines": 1649973
+      }
+    },
+    "389": {
+      "papers": 39,
+      "paths": [
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/I/paper.pdf",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/II/paper.pdf",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/III/paper.pdf",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/IV/paper.pdf",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/V/paper.pdf",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/VI/paper.pdf",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/VII.A/paper.pdf",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/VII.B/paper.pdf",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/VII/paper.pdf",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/VIII/paper.pdf",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/IX/paper.pdf",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/X.A/paper.pdf",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/X/paper.pdf",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XI/paper.pdf",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XII/paper.pdf",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XIII/paper.pdf",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XIV/paper.pdf",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XV/paper.pdf",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XV.A/paper.pdf",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XV.B/paper.pdf",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XVI/paper.pdf",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XVI.A/paper.pdf",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XVI.B/paper.pdf",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XVI.C/paper.pdf",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XVI.D/paper.pdf",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XVII/paper.pdf",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XVIII/paper.pdf",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XIX/paper.pdf",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XX/paper.pdf",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XXI/paper.pdf",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XXII/paper.pdf",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XXIII/paper.pdf",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XXIV/paper.pdf",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XXV/paper.pdf",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XXVI/paper.pdf",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XXVI.A/paper.pdf",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XXVII/paper.pdf",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XXVIII/paper.pdf",
+        "preprints/The-arithmetic-tensor-curve-December-30-2026/XXIX/paper.pdf"
+      ],
+      "listed_sources": 11,
+      "links": 11,
+      "configs": {
+        "BlochKato": {
+          "imported_targets": {},
+          "solution": "lean/OAI/NumberTheory/Langlands/Challenges/BlochKato.lean",
+          "challenge": "lean/ComparatorChallenges/BlochKato.lean",
+          "targets": {
+            "OAI.NumberTheory.Langlands.Challenges.GaloisTheory.blochKato": [
+              649,
+              285
+            ]
+          },
+          "nanoda": true,
+          "standard_axioms_only": true,
+          "catalogued": true
+        },
+        "GaloisReciprocity": {
+          "imported_targets": {},
+          "solution": "lean/OAI/NumberTheory/Langlands/Challenges/GaloisReciprocity.lean",
+          "challenge": "lean/ComparatorChallenges/GaloisReciprocity.lean",
+          "targets": {
+            "OAI.NumberTheory.Langlands.Challenges.GaloisTheory.galoisReciprocity": [
+              1168,
+              501
+            ]
+          },
+          "nanoda": true,
+          "standard_axioms_only": true,
+          "catalogued": true
+        },
+        "GeneralizedRamanujan": {
+          "imported_targets": {},
+          "solution": "lean/OAI/NumberTheory/Langlands/Challenges/GeneralizedRamanujan.lean",
+          "challenge": "lean/ComparatorChallenges/GeneralizedRamanujan.lean",
+          "targets": {
+            "OAI.NumberTheory.Langlands.Challenges.generalizedRamanujan": [
+              314,
+              245
+            ]
+          },
+          "nanoda": true,
+          "standard_axioms_only": true,
+          "catalogued": true
+        },
+        "GlobalLanglandsGroup": {
+          "imported_targets": {},
+          "solution": "lean/OAI/NumberTheory/Langlands/Challenges/GlobalLanglandsGroup.lean",
+          "challenge": "lean/ComparatorChallenges/GlobalLanglandsGroup.lean",
+          "targets": {
+            "OAI.NumberTheory.Langlands.Challenges.globalLanglandsGroup": [
+              381,
+              95
+            ]
+          },
+          "nanoda": true,
+          "standard_axioms_only": true,
+          "catalogued": true
+        },
+        "GrandRiemannHypothesis": {
+          "imported_targets": {},
+          "solution": "lean/OAI/NumberTheory/Langlands/Challenges/GrandRiemannHypothesis.lean",
+          "challenge": "lean/ComparatorChallenges/GrandRiemannHypothesis.lean",
+          "targets": {
+            "OAI.NumberTheory.Langlands.Challenges.grandRiemannHypothesis": [
+              317,
+              38
+            ]
+          },
+          "nanoda": true,
+          "standard_axioms_only": true,
+          "catalogued": true
+        },
+        "HasseWeil": {
+          "imported_targets": {},
+          "solution": "lean/OAI/NumberTheory/Langlands/Challenges/HasseWeil.lean",
+          "challenge": "lean/ComparatorChallenges/HasseWeil.lean",
+          "targets": {
+            "OAI.NumberTheory.Langlands.Challenges.Hasse.hasseWeil": [
+              391,
+              346
+            ]
+          },
+          "nanoda": true,
+          "standard_axioms_only": true,
+          "catalogued": true
+        },
+        "HeckeRiemannHypothesis": {
+          "imported_targets": {},
+          "solution": "lean/OAI/NumberTheory/Langlands/Challenges/HeckeRiemannHypothesis.lean",
+          "challenge": "lean/ComparatorChallenges/HeckeRiemannHypothesis.lean",
+          "targets": {
+            "OAI.NumberTheory.Langlands.HeckeLFunctions.HeckeFront.heckeRiemannHypothesis": [
+              24,
+              25
+            ]
+          },
+          "nanoda": true,
+          "standard_axioms_only": true,
+          "catalogued": true
+        },
+        "LanglandsFunctoriality": {
+          "imported_targets": {},
+          "solution": "lean/OAI/NumberTheory/Langlands/Challenges/LanglandsFunctoriality.lean",
+          "challenge": "lean/ComparatorChallenges/LanglandsFunctoriality.lean",
+          "targets": {
+            "OAI.NumberTheory.Langlands.Challenges.langlandsFunctoriality": [
+              312,
+              36
+            ]
+          },
+          "nanoda": true,
+          "standard_axioms_only": true,
+          "catalogued": true
+        },
+        "StrongArtin": {
+          "imported_targets": {},
+          "solution": "lean/OAI/NumberTheory/Langlands/Challenges/StrongArtin.lean",
+          "challenge": "lean/ComparatorChallenges/StrongArtin.lean",
+          "targets": {
+            "OAI.NumberTheory.Langlands.Challenges.strongArtin": [
+              329,
+              51
+            ]
+          },
+          "nanoda": true,
+          "standard_axioms_only": true,
+          "catalogued": true
+        },
+        "UnramifiedFontaineMazur": {
+          "imported_targets": {},
+          "solution": "lean/OAI/NumberTheory/Langlands/Challenges/UnramifiedFontaineMazur.lean",
+          "challenge": "lean/ComparatorChallenges/UnramifiedFontaineMazur.lean",
+          "targets": {
+            "OAI.NumberTheory.Langlands.WeightMonodromy.finiteImageOfUnramifiedAtP": [
+              14,
+              21
+            ]
+          },
+          "nanoda": true,
+          "standard_axioms_only": true,
+          "catalogued": true
+        },
+        "WeightMonodromy": {
+          "imported_targets": {},
+          "solution": "lean/OAI/NumberTheory/Langlands/Challenges/WeightMonodromy.lean",
+          "challenge": "lean/ComparatorChallenges/WeightMonodromy.lean",
+          "targets": {
+            "OAI.NumberTheory.Langlands.Challenges.GaloisTheory.weightMonodromy": [
+              560,
+              571
+            ]
+          },
+          "nanoda": true,
+          "standard_axioms_only": true,
+          "catalogued": true
+        }
+      },
+      "reachable": {
+        "modules": 53880,
+        "missing_import_strings": 0,
+        "lines": 6274325
+      }
+    },
+    "390": {
+      "papers": 6,
+      "paths": [
+        "preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026/paper.pdf",
+        "preprints/Vacuum-gravitational-collapse-II-Gravitational-radiation-and-the-endpoints-of-null-infinity-December-30-2026/paper.pdf",
+        "preprints/Vacuum-gravitational-collapse-III-Vacuum-waves-and-the-focusing-of-light-December-30-2026/paper.pdf",
+        "preprints/Vacuum-gravitational-collapse-IV-Stabilization-by-focused-gravitational-waves-December-30-2026/paper.pdf",
+        "preprints/Vacuum-gravitational-collapse-V-Stable-attractors-and-curvature-growth-in-vacuum-collapse-December-30-2026/paper.pdf",
+        "preprints/Vacuum-gravitational-collapse-VI-Black-hole-formation-and-the-concealment-of-vacuum-singularities-December-30-2026/paper.pdf"
+      ],
+      "listed_sources": 6,
+      "links": 8,
+      "configs": {
+        "AntiDeSitterCosmicCensorship": {
+          "imported_targets": {},
+          "solution": "lean/OAI/MathematicalPhysics/VacuumCollapse/SmoothBranching/AntiDeSitterCosmicCensorship.lean",
+          "challenge": "lean/ComparatorChallenges/AntiDeSitterCosmicCensorship.lean",
+          "targets": {
+            "OAI.MathematicalPhysics.VacuumCollapse.SmoothBranching.ADS.Coordinates.nonResidual": [
+              807,
+              352
+            ]
+          },
+          "nanoda": true,
+          "standard_axioms_only": true,
+          "catalogued": true
+        },
+        "BlackHoleFormation": {
+          "imported_targets": {},
+          "solution": "lean/OAI/MathematicalPhysics/VacuumCollapse/BlackHoleFormation/BlackHoleFormation.lean",
+          "challenge": "lean/ComparatorChallenges/BlackHoleFormation.lean",
+          "targets": {
+            "OAI.MathematicalPhysics.VacuumCollapse.BlackHoleFormation.Thresholds.twoThresholds": [
+              1232,
+              126
+            ]
+          },
+          "nanoda": true,
+          "standard_axioms_only": true,
+          "catalogued": true
+        },
+        "CauchyHorizonBranching": {
+          "imported_targets": {},
+          "solution": "lean/OAI/MathematicalPhysics/VacuumCollapse/CosmicCensorship/CauchyHorizonBranching.lean",
+          "challenge": "lean/ComparatorChallenges/CauchyHorizonBranching.lean",
+          "targets": {
+            "OAI.MathematicalPhysics.VacuumCollapse.CosmicCensorship.fullyVisibleBranching": [
+              1723,
+              335
+            ],
+            "OAI.MathematicalPhysics.VacuumCollapse.SmoothBranching.branchingThroughCreases": [
+              1753,
+              438
+            ]
+          },
+          "nanoda": true,
+          "standard_axioms_only": true,
+          "catalogued": true
+        },
+        "CosmicCensorship": {
+          "imported_targets": {},
+          "solution": "lean/OAI/MathematicalPhysics/VacuumCollapse/CosmicCensorship/CosmicCensorship.lean",
+          "challenge": "lean/ComparatorChallenges/CosmicCensorship.lean",
+          "targets": {
+            "OAI.MathematicalPhysics.VacuumCollapse.CosmicCensorship.cosmicCensorship": [
+              730,
+              53
+            ]
+          },
+          "nanoda": true,
+          "standard_axioms_only": true,
+          "catalogued": true
+        },
+        "MultipleVacuumSingularities": {
+          "imported_targets": {},
+          "solution": "lean/OAI/MathematicalPhysics/VacuumCollapse/StableAttractors/MultipleVacuumSingularities.lean",
+          "challenge": "lean/ComparatorChallenges/MultipleVacuumSingularities.lean",
+          "targets": {
+            "OAI.MathematicalPhysics.VacuumCollapse.StableAttractors.Results.multipleVacuumSingularities": [
+              1169,
+              40
+            ]
+          },
+          "nanoda": true,
+          "standard_axioms_only": true,
+          "catalogued": true
+        },
+        "StableNakedSingularities": {
+          "imported_targets": {},
+          "solution": "lean/OAI/MathematicalPhysics/VacuumCollapse/StableAttractors/StableNakedSingularities.lean",
+          "challenge": "lean/ComparatorChallenges/StableNakedSingularities.lean",
+          "targets": {
+            "OAI.MathematicalPhysics.VacuumCollapse.StableAttractors.Results.stableNakedSingularities": [
+              1478,
+              38
+            ]
+          },
+          "nanoda": true,
+          "standard_axioms_only": true,
+          "catalogued": true
+        },
+        "VacuumWaveFocusing": {
+          "imported_targets": {},
+          "solution": "lean/OAI/MathematicalPhysics/VacuumCollapse/LightFocusing/VacuumWaveFocusing.lean",
+          "challenge": "lean/ComparatorChallenges/VacuumWaveFocusing.lean",
+          "targets": {
+            "OAI.MathematicalPhysics.VacuumCollapse.LightFocusing.Beam.Observation.vacuumWaveFocusing": [
+              731,
+              253
+            ]
+          },
+          "nanoda": true,
+          "standard_axioms_only": true,
+          "catalogued": true
+        }
+      },
+      "reachable": {
+        "modules": 17052,
+        "missing_import_strings": 0,
+        "lines": 8640770
+      }
+    },
+    "391": {
+      "papers": 5,
+      "paths": [
+        "preprints/Sharp-phase-volume-thresholds-for-Newtonian-explosion-and-superhyperbolic-escape-December-29-2026/paper.pdf",
+        "preprints/Symplectic-approximation-and-scattering-in-the-Newtonian-three-body-problem-December-29-2026/paper.pdf",
+        "preprints/Tidal-observation-and-steering-in-the-Newtonian-N-body-problem-December-29-2026/paper.pdf",
+        "preprints/Universal-computation-and-algorithmic-randomness-in-Newtonian-gravity-December-29-2026/paper.pdf",
+        "preprints/Newtonian-explosions-and-superlinear-escape-in-the-semiclassical-limit-December-29-2026/paper.pdf"
+      ],
+      "listed_sources": 5,
+      "links": 8,
+      "configs": {
+        "NewtonianEntanglement": {
+          "imported_targets": {},
+          "solution": "lean/OAI/MathematicalPhysics/NewtonianGravity/Five/NewtonianEntanglement.lean",
+          "challenge": "lean/ComparatorChallenges/NewtonianEntanglement.lean",
+          "targets": {
+            "OAI.MathematicalPhysics.NewtonianEntanglement.sixBodyEntanglement": [
+              105,
+              102
+            ]
+          },
+          "nanoda": true,
+          "standard_axioms_only": true,
+          "catalogued": true
+        },
+        "NewtonianEscapeThreshold": {
+          "imported_targets": {},
+          "solution": "lean/OAI/MathematicalPhysics/NewtonianGravity/One/NewtonianEscapeThreshold.lean",
+          "challenge": "lean/ComparatorChallenges/NewtonianEscapeThreshold.lean",
+          "targets": {
+            "OAI.MathematicalPhysics.NewtonianMotion.almostEverywhereComplete": [
+              39,
+              42
+            ],
+            "OAI.MathematicalPhysics.NewtonianMotion.positiveVolumeEscape": [
+              46,
+              51
+            ]
+          },
+          "nanoda": true,
+          "standard_axioms_only": true,
+          "catalogued": true
+        },
+        "NewtonianHaltingProbability": {
+          "imported_targets": {},
+          "solution": "lean/OAI/MathematicalPhysics/NewtonianGravity/Four/NewtonianHaltingProbability.lean",
+          "challenge": "lean/ComparatorChallenges/NewtonianHaltingProbability.lean",
+          "targets": {
+            "OAI.MathematicalPhysics.NewtonianMotion.gaussianHaltingProbability": [
+              61,
+              80
+            ]
+          },
+          "nanoda": true,
+          "standard_axioms_only": true,
+          "catalogued": true
+        },
+        "NewtonianSemiclassicalEscape": {
+          "imported_targets": {},
+          "solution": "lean/OAI/MathematicalPhysics/NewtonianGravity/Five/NewtonianSemiclassicalEscape.lean",
+          "challenge": "lean/ComparatorChallenges/NewtonianSemiclassicalEscape.lean",
+          "targets": {
+            "OAI.MathematicalPhysics.NewtonianQuantum.semiclassicalEscape": [
+              96,
+              191
+            ]
+          },
+          "nanoda": true,
+          "standard_axioms_only": true,
+          "catalogued": true
+        },
+        "SuperhyperbolicEscapeThreshold": {
+          "imported_targets": {},
+          "solution": "lean/OAI/MathematicalPhysics/NewtonianGravity/One/SuperhyperbolicEscapeThreshold.lean",
+          "challenge": "lean/ComparatorChallenges/SuperhyperbolicEscapeThreshold.lean",
+          "targets": {
+            "OAI.MathematicalPhysics.NewtonianMotion.almostEverywhereAsymptoticVelocity": [
+              40,
+              20
+            ],
+            "OAI.MathematicalPhysics.NewtonianMotion.positiveVolumeSuperhyperbolic": [
+              49,
+              33
+            ]
+          },
+          "nanoda": true,
+          "standard_axioms_only": true,
+          "catalogued": true
+        },
+        "ThreeBodySymplecticApproximation": {
+          "imported_targets": {},
+          "solution": "lean/OAI/MathematicalPhysics/NewtonianGravity/Two/ThreeBodySymplecticApproximation.lean",
+          "challenge": "lean/ComparatorChallenges/ThreeBodySymplecticApproximation.lean",
+          "targets": {
+            "OAI.MathematicalPhysics.ThreeBody.Two.symplecticApproximation": [
+              562,
+              494
+            ]
+          },
+          "nanoda": true,
+          "standard_axioms_only": true,
+          "catalogued": true
+        }
+      },
+      "reachable": {
+        "modules": 1427,
+        "missing_import_strings": 0,
+        "lines": 784196
+      }
+    }
+  },
+  "extra_pdf": [
+    "preprints/Finite-tests-for-Euclidean-distance-colorings-December-9-2026/paper.pdf",
+    "preprints/The-chromatic-number-of-the-Euclidean-plane-is-seven-December-9-2026/paper.pdf"
+  ]
+}

@@ -1,0 +1,383 @@
+{
+  "id": "OAM-001",
+  "recorded_at": "2026-12-31",
+  "timezone": "America/Chicago",
+  "submitted_source": "https://www.reddit.com/r/accelerate/comments/1yyh2ea/breaking_openais_unreleased_internal_model_just/",
+  "source_identifiers": {
+    "subreddit": "accelerate",
+    "id": "1yyh2ea",
+    "poster": "44th-Hokage-",
+    "repository": "openai/math",
+    "repository_id": 1407950271,
+    "branch": "main",
+    "pull_request": 12,
+    "commit": "a2bbc6fd79ca59f967fa6599169d1e688ca75185",
+    "first_parent": "0364b3e06d1c3b91010358658966a9ae79491f15",
+    "tree": "e404b50cc95459727894eac147dd90023d3b59bd",
+    "merged_utc": "2026-12-31T22:34:17Z"
+  },
+  "observation_status": "OBSERVED",
+  "observed_content": {
+    "reddit": "The headline presents a 22-million-line proof release. The body names stable unforced fluid blowup, vacuum cosmic censorship, arithmetic tensor geometry and overlap with an earlier anonymous project. It links to history.md.",
+    "source_attribution": "OpenAI attributes this collection to an unnamed internal model and describes most results as produced using an unreleased model. This is publisher attribution. No specific model version was authenticated.",
+    "git": {
+      "commits": 25,
+      "before": {
+        "files": 270984,
+        "lean": 256818,
+        "pdf": 842,
+        "paper_pdf": 486,
+        "top": {
+          "lean": 257583,
+          "preprints": 13383,
+          "reasoning_traces": 11,
+          ".github": 1,
+          "CONTENTS.md": 1,
+          "LICENSE": 1,
+          "README.md": 1,
+          "history.md": 1,
+          "overview.pdf": 1,
+          "overview.tex": 1
+        }
+      },
+      "after": {
+        "files": 364968,
+        "lean": 350086,
+        "pdf": 900,
+        "paper_pdf": 543,
+        "top": {
+          "lean": 351276,
+          "preprints": 13674,
+          "reasoning_traces": 11,
+          ".github": 1,
+          "CONTENTS.md": 1,
+          "LICENSE": 1,
+          "README.md": 1,
+          "history.md": 1,
+          "overview.pdf": 1,
+          "overview.tex": 1
+        }
+      },
+      "added": {
+        "files": 93984,
+        "lean": 93268,
+        "pdf": 58,
+        "paper_pdf": 57,
+        "top": {
+          "lean": 93693,
+          "preprints": 291
+        }
+      },
+      "modified": 71,
+      "deleted": 0,
+      "diff": {
+        "order": [
+          "added",
+          "removed",
+          "changed_paths"
+        ],
+        "totals": {
+          "all": [
+            22430629,
+            186,
+            94055
+          ],
+          ".md": [
+            2786,
+            8,
+            70
+          ],
+          ".json": [
+            444,
+            2,
+            32
+          ],
+          ".lean": [
+            20138368,
+            170,
+            93330
+          ],
+          ".yaml": [
+            364,
+            2,
+            1
+          ],
+          "no_suffix": [
+            91,
+            0,
+            2
+          ],
+          ".py": [
+            5045,
+            0,
+            38
+          ],
+          ".toml": [
+            1,
+            0,
+            1
+          ],
+          ".txt": [
+            1468,
+            0,
+            1
+          ],
+          ".xz": [
+            0,
+            0,
+            4
+          ],
+          ".rs": [
+            77356,
+            0,
+            372
+          ],
+          ".pdf": [
+            0,
+            0,
+            59
+          ],
+          ".tex": [
+            2204572,
+            4,
+            141
+          ],
+          ".log": [
+            92,
+            0,
+            2
+          ],
+          ".sha256": [
+            30,
+            0,
+            1
+          ],
+          ".sh": [
+            12,
+            0,
+            1
+          ]
+        }
+      },
+      "catalogue": {
+        "0364b3e06d1c3b91010358658966a9ae79491f15": [
+          "764",
+          "382"
+        ],
+        "a2bbc6fd79ca59f967fa6599169d1e688ca75185": [
+          "821",
+          "386"
+        ]
+      },
+      "yaml": {
+        "before": {
+          "sources": 212,
+          "rows": 310,
+          "configured": 310,
+          "scope": "Partial progress.",
+          "review": "unchecked"
+        },
+        "after": {
+          "sources": 240,
+          "rows": 371,
+          "configured": 349,
+          "scope": "Partial progress.",
+          "review": "unchecked"
+        }
+      },
+      "configs": {
+        "a2bbc6fd79ca59f967fa6599169d1e688ca75185": 505,
+        "0364b3e06d1c3b91010358658966a9ae79491f15": 474
+      },
+      "build": {
+        "manifest_entries": 59,
+        "workflows": [
+          ".github/workflows/lock-prs.yml"
+        ]
+      },
+      "toolchain": "leanprover/lean4:v4.34.1",
+      "GLN": {
+        "commit": "2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474",
+        "tree": "0a52ca90451ff40e1a237eeb4a4ab5fe500da6d0",
+        "files": 129502,
+        "lean": 129497,
+        "distinctLean": 129485,
+        "exactMatches": 0,
+        "example": []
+      }
+    },
+    "lean_counts": {
+      "before": {
+        "files": 256818,
+        "lines": 45618020,
+        "bytes": 2454078158
+      },
+      "after": {
+        "files": 350086,
+        "lines": 65756218,
+        "bytes": 3255546248
+      },
+      "net_lines": 20138198,
+      "by_path": {
+        "challenge": {
+          "lines": 169001,
+          "files": 764,
+          "LF": 169001,
+          "sorry": 689,
+          "admit": 5,
+          "quanta": 1
+        },
+        "other": {
+          "lines": 1731,
+          "files": 3,
+          "LF": 1731,
+          "unsafe": 1
+        },
+        "library": {
+          "lines": 65585486,
+          "files": 349319,
+          "LF": 65585476,
+          "admit": 3112,
+          "axiom": 329,
+          "sorry": 8,
+          "sorryax": 1,
+          "quanta": 6,
+          "unsafe": 11
+        }
+      }
+    },
+    "families": {
+      "388": {
+        "topic": "Unforced Navier–Stokes",
+        "reported_scope": "Unforced breakdown for every positive viscosity in three dimensions. Separate challenges address whole space, periodic data and stability under perturbations.",
+        "papers": 5,
+        "catalogue_sources": 5,
+        "configs": 7,
+        "target_rows": 12,
+        "scope_note": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/docs/388.md",
+        "reachable": {
+          "modules": 3845,
+          "missing_import_strings": 0,
+          "lines": 1649973
+        }
+      },
+      "389": {
+        "topic": "Arithmetic tensor curve",
+        "reported_scope": "Grand Riemann and Ramanujan for GLₙ, global reciprocity, transfer and related results. The main text has 29 numbered papers and 10 lettered companions.",
+        "papers": 39,
+        "catalogue_sources": 11,
+        "configs": 11,
+        "target_rows": 11,
+        "scope_note": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/docs/389.md",
+        "reachable": {
+          "modules": 53880,
+          "missing_import_strings": 0,
+          "lines": 6274325
+        }
+      },
+      "390": {
+        "topic": "Vacuum collapse",
+        "reported_scope": "An open set of four-dimensional vacuum data with visible high curvature, finite last arrival and a smooth continuation beyond a Cauchy horizon. The exact notions of visibility and extension matter.",
+        "papers": 6,
+        "catalogue_sources": 6,
+        "configs": 7,
+        "target_rows": 8,
+        "scope_note": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/docs/390.md",
+        "reachable": {
+          "modules": 17052,
+          "missing_import_strings": 0,
+          "lines": 8640770
+        }
+      },
+      "391": {
+        "topic": "Newtonian gravity",
+        "reported_scope": "Almost-everywhere completeness through five bodies, positive-volume escape from six, and separate claims for computability and quantum limits.",
+        "papers": 5,
+        "catalogue_sources": 5,
+        "configs": 6,
+        "target_rows": 8,
+        "scope_note": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/docs/391.md",
+        "reachable": {
+          "modules": 1427,
+          "missing_import_strings": 0,
+          "lines": 784196
+        }
+      }
+    },
+    "additional_papers": [
+      "preprints/Finite-tests-for-Euclidean-distance-colorings-December-9-2026/paper.pdf",
+      "preprints/The-chromatic-number-of-the-Euclidean-plane-is-seven-December-9-2026/paper.pdf"
+    ],
+    "proof_routes": "31 distinct Comparator configurations across four new scope notes name 39 theorem targets. Source locations resolved in implementation modules or their direct imports. All 31 list propext, Quot.sound and Classical.choice as permitted axioms. Configuration is a request for checking, not an execution result.",
+    "markers": "Of 697 case-insensitive raw sorry tokens across Lean paths, 689 occur under ComparatorChallenges, eight under lean/OAI. Manual inspection found the latter eight and one sorryAx reference in comments. Challenge placeholders and solution bodies serve different roles.",
+    "provenance": "Whole-file Git blob intersection was zero between 350,086 Lean paths here and 129,497 Lean paths in the earlier GLN source tree including its root challenge. Both releases address standard and paired L-functions. Their exposed statements use different structures. No direct constantterm/gln reference surfaced in the tested sources.",
+    "lexical_context": "Seven whole-word quanta hits in six Lean paths refer to units, photons or a local finite grid. No whole-word DavidWise01, 0root, Icarium or I-13 hits in the scan. This narrow screen cannot establish or exclude training exposure."
+  },
+  "retrieval_log": [
+    "Read the public Reddit text and the repository link. The post image was not separately archived or relied on.",
+    "Verified the public GitHub identity, repository history and merge metadata. The first CLI attempt failed certificate verification. Using the workspace trust bundle with TLS verification enabled succeeded.",
+    "Full non-shallow Git clone, pinned checkout and clean status. git fsck --full --no-dangling exited 0. Read Git trees and blobs, compared the first parent with git diff -M --numstat, inspected the four scope documents, YAML, Comparator targets, solution wrappers and representative supporting files.",
+    "Recomputed the GLN tree ID from the prior inventory before comparing blob IDs. Inspected the prior pinned challenge. Read the Clay prize criteria."
+  ],
+  "claims": [
+    {
+      "status": "VERIFIED",
+      "claim": "Public merge and advertised subject areas exist at the pinned revision."
+    },
+    {
+      "status": "PARTIAL",
+      "claim": "The 22 million figure matches aggregate Git additions rounded to millions. Only 20,138,368 additions are in Lean, including declarations and comments."
+    },
+    {
+      "status": "OBSERVED",
+      "claim": "The publisher reports an unnamed internal model and describes its evaluation process."
+    },
+    {
+      "status": "UNKNOWN",
+      "claim": "Independent kernel acceptance, correspondence to the intended mathematical statements, and prize eligibility of the new results were not established by this audit."
+    }
+  ],
+  "interpretations": [
+    "The closest measured match for the headline is aggregate additions. The poster’s exact counting method is unknown.",
+    "The four families account for 55 paper PDFs. Two more expand existing family 158 on plane coloring. YAML lists 27 of the 55 by exact source path. One source may have several targets and a proof may span papers."
+  ],
+  "hypotheses": [
+    {
+      "status": "UNKNOWN",
+      "claim": "Shared research questions may explain convergence. Derivation, shared authorship and model training lineage remain unresolved."
+    }
+  ],
+  "ancestry_status": "UNKNOWN",
+  "lineage": "The Reddit post points to the OpenAI release. Its README, history, manuscripts and Lean code share a publication root. Convergence and its Pages view reproduce one audit.",
+  "related_records": [
+    "GLN-001",
+    "GLN-001A"
+  ],
+  "limitations": [
+    "Static source audit. Lean, Lake and Comparator were unavailable locally. No upstream code was run or full mathematical proof reviewed.",
+    "Raw text and simple import patterns can count comments and miss syntax. Reachability describes local OAI module imports, not theorem dependencies. Whole-file equality misses editing, partial reuse and translation.",
+    "The YAML review label applies to the catalogue. It is not a per-proof verdict. The README estimate of approximately 42 percent applies to top-line results, not manuscript counts or this update alone."
+  ],
+  "media_archived": false,
+  "source_links": [
+    "https://www.reddit.com/r/accelerate/comments/1yyh2ea/breaking_openais_unreleased_internal_model_just/",
+    "https://github.com/openai/math/pull/12",
+    "https://github.com/openai/math/tree/a2bbc6fd79ca59f967fa6599169d1e688ca75185",
+    "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/README.md",
+    "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/history.md",
+    "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/CONTENTS.md",
+    "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/formalization.yaml",
+    "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/README.md",
+    "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/docs/388.md",
+    "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/docs/389.md",
+    "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/docs/390.md",
+    "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/docs/391.md",
+    "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Challenge.lean#L37634",
+    "https://www.claymath.org/millennium-problems/rules/"
+  ],
+  "audit_files": [
+    "evidence/audits/oam-001-results.json",
+    "evidence/audits/oam-001.py",
+    "oam-001.html"
+  ]
+}
