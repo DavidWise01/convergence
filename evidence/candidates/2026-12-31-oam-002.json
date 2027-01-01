@@ -1,0 +1,61 @@
+{
+  "id": "OAM-002",
+  "recorded_at": "2026-12-31",
+  "timezone": "America/Chicago",
+  "follow_up_to": "OAM-001",
+  "submitted_source": "https://www.reddit.com/r/accelerate/comments/1yyh2ea/breaking_openais_unreleased_internal_model_just/",
+  "source_identifiers": {
+    "subreddit": "accelerate",
+    "id": "1yyh2ea",
+    "poster": "44th-Hokage-",
+    "repository": "openai/math",
+    "repository_id": 1407950271,
+    "branch": "main",
+    "pull_request": 12,
+    "commit": "a2bbc6fd79ca59f967fa6599169d1e688ca75185",
+    "first_parent": "0364b3e06d1c3b91010358658966a9ae79491f15",
+    "tree": "e404b50cc95459727894eac147dd90023d3b59bd",
+    "merged_utc": "2026-12-31T22:34:17Z"
+  },
+  "observation_status": "OBSERVED",
+  "surface": "Continuation of the Reddit lead. Read pinned public Git source, including Paper I TeX from the clone. Replayed selected finite examples locally with SymPy and Node. No independent proof replay or claim about all 39 papers.",
+  "sources": {
+    "Dec 11 · Shared index": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L80-L100",
+    "Dec 14 · Adelic comparison": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex#L71-L84",
+    "Dec 30 · Arithmetic curve": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/I/paper.tex#L313-L374",
+    "Local price of a matrix": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/I/paper.tex#L1995-L2013",
+    "Price normalization": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/I/paper.tex#L1951-L1969",
+    "Gaussian width": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/I/paper.tex#L1116-L1132",
+    "Nov 08 · Stoicheion RQT-242": "https://github.com/DavidWise01/stoicheion/blob/bfcf73cb165809e8edcd14f996d3296dcfd2c630/research/rqt/rqt242_mod4_audit.py",
+    "Nov 08 · QUANTA QG-025": "https://github.com/DavidWise01/quanta/blob/4cf60dff3baa68647bc128b96d4e3fe16ae279f5/language/sexagesimal-ring.mjs",
+    "Nov 10 · QUANTA QG-054": "https://github.com/DavidWise01/quanta/blob/6c4bfb0be6ad74f245f67167245050137d7d3e6c/language/QG-054-COST-OF-KNOWING.md",
+    "Nov 12 · QUANTA RQT-319": "https://github.com/DavidWise01/quanta/blob/6810a5962caf4901aded5ed232f31580991d65e3/research/RQT-319-FAIR-NESTED-TENSOR.md",
+    "Nov 12 · QUANTA RQT-330": "https://github.com/DavidWise01/quanta/blob/aee97221b2b858fd31cedddf9538c1735bccab9f/research/rqt330-authentic-frozen-preflight.py",
+    "Nov 21 · QUANTA RQT-545": "https://github.com/DavidWise01/quanta/blob/698da389c1bfeafd84d700365c98765feb23fb0a/research/RQT-545-RANK4-SUCCESSOR-BRIDGE.md",
+    "Dec 01 · GEOMETRIA GA-028R": "https://github.com/DavidWise01/geometria/blob/21ed9e659dce7cf983ca7c36ddfd76e720e76593/chapters/28-noble-tensor.md",
+    "Dec 08 · Sun of Anton": "https://github.com/DavidWise01/sun-of-anton/blob/a9e6b596178e783a9c348e35cb4ea15e06c8444b/soa_tensor.py",
+    "Dec 13 · Prior review": "https://github.com/DavidWise01/convergence/blob/d5ebc62ae5c62750afcdaf67623d2366b95b42b6/atg-chronology-001.html",
+    "Dec 31 · World V": "https://github.com/DavidWise01/ud0/blob/a20282f00f2176815916e3bb48e7e80dccbf9ae7/world5/the-ternary-fulcrum.html#L486-L498"
+  },
+  "observations": [
+    "RQT-242 and RQT-330 embed identical F and H. RQT-545 reports matching Smith factors for its alternative successor.",
+    "Paper I defines a two-site local price using the valuations of elementary divisors. Geometry of the sites is supplied."
+  ],
+  "verified": {
+    "scope": "Finite calculations on pinned inputs only",
+    "results": "evidence/audits/oam-002-results.json",
+    "audit": "evidence/audits/oam-002.py",
+    "calculations": [
+      "The first two powers minus identity have the same rational and binary ranks. Their exponentiated local prices at two and unit scale are 3 and 9/4.",
+      "Smith diagonalization preserves these prices while changing inertia from (1,3) to (4,0).",
+      "Holding zero changes reachable counts versus either forced direction at 5 of 16 World V steps. The 120 rerouted inputs per step leave rank unchanged at the other 11."
+    ]
+  },
+  "interpretation": "Implicit geometry here means relations recoverable from the entries or from the choice of indices. The prices retain some relations and discard others. This audit introduces the powers comparison, site placement, regrouping and intervention.",
+  "hypotheses": {
+    "influence_or_training": "UNKNOWN",
+    "full_equivalence": "Unsupported. The tested matrix prices do not determine a quadratic signature or identify an arbitrary routing rule."
+  },
+  "lineage": "Stoicheion and QUANTA share matrices. World V reuses QG-025. Pages and repository copies count once. Git dates document commits, not independent discovery, public availability or access by a model.",
+  "page": "oam-002.html"
+}
