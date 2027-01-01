@@ -468,7 +468,7 @@
     "complete_paginated_enumeration": true,
     "public_repos_enumerated": 2174,
     "scope": "PUBLIC repositories under owner, forks/archived included; not private repos, issues, external archives or history",
-    "time_utc": "2026-12-31T19:50:13.957504+00:00"
+    "time_utc": "2027-01-01T06:54:11.978965+00:00"
   },
   "schema": "root0.corpus-census-state/1",
   "seen": {
@@ -6555,19 +6555,83 @@
         {
           "error": "HTTPError",
           "path": "invariants/wag161/test_wag161.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "invariants/wag161/wag161.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "invariants/wag162/test_wag162.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "invariants/wag162/wag162.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "invariants/wag163/test_wag163.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "invariants/wag163/wag163.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "invariants/wag164/test_wag164.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "invariants/wag164/wag164.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "invariants/wag165/test_wag165.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "invariants/wag165/wag165.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "invariants/wag166/test_wag166.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "invariants/wag166/wag166.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "invariants/wag167/test_wag167.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "invariants/wag167/wag167.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "invariants/wag169/wag169.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "invariants/wag170/wag170.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "invariants/wag171/wag171.py"
         }
       ],
       "files_eligible": 2081,
       "files_fetched": 0,
-      "files_selected": 1520,
-      "files_skipped_budget": 512,
+      "files_selected": 1536,
+      "files_skipped_budget": 496,
       "files_skipped_size": 49,
       "files_small_enough": 2032,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 1520,
-      "observed_utc": "2026-12-31T19:50:13.957504+00:00",
+      "next_file_index": 1536,
+      "observed_utc": "2027-01-01T06:54:11.978965+00:00",
       "repo": "DavidWise01/-we-",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -20327,19 +20391,83 @@
         {
           "error": "HTTPError",
           "path": "static/world2/the-karger.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/the-karp-reduction.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/the-karplus-strong.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/the-kasai.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/the-kasteleyn.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/the-kd-tree.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/the-keith-number.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/the-keith.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/the-keller.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/the-kelly-criterion.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/the-kelly.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/the-kempner.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/the-kepler-conjecture.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/the-kepler-orbit.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/the-khinchin.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/the-kissing-number.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "static/world2/the-kkt-conditions.html"
         }
       ],
       "files_eligible": 2601,
       "files_fetched": 0,
-      "files_selected": 1520,
-      "files_skipped_budget": 1055,
+      "files_selected": 1536,
+      "files_skipped_budget": 1039,
       "files_skipped_size": 26,
       "files_small_enough": 2575,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 1520,
-      "observed_utc": "2026-12-31T19:50:13.957504+00:00",
+      "next_file_index": 1536,
+      "observed_utc": "2027-01-01T06:54:11.978965+00:00",
       "repo": "DavidWise01/agent-0root",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -35855,19 +35983,83 @@
         {
           "error": "HTTPError",
           "path": "mods/diff/tests/fixtures/beneath/left-waiting.ts"
+        },
+        {
+          "error": "HTTPError",
+          "path": "mods/diff/tests/fixtures/beneath/placed.ts"
+        },
+        {
+          "error": "HTTPError",
+          "path": "mods/diff/tests/fixtures/beneath/slow-diff-ms.ts"
+        },
+        {
+          "error": "HTTPError",
+          "path": "mods/diff/tests/fixtures/big-lines.ts"
+        },
+        {
+          "error": "HTTPError",
+          "path": "mods/diff/tests/fixtures/branch-base-of/feature-head.ts"
+        },
+        {
+          "error": "HTTPError",
+          "path": "mods/diff/tests/fixtures/branch-base-of/index.ts"
+        },
+        {
+          "error": "HTTPError",
+          "path": "mods/diff/tests/fixtures/branch-base-of/local-base.ts"
+        },
+        {
+          "error": "HTTPError",
+          "path": "mods/diff/tests/fixtures/branch-base-of/origin-base.ts"
+        },
+        {
+          "error": "HTTPError",
+          "path": "mods/diff/tests/fixtures/builtin-holds.ts"
+        },
+        {
+          "error": "HTTPError",
+          "path": "mods/diff/tests/fixtures/checkout.ts"
+        },
+        {
+          "error": "HTTPError",
+          "path": "mods/diff/tests/fixtures/clear.ts"
+        },
+        {
+          "error": "HTTPError",
+          "path": "mods/diff/tests/fixtures/code-blocks-of/are-contiguous.ts"
+        },
+        {
+          "error": "HTTPError",
+          "path": "mods/diff/tests/fixtures/code-blocks-of/hunks-of.ts"
+        },
+        {
+          "error": "HTTPError",
+          "path": "mods/diff/tests/fixtures/code-blocks-of/index.ts"
+        },
+        {
+          "error": "HTTPError",
+          "path": "mods/diff/tests/fixtures/code-blocks-of/is-within-code-cap.ts"
+        },
+        {
+          "error": "HTTPError",
+          "path": "mods/diff/tests/fixtures/code-blocks-of/mathematical-bold-a.ts"
+        },
+        {
+          "error": "HTTPError",
+          "path": "mods/diff/tests/fixtures/code-blocks-of/parsed-hunk.ts"
         }
       ],
       "files_eligible": 3400,
       "files_fetched": 0,
-      "files_selected": 768,
-      "files_skipped_budget": 2630,
+      "files_selected": 784,
+      "files_skipped_budget": 2614,
       "files_skipped_size": 2,
       "files_small_enough": 3398,
       "fork": true,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 768,
-      "observed_utc": "2026-12-31T19:50:13.957504+00:00",
+      "next_file_index": 784,
+      "observed_utc": "2027-01-01T06:54:11.978965+00:00",
       "repo": "DavidWise01/claude-code",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -40115,19 +40307,83 @@
         {
           "error": "HTTPError",
           "path": "brace/evidence/h146-core5-154-gap-42.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "brace/evidence/h147-r24s-154-gap-42-fresh.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "brace/evidence/h147-r25-160-gap-43.75-fresh.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "brace/evidence/h147-v67.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "brace/evidence/h148-core4-154-gap-37.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "brace/evidence/h148-core5-154-gap-37.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "brace/evidence/h149-r25-160-gap-43.75-nyq0.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "brace/evidence/h149-v68.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "brace/evidence/h150-r24.5-158-gap-42.875.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "brace/evidence/h150-r25-161-gap-43.75.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "brace/evidence/h151-core4-154-gap-37-s25.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "brace/evidence/h151-core5-154-gap-37-s25.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "brace/evidence/h152-r25-160-gap-43.75-anacentre.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "brace/evidence/h152-r25-160-gap-43.75-oddgeom.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "brace/evidence/h152-v69.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "brace/evidence/h153-core4-154-gap-36.5.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "brace/evidence/h153-core5-154-gap-36.5.json"
         }
       ],
       "files_eligible": 1079,
       "files_fetched": 0,
-      "files_selected": 592,
-      "files_skipped_budget": 470,
+      "files_selected": 608,
+      "files_skipped_budget": 454,
       "files_skipped_size": 17,
       "files_small_enough": 1062,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 592,
-      "observed_utc": "2026-12-31T19:50:13.957504+00:00",
+      "next_file_index": 608,
+      "observed_utc": "2027-01-01T06:54:11.978965+00:00",
       "repo": "DavidWise01/claude-geometria",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -57866,7 +58122,7 @@
     },
     "DavidWise01/guestbook": {
       "error": "HTTP Error 409: Conflict",
-      "observed_utc": "2026-12-31T19:50:13.957504+00:00",
+      "observed_utc": "2027-01-01T06:54:11.978965+00:00",
       "repo": "DavidWise01/guestbook",
       "status": "ERROR",
       "type": "HTTPError"
@@ -63641,7 +63897,7 @@
     },
     "DavidWise01/isomorphic-tut-cipher-3": {
       "error": "HTTP Error 409: Conflict",
-      "observed_utc": "2026-12-31T19:50:13.957504+00:00",
+      "observed_utc": "2027-01-01T06:54:11.978965+00:00",
       "repo": "DavidWise01/isomorphic-tut-cipher-3",
       "status": "ERROR",
       "type": "HTTPError"
@@ -87945,19 +88201,83 @@
         {
           "error": "HTTPError",
           "path": "seals/euler-e-lanterns.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/euler-gamma.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/euler-identity.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/euler-spiral.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/euler-totient-theorem.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/eupalinos-tunnel.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/eva-askquith.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/evaporation-time.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/even-bond.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/even-pair.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/every-fifth-breath.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/every-game.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/exact-change.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/expected-deceleration.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/exponential-state-space.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/extensive-air-shower.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/external-touch.dlw"
         }
       ],
       "files_eligible": 8225,
       "files_fetched": 0,
-      "files_selected": 1312,
-      "files_skipped_budget": 6812,
+      "files_selected": 1328,
+      "files_skipped_budget": 6796,
       "files_skipped_size": 101,
       "files_small_enough": 8124,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 1312,
-      "observed_utc": "2026-12-31T19:50:13.957504+00:00",
+      "next_file_index": 1328,
+      "observed_utc": "2027-01-01T06:54:11.978965+00:00",
       "repo": "DavidWise01/mayhem",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -99681,19 +100001,83 @@
         {
           "error": "HTTPError",
           "path": "hekate/pal_zip_v19_recovery_authority_frozen.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "hekate/pal_zip_v20_successor_activation_frozen.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "hekate/pal_zip_v21_recovery_fork_frozen.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "hekate/pal_zip_v22_recovery_equivocation_frozen.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "hekate/pal_zip_v23_authority_vacuum_recovery_frozen.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "hekate/pal_zip_v24_vacuum_activation_frozen.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "hekate/pal_zip_v25_reserve_equivocation_frozen.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "hekate/pal_zip_v26_reserve_quarantine_history_frozen.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "hekate/pal_zip_v27_safe_halt_frozen.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "hekate/pal_zip_v28_preanchor_timing_frozen.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "hekate/pal_zip_v29_exit_fork_frozen.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "hekate/pal_zip_v30_exit_conflict_gate_frozen.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "hekate/pal_zip_v31_exit_policy_frozen.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "hekate/pal_zip_v32_exit_certificate_frozen.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "hekate/pal_zip_v33_policy_ancestry_frozen.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "hekate/pal_zip_v34_active_policy_frozen.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "hekate/pal_zip_v35_policy_rotation_frozen.md"
         }
       ],
       "files_eligible": 6074,
       "files_fetched": 0,
-      "files_selected": 1264,
-      "files_skipped_budget": 4798,
+      "files_selected": 1280,
+      "files_skipped_budget": 4782,
       "files_skipped_size": 12,
       "files_small_enough": 6062,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 1264,
-      "observed_utc": "2026-12-31T19:50:13.957504+00:00",
+      "next_file_index": 1280,
+      "observed_utc": "2027-01-01T06:54:11.978965+00:00",
       "repo": "DavidWise01/oasis",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -103348,7 +103732,7 @@
     },
     "DavidWise01/prairie-birch-civic-topaz": {
       "error": "HTTP Error 409: Conflict",
-      "observed_utc": "2026-12-31T19:50:13.957504+00:00",
+      "observed_utc": "2027-01-01T06:54:11.978965+00:00",
       "repo": "DavidWise01/prairie-birch-civic-topaz",
       "status": "ERROR",
       "type": "HTTPError"
@@ -110436,19 +110820,83 @@
         {
           "error": "HTTPError",
           "path": "ada/wasm/ada-294n-local-qualification.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "ada/wasm/ada-294n-local-qualification.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "ada/wasm/ada-301n-environment.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "ada/wasm/ada-302n-publication-regression.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "ada/wasm/ada-303n-loader-regression.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "ada/wasm/ada-304n-native-reconciliation.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "ada/wasm/ada-305n-contention-evidence.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "ada/wasm/ada-307n-benchmark.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "ada/wasm/ada-311n-reproduction.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "ada/wasm/ada-314n-equilibrium-model.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "ada/wasm/ada-314n-equivalence.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "ada/wasm/ada-316n-benchmark.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "ada/wasm/ada-316n-results.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "ada/wasm/ada-321n-evidence.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "ada/wasm/ada-321n-regression.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "ada/wasm/ada-323n-evidence.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "ada/wasm/ada-324n-evidence.json"
         }
       ],
-      "files_eligible": 2866,
+      "files_eligible": 2870,
       "files_fetched": 0,
-      "files_selected": 1232,
-      "files_skipped_budget": 1609,
+      "files_selected": 1248,
+      "files_skipped_budget": 1597,
       "files_skipped_size": 25,
-      "files_small_enough": 2841,
+      "files_small_enough": 2845,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 1232,
-      "observed_utc": "2026-12-31T19:50:13.957504+00:00",
+      "next_file_index": 1248,
+      "observed_utc": "2027-01-01T06:54:11.978965+00:00",
       "repo": "DavidWise01/quanta",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -118044,19 +118492,83 @@
         {
           "error": "HTTPError",
           "path": "seals/yet/Next-Shell-After-Potassium.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/yet/Next-Shell-After-Scandium.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/yet/Next-Shell-After-Titanium.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/yet/Next-Shell-After-Tungsten.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/yet/Next-Shell-After-Vanadium.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "seals/yet/Next-Shell-After-Zinc.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "spans/the-span-of-five.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "spans/the-span-of-four.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "spans/the-span-of-one.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "spans/the-span-of-seven.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "spans/the-span-of-six.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "spans/the-span-of-three.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "spans/the-span-of-two.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "spheres-built.md"
+        },
+        {
+          "error": "HTTPError",
+          "path": "after/manifest.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "after/Next-Evo-Autonomous.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "after/Next-Evo-Change-Phase.html"
         }
       ],
       "files_eligible": 12708,
       "files_fetched": 0,
-      "files_selected": 1200,
-      "files_skipped_budget": 10859,
+      "files_selected": 1216,
+      "files_skipped_budget": 10843,
       "files_skipped_size": 649,
       "files_small_enough": 12059,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 1200,
-      "observed_utc": "2026-12-31T19:50:13.957504+00:00",
+      "next_file_index": 1216,
+      "observed_utc": "2027-01-01T06:54:11.978965+00:00",
       "repo": "DavidWise01/sapph-i-on",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -133232,19 +133744,83 @@
         {
           "error": "HTTPError",
           "path": "sapphon/564/test_reconcile564.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "sapphon/565/certificate565.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "sapphon/565/test_certificate565.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "sapphon/567/consume567.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "sapphon/567/test_consume567.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "sapphon/568/live568.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "sapphon/568/test_live568.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "sapphon/570/atomic570.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "sapphon/571/inventory571.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "sapphon/571/test_inventory571.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "sapphon/572/gate572.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "sapphon/572/test_gate572.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "sapphon/573/ack573.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "sapphon/573/test_ack573.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "sapphon/574/remote_ack574.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "sapphon/574/test_remote_ack574.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "sapphon/575/publication575.py"
         }
       ],
       "files_eligible": 1785,
       "files_fetched": 0,
-      "files_selected": 1168,
-      "files_skipped_budget": 617,
+      "files_selected": 1184,
+      "files_skipped_budget": 601,
       "files_skipped_size": 0,
       "files_small_enough": 1785,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 1168,
-      "observed_utc": "2026-12-31T19:50:13.957504+00:00",
+      "next_file_index": 1184,
+      "observed_utc": "2027-01-01T06:54:11.978965+00:00",
       "repo": "DavidWise01/super-sapphon",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -176104,19 +176680,83 @@
         {
           "error": "HTTPError",
           "path": "navier-stokes/records/focused_v0p12/f384_stopped.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "navier-stokes/records/focused_v0p12/g256.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "navier-stokes/records/focused_v0p12/g384.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "navier-stokes/records/focused_v0p12/r384.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "navier-stokes/records/focused_v0p12/r512.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "navier-stokes/records/focused_v0p13/g512.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "navier-stokes/records/inside_peak_v0p9/mv128.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "navier-stokes/records/inside_peak_v0p9/mv192.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "navier-stokes/records/inside_peak_v0p9/pl128.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "navier-stokes/records/inside_peak_v0p9/pl192.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "navier-stokes/records/inside_peak_v0p9/s128.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "navier-stokes/records/inside_peak_v0p9/s192.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "navier-stokes/records/late_v0p16/g1024_from768_t045.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "navier-stokes/records/n384_v0p41/sheet_thickness.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "navier-stokes/records/past070_v0p19/curvature_budget_g1024_DOES_NOT_CLOSE.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "navier-stokes/records/past070_v0p19/g1024_t070_stopped_at_0800.txt"
+        },
+        {
+          "error": "HTTPError",
+          "path": "navier-stokes/records/past070_v0p19/g768_t070_stopped_at_0875.txt"
         }
       ],
       "files_eligible": 984,
       "files_fetched": 0,
-      "files_selected": 736,
-      "files_skipped_budget": 226,
+      "files_selected": 752,
+      "files_skipped_budget": 210,
       "files_skipped_size": 22,
       "files_small_enough": 962,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 736,
-      "observed_utc": "2026-12-31T19:50:13.957504+00:00",
+      "next_file_index": 752,
+      "observed_utc": "2027-01-01T06:54:11.978965+00:00",
       "repo": "DavidWise01/the-vortex-ring",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -181700,19 +182340,83 @@
         {
           "error": "HTTPError",
           "path": "docs/gwell/GWELL-047-scalar-zero-floor-planck-basement.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docs/gwell/GWELL-049-accretion-transport.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "docs/gwell/GWELL-050-eightfold-gyroscopic-balance.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "frozen/isomorphic-referent-time-cell-v01/manifest.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "frozen/sapphon-prime-01-fold-conservation-v01/benchmark.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "frozen/sapphon-prime-01-fold-conservation-v01/manifest.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "frozen/sapphon-prime-01-fold-conservation-v01/results.json"
+        },
+        {
+          "error": "HTTPError",
+          "path": "research/fiddler009_verify_upstream.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "research/isa256/jane031/index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "research/isa256/jane031/jane031.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "research/isa256/jane031/test_jane031.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "research/isa256/jane033/waldo033.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "research/isa256/jane034/index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "research/isa256/jane034/model.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "research/isa256/jane034/test_model.py"
+        },
+        {
+          "error": "HTTPError",
+          "path": "research/isa256/jane035/index.html"
+        },
+        {
+          "error": "HTTPError",
+          "path": "research/isa256/jane035/model.py"
         }
       ],
       "files_eligible": 848,
       "files_fetched": 0,
-      "files_selected": 704,
-      "files_skipped_budget": 144,
+      "files_selected": 720,
+      "files_skipped_budget": 128,
       "files_skipped_size": 0,
       "files_small_enough": 848,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 704,
-      "observed_utc": "2026-12-31T19:50:13.957504+00:00",
+      "next_file_index": 720,
+      "observed_utc": "2027-01-01T06:54:11.978965+00:00",
       "repo": "DavidWise01/toph-cortex",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
@@ -188360,19 +189064,83 @@
         {
           "error": "HTTPError",
           "path": "world5/seals/the-pulled-core.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "world5/seals/the-pulsar.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "world5/seals/the-purple-book.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "world5/seals/the-quantilizer.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "world5/seals/the-quantize.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "world5/seals/the-quantum-foam.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "world5/seals/the-quantum-tunneling.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "world5/seals/the-quark.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "world5/seals/the-queue.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "world5/seals/the-quiet-pair.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "world5/seals/the-quiet-room.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "world5/seals/the-rarefaction.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "world5/seals/the-razor.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "world5/seals/the-reading-room.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "world5/seals/the-receipt.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "world5/seals/the-receptive-field.dlw"
+        },
+        {
+          "error": "HTTPError",
+          "path": "world5/seals/the-reconciler.dlw"
         }
       ],
       "files_eligible": 4661,
       "files_fetched": 0,
-      "files_selected": 672,
-      "files_skipped_budget": 3959,
+      "files_selected": 688,
+      "files_skipped_budget": 3943,
       "files_skipped_size": 30,
       "files_small_enough": 4631,
       "fork": false,
       "head_revision_pinned": false,
       "hits": [],
-      "next_file_index": 672,
-      "observed_utc": "2026-12-31T19:50:13.957504+00:00",
+      "next_file_index": 688,
+      "observed_utc": "2027-01-01T06:54:11.978965+00:00",
       "repo": "DavidWise01/ud0",
       "scan_mode": "RESUMABLE_PARTIAL",
       "status": "PARTIAL"
